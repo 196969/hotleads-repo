@@ -1,0 +1,332 @@
+{
+ "items": "342-344",
+ "verdicts": [
+  {
+   "label": "Founders 72 · Items 342–344 brief — on head 642b3eb",
+   "roster_file": {
+    "entries": 75,
+    "weight": 755.0
+   },
+   "council": {
+    "seats": 72,
+    "weight": 725.0,
+    "pass": 7,
+    "hold": 0,
+    "blind": 64,
+    "weight_passing": 70.0,
+    "weight_voting_excl_chair": 710.0
+   },
+   "non_voting_on_record": [
+    {
+     "seat": "B1",
+     "name": "Capital",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Private Equity: Band present on every admitted row",
+     "why": "2 admitted rows; missing on ['I5', 'I7']"
+    },
+    {
+     "seat": "P2",
+     "name": "Sales cures all",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Acquisitions: Band present on every admitted row",
+     "why": "3 admitted rows; missing on ['I1', 'I4', 'I6']"
+    },
+    {
+     "seat": "P9",
+     "name": "People, process, product",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Blind",
+     "field": "no ground defined for this part",
+     "why": "by rule"
+    }
+   ],
+   "named_readings": [
+    {
+     "seat": "chair",
+     "name": "Timothy A. Edick",
+     "merged_from": null,
+     "weight": 15.0,
+     "votes": true,
+     "reading": "Chair",
+     "field": "decides last",
+     "why": ""
+    },
+    {
+     "seat": "sell",
+     "name": "Sell and protect",
+     "merged_from": "Sell and protect",
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Acquisitions: Reachable channel present on every admitted row",
+     "why": "3 admitted rows, all carry Reachable channel"
+    },
+    {
+     "seat": "branson",
+     "name": "Serve the badly served, bet small",
+     "merged_from": "Serve the badly served, bet small",
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Acquisitions: Signal present on every admitted row",
+     "why": "3 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "jain",
+     "name": "Price the risk, say no",
+     "merged_from": "Price the risk, say no",
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Private Equity: Signal present on every admitted row",
+     "why": "2 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "drucker",
+     "name": "The purpose of a business is to create a customer",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Fractionals: Decision maker present on every admitted row",
+     "why": "2 admitted rows, all carry Decision maker"
+    },
+    {
+     "seat": "maister",
+     "name": "Trust earns the right to advise",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Fractionals: Signal present on every admitted row",
+     "why": "2 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "baker",
+     "name": "Price the value, never the hour",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Fractionals: Company history present on every admitted row",
+     "why": "2 admitted rows, all carry Company history"
+    },
+    {
+     "seat": "bogle",
+     "name": "Costs matter: keep it simple, stay the course",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Private Equity: Signal present on every admitted row",
+     "why": "2 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "B1",
+     "name": "Capital",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Private Equity: Band present on every admitted row",
+     "why": "2 admitted rows; missing on ['I5', 'I7']"
+    },
+    {
+     "seat": "P2",
+     "name": "Sales cures all",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Acquisitions: Band present on every admitted row",
+     "why": "3 admitted rows; missing on ['I1', 'I4', 'I6']"
+    }
+   ],
+   "part9_seats": {
+    "Serve the badly served, bet small": "Pass",
+    "Sales cures all": "not a voting seat (theme seat unnamed, item 307) — Blind",
+    "Sell and protect": "Pass",
+    "Price the risk, say no": "Pass",
+    "Costs matter: keep it simple, stay the course": "Pass",
+    "Capital": "not a voting seat (theme seat unnamed, item 307) — Blind",
+    "Trust earns the right to advise": "Pass",
+    "The purpose of a business is to create a customer": "Pass",
+    "Price the value, never the hour": "Pass"
+   },
+   "boies_dissent": "Legal seat L1, standing dissent (ruling 28), carried in every verdict: DR-CSA-0002 reads “Unevidenced — no signed copy on file”; it bears on EST-1044.",
+   "item307": "Capital and Sales cures all read Blind — the roster labels their readings in prose (“out-prepare”) rather than by seat, so they cannot be bound (Item 307). People, process, product reads Blind by construction — no check_part9 key, Part 9 ground withdrawn 30 October. Sell and protect votes, seat sell, named and merged in Item 307."
+  },
+  {
+   "label": "Founders 72 · Items 342–344 delivery — on final bytes (reported, not adopted: entry 34)",
+   "roster_file": {
+    "entries": 75,
+    "weight": 755.0
+   },
+   "council": {
+    "seats": 72,
+    "weight": 725.0,
+    "pass": 7,
+    "hold": 0,
+    "blind": 64,
+    "weight_passing": 70.0,
+    "weight_voting_excl_chair": 710.0
+   },
+   "non_voting_on_record": [
+    {
+     "seat": "B1",
+     "name": "Capital",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Private Equity: Band present on every admitted row",
+     "why": "2 admitted rows; missing on ['I5', 'I7']"
+    },
+    {
+     "seat": "P2",
+     "name": "Sales cures all",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Acquisitions: Band present on every admitted row",
+     "why": "3 admitted rows; missing on ['I1', 'I4', 'I6']"
+    },
+    {
+     "seat": "P9",
+     "name": "People, process, product",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Blind",
+     "field": "no ground defined for this part",
+     "why": "by rule"
+    }
+   ],
+   "named_readings": [
+    {
+     "seat": "chair",
+     "name": "Timothy A. Edick",
+     "merged_from": null,
+     "weight": 15.0,
+     "votes": true,
+     "reading": "Chair",
+     "field": "decides last",
+     "why": ""
+    },
+    {
+     "seat": "sell",
+     "name": "Sell and protect",
+     "merged_from": "Sell and protect",
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Acquisitions: Reachable channel present on every admitted row",
+     "why": "3 admitted rows, all carry Reachable channel"
+    },
+    {
+     "seat": "branson",
+     "name": "Serve the badly served, bet small",
+     "merged_from": "Serve the badly served, bet small",
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Acquisitions: Signal present on every admitted row",
+     "why": "3 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "jain",
+     "name": "Price the risk, say no",
+     "merged_from": "Price the risk, say no",
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Private Equity: Signal present on every admitted row",
+     "why": "2 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "drucker",
+     "name": "The purpose of a business is to create a customer",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Fractionals: Decision maker present on every admitted row",
+     "why": "2 admitted rows, all carry Decision maker"
+    },
+    {
+     "seat": "maister",
+     "name": "Trust earns the right to advise",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Fractionals: Signal present on every admitted row",
+     "why": "2 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "baker",
+     "name": "Price the value, never the hour",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Fractionals: Company history present on every admitted row",
+     "why": "2 admitted rows, all carry Company history"
+    },
+    {
+     "seat": "bogle",
+     "name": "Costs matter: keep it simple, stay the course",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": true,
+     "reading": "Pass",
+     "field": "Private Equity: Signal present on every admitted row",
+     "why": "2 admitted rows, all carry Signal"
+    },
+    {
+     "seat": "B1",
+     "name": "Capital",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Private Equity: Band present on every admitted row",
+     "why": "2 admitted rows; missing on ['I5', 'I7']"
+    },
+    {
+     "seat": "P2",
+     "name": "Sales cures all",
+     "merged_from": null,
+     "weight": 10.0,
+     "votes": false,
+     "reading": "Hold",
+     "field": "Acquisitions: Band present on every admitted row",
+     "why": "3 admitted rows; missing on ['I1', 'I4', 'I6']"
+    }
+   ],
+   "part9_seats": {
+    "Serve the badly served, bet small": "Pass",
+    "Sales cures all": "not a voting seat (theme seat unnamed, item 307) — Blind",
+    "Sell and protect": "Pass",
+    "Price the risk, say no": "Pass",
+    "Costs matter: keep it simple, stay the course": "Pass",
+    "Capital": "not a voting seat (theme seat unnamed, item 307) — Blind",
+    "Trust earns the right to advise": "Pass",
+    "The purpose of a business is to create a customer": "Pass",
+    "Price the value, never the hour": "Pass"
+   },
+   "boies_dissent": "Legal seat L1, standing dissent (ruling 28), carried in every verdict: DR-CSA-0002 reads “Unevidenced — no signed copy on file”; it bears on EST-1044.",
+   "item307": "Capital and Sales cures all read Blind — the roster labels their readings in prose (“out-prepare”) rather than by seat, so they cannot be bound (Item 307). People, process, product reads Blind by construction — no check_part9 key, Part 9 ground withdrawn 30 October. Sell and protect votes, seat sell, named and merged in Item 307."
+  }
+ ],
+ "on_the_bd_report": "no Founders 72 check reads a document; the instrument reads Florida’s intake table (Part 9). The verdict is the council’s reading of the record the report is built from, not a verdict on the report."
+}
