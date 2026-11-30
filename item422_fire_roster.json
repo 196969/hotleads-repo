@@ -42,6 +42,80 @@
    "origin": "Dash Founders lens roster"
   },
   {
+   "seat": "cherny",
+   "name": "Plan, then verify the work",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster · Chair ruling 29 Nov 2026 (Item 521), replacing seat edick"
+  },
+  {
+   "seat": "swlev",
+   "name": "Software leverage",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "userplat",
+   "name": "User-first platform",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "learn",
+   "name": "Learn-it-all",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "companion",
+   "name": "Contained companion",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "frontier",
+   "name": "Frontier",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "platform",
+   "name": "Platform",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "trust",
+   "name": "Trust by design",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "tabassi",
+   "name": "AI governance to a published standard, in every state",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "schneier",
+   "name": "Bruce Schneier",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
+   "fields_by_part": {
+    "6": "containment and failure modes",
+    "7": "containment and failure modes"
+   }
+  },
+  {
    "seat": "capital",
    "name": "Capital",
    "weight": 10.0,
@@ -63,13 +137,6 @@
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "platform",
-   "name": "Platform",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
    "seat": "truth",
    "name": "Truth",
    "weight": 10.0,
@@ -79,13 +146,6 @@
   {
    "seat": "distribution",
    "name": "Distribution",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "frontier",
-   "name": "Frontier",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
@@ -134,41 +194,6 @@
   {
    "seat": "cashsb",
    "name": "Cash scoreboard",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "learn",
-   "name": "Learn-it-all",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "swlev",
-   "name": "Software leverage",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "userplat",
-   "name": "User-first platform",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "companion",
-   "name": "Contained companion",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "trust",
-   "name": "Trust by design",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
@@ -415,13 +440,6 @@
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "edick",
-   "name": "Execution before preparation",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
    "seat": "hesch",
    "name": "Tax position, elections, and what survives examination",
    "weight": 10.0,
@@ -480,13 +498,6 @@
   {
    "seat": "skou",
    "name": "Landed cost is the only cost — ocean, air, duty, and the law that moves them",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "tabassi",
-   "name": "AI governance to a published standard, in every state",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
@@ -573,17 +584,6 @@
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "schneier",
-   "name": "Bruce Schneier",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
-   "fields_by_part": {
-    "6": "containment and failure modes",
-    "7": "containment and failure modes"
-   }
   },
   {
    "seat": "bogle",
