@@ -1,10 +1,10 @@
 {
- "item": "521",
+ "item": "530",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "85d6381",
- "date": "2026-11-30",
- "purpose": "Item 521, approved by the Chair 29 Nov 2026: seat edick (Edward Edick) retired and seat cherny (Plan, then verify the work, 'Plan, then verify the work') seated at weight 10; the technology seats lead the advisory list. founders-roster.json and its known-answer copy item422_fire_roster.json mirror the Dash app roster at 0881515: 72 seats at 725. item422_roster_eval.py --cases --live passes against that roster.",
+ "base": "47069f6",
+ "date": "2026-12-01",
+ "purpose": "Item 530, Chair rulings of 1 Dec 2026: Chief Advisor to the Chair: model what works, keep it simple, act the same day holds the Mindset seat (key mindset, weight 10) as Chief Advisor to the Chair, placed directly after the Chair; Chief Advisor to the Chair steps out and stays a brief lens. founders-roster.json and its known-answer copy item422_fire_roster.json mirror the Dash app roster at 50ca7b5: 72 seats at 725. item422_roster_eval.py --cases --live passes against that roster.",
  "files": [
   "founders-roster.json",
   "item422_fire_roster.json",
