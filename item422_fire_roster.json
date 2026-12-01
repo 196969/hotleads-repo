@@ -10,6 +10,14 @@
    "origin": "Dash Founders lens roster"
   },
   {
+   "seat": "mindset",
+   "name": "Chief Advisor to the Chair",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Chair rulings, 1 Dec 2026 (Item 530): Tony Robbins holds the Mindset seat as Chief Advisor to the Chair, directly after the Chair; David Sacks steps out and stays a brief lens",
+   "holder": "Tony Robbins"
+  },
+  {
    "seat": "L1",
    "name": "David Boies",
    "weight": 10.0,
@@ -118,13 +126,6 @@
   {
    "seat": "capital",
    "name": "Capital",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "mindset",
-   "name": "Mindset",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
