@@ -2,9 +2,9 @@
  "item": "542",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "cdce311",
+ "base": "449aa2c",
  "date": "2026-12-04",
- "purpose": "Item 542, Chair ruling of 4 Dec 2026: 2608 does not belong anywhere in DashRite Advisory. The firm address reads 1314 E Las Olas Blvd, Fort Lauderdale, FL 33301 on every page: the postal fallback in 78 market and console pages, Who We Are and the Complete Suite contact block. A postal line saved earlier in Settings has the suite stripped when read.",
+ "purpose": "Item 542, Chair ruling of 4 Dec 2026, 07:03 MST: the firm address is the Sunbiz record, 1314 E Las Olas Blvd, 2608, Fort Lauderdale, FL 33301; the ruling to drop 2608 is withdrawn. Reverts 449aa2c: the postal fallback in 78 pages, Who We Are and the Complete Suite carry 2608 again, and a saved postal line is no longer stripped.",
  "files": [
   "arizona-expansion.html",
   "arizona.html",
