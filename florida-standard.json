@@ -9637,7 +9637,7 @@
   {
    "date": "2026-11-01",
    "kind": "finding, measured",
-   "text": "The website’s florida.html is live with the old composer: https://196969.github.io/DashRite-Advisory-/florida.html → 301 → http://dashriteadvisory.com/florida.html → 200; its composer block begins “(function(){ var slug=location.pathname…” and carries none of the Item 353 fixes (no DRA_GATE). The website’s 48 market pages are replaced by one-line pointers to the hotleads-repo copy (noindex, canonical, refresh)."
+   "text": "The website’s florida.html is live with the old composer: https://dashriteadvisory.com/florida.html → 301 → http://dashriteadvisory.com/florida.html → 200; its composer block begins “(function(){ var slug=location.pathname…” and carries none of the Item 353 fixes (no DRA_GATE). The website’s 48 market pages are replaced by one-line pointers to the hotleads-repo copy (noindex, canonical, refresh)."
   },
   {
    "date": "2026-11-01",
