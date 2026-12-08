@@ -1,0 +1,33 @@
+# HOT Leads sweep. Chair ruling 8 Dec 2026: the Founders 72 lenses run on every push.
+# The gate's integrity stops (gate.py check) must clear, or the sweep fails and nothing ships.
+# The Founders 72 seat readings run on every part on every push and print in the log. They report, they do not
+# block: no blocking threshold has been declared, so by the three-state rule the threshold reads Not run.
+name: Sweep
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: sweep-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  gate:
+    name: Gate and Founders 72 lenses
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gate — the integrity stops (a stop fails the sweep)
+        run: python3 gate.py check
+      - name: Founders 72 lenses — seat readings on every part (reported, not blocking)
+        if: always()
+        run: |
+          for part in 4 6 7 8 9 10; do
+            echo "---- Part $part"
+            python3 f72seats.py . "push ${GITHUB_SHA::7}" "$part"
+          done
