@@ -14,8 +14,8 @@
    "name": "Chief Advisor to the Chair",
    "weight": 10.0,
    "domain": "advisory",
-   "origin": "Chair rulings, 1 Dec 2026 (Item 530): Chief Advisor to the Chair: model what works, keep it simple, act the same day holds the Mindset seat as Chief Advisor to the Chair, directly after the Chair; Chief Advisor to the Chair steps out and stays a brief lens",
-   "holder": "Chief Advisor to the Chair: model what works, keep it simple, act the same day"
+   "origin": "Chair rulings, 1 Dec 2026 (Item 530): Chief Advisor to the Chair holds the Mindset seat as Chief Advisor to the Chair, directly after the Chair; Chief Advisor to the Chair steps out and stays a brief lens",
+   "holder": "Chief Advisor to the Chair"
   },
   {
    "seat": "L1",
@@ -114,7 +114,7 @@
   },
   {
    "seat": "schneier",
-   "name": "Security is a process, not a product",
+   "name": "Principle not yet recorded (A)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -176,13 +176,13 @@
    },
    "merged_from": {
     "entry": "P3",
-    "name": "Sell and protect",
+    "name": "Robert “Sell and protect”",
     "origin": "Item 320 Section 2, added 29 Oct 2026 (weight equal to the named governing seats)",
     "domain": "brief-named",
     "weight": 10.0,
     "date": "2026-10-31",
     "by": "Item 307 §4 (Item 323 §2.1 remedy: merge, never strike)",
-    "basis": "read in this roster: the record of 2026-10-31 (Step D) labels the Sell and protect reading “sell and protect”, and core run three labels it “protect what is callable”; “Sell and protect” is this seat’s name, exactly"
+    "basis": "read in this roster: the record of 2026-10-31 (Step D) labels the “Sell and protect” reading “sell and protect”, and core run three labels it “protect what is callable”; “Sell and protect” is this seat’s name, exactly"
    }
   },
   {
@@ -371,7 +371,7 @@
    },
    "merged_from": {
     "entry": "P1",
-    "name": "Serve the badly served, bet small",
+    "name": "Richard “Serve the badly served, bet small”",
     "origin": "Item 320 Section 2, added 29 Oct 2026 (weight equal to the named governing seats)",
     "domain": "brief-named",
     "weight": 10.0,
@@ -505,7 +505,7 @@
   },
   {
    "seat": "drucker",
-   "name": "The purpose of a business is to create a customer",
+   "name": "Principle not yet recorded (B)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -522,7 +522,7 @@
   },
   {
    "seat": "maister",
-   "name": "Trust earns the right to advise",
+   "name": "Principle not yet recorded (C)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -539,7 +539,7 @@
   },
   {
    "seat": "baker",
-   "name": "Price the value, never the hour",
+   "name": "Principle not yet recorded (D)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -556,21 +556,21 @@
   },
   {
    "seat": "reichheld",
-   "name": "Loyalty is the measure: would they recommend us?",
+   "name": "Principle not yet recorded (E)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
    "seat": "warrillow",
-   "name": "Build it to run, and sell, without the owner",
+   "name": "Principle not yet recorded (F)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
    "seat": "goldratt",
-   "name": "Find the constraint; everything else waits on it",
+   "name": "Principle not yet recorded (G)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -581,14 +581,14 @@
   },
   {
    "seat": "voss",
-   "name": "Never split the difference: tactical empathy first",
+   "name": "Principle not yet recorded (H)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
    "seat": "bogle",
-   "name": "Costs matter: keep it simple, stay the course",
+   "name": "Principle not yet recorded (I)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part merged from the duplicate seat P5 (fault #24, 30 Oct 2026)",
@@ -605,14 +605,14 @@
   },
   {
    "seat": "tsmurphy",
-   "name": "Decentralize to the bone, keep overhead lean",
+   "name": "Principle not yet recorded (J)",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
    "seat": "chen",
-   "name": "A compliance program that works, not one that exists",
+   "name": "Principle not yet recorded (K)",
    "weight": 10.0,
    "domain": "advisory, reading in its ground",
    "origin": "Dash Founders lens roster",
@@ -633,7 +633,7 @@
   {
    "date": "2026-10-29",
    "part": 7,
-   "seat": "A compliance program that works, not one that exists",
+   "seat": "Principle not yet recorded (K)",
    "reading": "Hold, then Pass",
    "class": "instrument-label fault",
    "note": "a check too narrow to recognise an honest unconfirmed state (no proposal — not found / refused) read Hold; the fix widened the check, not the queue. The instrument, not the data, was wrong."
@@ -650,7 +650,7 @@
   {
    "date": "2026-10-29",
    "part": 9,
-   "seat": "People, process, product",
+   "seat": "the “People, process, product” seat",
    "reading": "Blind, then Pass",
    "class": "instrument-label fault",
    "note": "the seat reader imported practice.py, which opens practice-classes.json relative to the working directory; the keyword set never loaded and the seat read Blind. The reader now parses the keyword set from the file text. The instrument, not the data, was wrong."
@@ -659,7 +659,7 @@
    "date": "2026-10-29",
    "part": 9,
    "rulings": [
-    "People, process, product seated at the governing weight",
+    "“People, process, product” seated at the governing weight",
     "the Part 9 zero stands: 0 candidates, 47 rows not read, every 403 and refused search a refusal, never an absence",
     "Sunbiz stays at 0 through Part 10; one new instrument at a time",
     "a browser reader may be scheduled: one ceiling per day shared across readers, never reset; a 403 honoured; attended, human cadence, undisguised; the arithmetic stated up front"
@@ -698,14 +698,14 @@
    "done": [
     "b: Legal seat L1’s standing dissent printed in every verdict (fault #23 closed)",
     "c: nine practice-seat checks defined, each failable against the intake table",
-    "People, process, product’s Part 9 ground withdrawn per Section 2"
+    "“People, process, product”’s Part 9 ground withdrawn per Section 2"
    ]
   },
   {
    "date": "2026-10-30",
    "step": "9.0",
    "class": "roster double-count (fault #24, the #12 class)",
-   "note": "Costs matter: keep it simple, stay the course (lens roster) and Costs matter: keep it simple, stay the course (added P5) were one seat; the Part 6 merge matched exact names and missed the initial; merged, 78 seats, weight 785"
+   "note": "Principle not yet recorded (I) (lens roster) and Costs matter: keep it simple, stay the course (added P5) were one seat; the Part 6 merge matched exact names and missed the initial; merged, 78 seats, weight 785"
   },
   {
    "date": "2026-10-30",
@@ -1176,8 +1176,8 @@
    "run": "core run one",
    "seats": {
     "O’Leary": "four refused candidates failing the name or asset test were not re-read: no read could admit them",
-    "People, process, product": "process: the roster reader built from the live card form before Sun Capital was read",
-    "Learn-it-all": "the corrections in 0.2 applied from the census, not the brief"
+    "“People, process, product”": "process: the roster reader built from the live card form before Sun Capital was read",
+    "“Learn-it-all”": "the corrections in 0.2 applied from the census, not the brief"
    }
   },
   {
@@ -1197,9 +1197,9 @@
    "run": "core run two",
    "seats": {
     "O’Leary": "window-19 marketplaces, H.I.G., Comvest and the five vacancy sites not re-probed; 100 candidate reads left unspent because no source produced a candidate",
-    "People, process, product": "process: the coverage panel built from the file the runs already write, so it shows what was measured",
-    "Learn-it-all": "Jacksonville Business Journal recorded unread under the host closure, not counted as read",
-    "Sales cures all": "out-prepare: every declared window-20–22 source probed once on its live form, end state recorded"
+    "“People, process, product”": "process: the coverage panel built from the file the runs already write, so it shows what was measured",
+    "“Learn-it-all”": "Jacksonville Business Journal recorded unread under the host closure, not counted as read",
+    "“Sales cures all”": "out-prepare: every declared window-20–22 source probed once on its live form, end state recorded"
    }
   },
   {
@@ -1218,8 +1218,8 @@
    "step": "D",
    "seats": {
     "O’Leary": "zero reads; the completion queue priced at the measured ~5 reads a row",
-    "Sell and protect": "sell and protect: the 80 call-ready rows ranked to dial now",
-    "People, process, product": "process: two of five unbuilt enrichments built because the queue needs them; three left unbuilt because it does not"
+    "“Sell and protect”": "sell and protect: the 80 call-ready rows ranked to dial now",
+    "“People, process, product”": "process: two of five unbuilt enrichments built because the queue needs them; three left unbuilt because it does not"
    }
   },
   {
@@ -1233,9 +1233,9 @@
    "run": "core run three",
    "seats": {
     "O’Leary": "the run stopped when the queue ended: 87 of ~195 budgeted reads spent, 109 left unspent",
-    "Sell and protect": "protect what is callable: the 25 verified-callable rows from the Core BD Report flagged at the top of the dial order",
-    "Learn-it-all": "every find read before write-back; one closed-list test caught and replaced",
-    "People, process, product": "process: each of the 35 rows ends in one named state with its routes on the row"
+    "“Sell and protect”": "protect what is callable: the 25 verified-callable rows from the Core BD Report flagged at the top of the dial order",
+    "“Learn-it-all”": "every find read before write-back; one closed-list test caught and replaced",
+    "“People, process, product”": "process: each of the 35 rows ends in one named state with its routes on the row"
    }
   },
   {
@@ -1487,17 +1487,17 @@
    "date": "2026-10-31",
    "item": "323",
    "rulings": [
-    "§2.1 merges applied: P1 Serve the badly served, bet small → branson; P4 Price the risk, say no → jain (fields_by_part and check_part9 moved; the duplicate entries retired after merge, readings carried on the original seat)",
+    "§2.1 merges applied: P1 Richard “Serve the badly served, bet small” → branson; P4 Price the risk, say no → jain (fields_by_part and check_part9 moved; the duplicate entries retired after merge, readings carried on the original seat)",
     "Amendment 3: B1, P2, P3, P9 marked votes:false — readings kept on record; their four theme seats are unnamed (item 307) and read Blind",
     "File after merge: 76 entries, 765.0; council: 72 seats, 725.0 (Chair included)",
-    "Known gap against item 307: P9 People, process, product carries no check_part9 key; not merged in this pass"
+    "Known gap against item 307: P9 the “People, process, product” seat carries no check_part9 key; not merged in this pass"
    ],
    "merges": [
     {
      "date": "2026-10-31",
      "into": "branson",
      "from": "P1",
-     "name": "Serve the badly served, bet small",
+     "name": "Richard “Serve the badly served, bet small”",
      "fields_moved": [
       "fields_by_part",
       "check_part9"
@@ -1524,7 +1524,7 @@
    "named": [
     {
      "entry": "P3",
-     "name": "Sell and protect",
+     "name": "Robert “Sell and protect”",
      "into": "sell",
      "seat_name": "Sell and protect",
      "basis": "roster records label the reading “sell and protect” — the seat’s exact name",
@@ -1536,9 +1536,9 @@
     }
    ],
    "not_named": {
-    "B1 Capital": "no roster text names the seat",
-    "P2 Sales cures all": "the roster’s label “out-prepare” matches no seat name",
-    "P9 People, process, product": "the roster’s label “process” is one word of seat “ppp”, not its name — partial match held as not established"
+    "B1 the “Capital” seat": "no roster text names the seat",
+    "P2 the “Sales cures all” seat": "the roster’s label “out-prepare” matches no seat name",
+    "P9 the “People, process, product” seat": "the roster’s label “process” is one word of seat “ppp”, not its name — partial match held as not established"
    },
    "file_after": "75 entries, 755.0",
    "council": "72 seats, 725.0 (Chair included)"
@@ -1550,17 +1550,17 @@
    "ruling": "Item 368: the app roster (Dash _councilRoster()) is the Founders 72 ballot, 72 seats, 725.0.",
    "unseated": [
     {
-     "name": "Capital",
+     "name": "the “Capital” seat",
      "weight": 10.0,
      "origin": "Item 320 Section 2, added 29 Oct 2026 (weight equal to the named governing seats)"
     },
     {
-     "name": "Sales cures all",
+     "name": "the “Sales cures all” seat",
      "weight": 10.0,
      "origin": "Item 320 Section 2, added 29 Oct 2026 (weight equal to the named governing seats)"
     },
     {
-     "name": "People, process, product",
+     "name": "the “People, process, product” seat",
      "weight": 10.0,
      "origin": "Item 320 Part 9 brief, added 29 Oct 2026 (weight equal to the named governing seats)"
     }

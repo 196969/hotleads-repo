@@ -25,8 +25,8 @@ def verdict(repo_files_dir,roster_path,label):
            'pass':sum(1 for r in V if r['reading']=='Pass'),'hold':sum(1 for r in V if r['reading']=='Hold'),'blind':sum(1 for r in V if r['reading']=='Blind'),
            'weight_passing':sum(r['weight'] for r in V if r['reading']=='Pass'),'weight_voting_excl_chair':sum(r['weight'] for r in V if r['reading']!='Chair')},
          'non_voting_on_record':[r for r in rows if not r['votes']],'named_readings':[r for r in rows if r['reading']!='Blind'],
-         'part9_seats':{k:next((r['reading'] for r in rows if (r['merged_from'] or r['name']).split()[-1]==k and r['votes']),'not a voting seat (theme seat unnamed, item 307) — Blind') for k in ('Serve the badly served, bet small','Sales cures all','Sell and protect','Price the risk, say no','Costs matter: keep it simple, stay the course','Capital','Trust earns the right to advise','The purpose of a business is to create a customer','Price the value, never the hour')},
-         'boies_dissent':'Legal seat L1, standing dissent (ruling 28), carried in every verdict: DR-CSA-0002 reads “Unevidenced — no signed copy on file”; it bears on EST-1044.'}
+         'part9_seats':{k:next((r['reading'] for r in rows if (r['merged_from'] or r['name'])==k and r['votes']),'not a voting seat (theme seat unnamed, item 307) — Blind') for k in ('Serve the badly served, bet small','Sales cures all','Sell and protect','Price the risk, say no','Principle not yet recorded (I)','Capital','Principle not yet recorded (C)','Principle not yet recorded (B)','Principle not yet recorded (D)')},
+         'legal_l1_dissent':'Legal seat L1, standing dissent (ruling 28), carried in every verdict: DR-CSA-0002 reads “Unevidenced — no signed copy on file”; it bears on EST-1044.'}
     return out
 if __name__=='__main__':
     print(json.dumps(verdict(sys.argv[1],sys.argv[2],sys.argv[3]),indent=1)[:3000])
