@@ -8528,7 +8528,7 @@
   {
    "date": "2026-11-01",
    "kind": "finding",
-   "text": "A delivered file missing from a commit, the third instance: Item 346’s florida.html (J.J. Taylor’s move to Tier C) was not in commit e7cee47. Re-applied by edit in Item 347."
+   "text": "A delivered file missing from a commit, the third instance: Item 346’s florida.html (J.J. Taylor’s move to Tier C) was not in commit 9555044. Re-applied by edit in Item 347."
   },
   {
    "date": "2026-11-01",
@@ -8784,7 +8784,7 @@
   {
    "date": "2026-11-01",
    "kind": "conversion",
-   "text": "The gate is code: gate.py exits 2 on a file-count shortfall, 3 on the validator below 54 of 54, 4 on a failed reader plant. Its first run on head 6d4ce15 exited 4 — it refused on the watts.com plant."
+   "text": "The gate is code: gate.py exits 2 on a file-count shortfall, 3 on the validator below 54 of 54, 4 on a failed reader plant. Its first run on head 823c30b exited 4 — it refused on the watts.com plant."
   },
   {
    "date": "2026-11-01",
@@ -8836,9 +8836,9 @@
   "date": "2026-11-01",
   "item": "350",
   "status": "WITHDRAWN — not restated",
-  "why": "The 93 call-ready of 115 dialable was counted on 2026-10-31 (commit e986c45) under the instrument as it then stood: a row was call-ready if it carried a phone or email and any date anywhere in its Address source, Notes or Decision-maker text — a date that may date something else entirely. Item 321’s fix (2026-10-31) replaced that with the rule now in force: a contact is dated only by a dated source that sources the contact itself.",
+  "why": "The 93 call-ready of 115 dialable was counted on 2026-10-31 (commit 6410771) under the instrument as it then stood: a row was call-ready if it carried a phone or email and any date anywhere in its Address source, Notes or Decision-maker text — a date that may date something else entirely. Item 321’s fix (2026-10-31) replaced that with the rule now in force: a contact is dated only by a dated source that sources the contact itself.",
   "reproduced": {
-   "at_e986c45_with_its_own_code": "200 rows · 115 dialable · 93 call-ready — the benchmark reproduces exactly",
+   "at_6410771_with_its_own_code": "200 rows · 115 dialable · 93 call-ready — the benchmark reproduces exactly",
    "todays_files_under_the_benchmark_rule": "112 dialable · 93 call-ready",
    "todays_files_under_the_rule_in_force": "112 dialable · 57 call-ready"
   },
@@ -8973,10 +8973,10 @@
   "universe": "every row, in every table of the 54 market files, that carries a Tier cell, as read by stepd.rows_of",
   "clause_1_old_rule_call_ready": "all three hold: (a) the Decision maker cell names a person — two consecutive capitalised words that naming10.is_person accepts — and carries a title word (stepd TITLEW); (b) a phone matching \\(?\\b\\d{3}\\)?[ .-]\\d{3}[ .-]\\d{4}\\b in the Phone cell, or an email matching [\\w.+-]+@[\\w.-]+\\.\\w{2,} in the Email, Email or address or Notes cell, AND any ISO date (\\d{4}-\\d\\d-\\d\\d) anywhere in the Address source, Notes or Decision maker cells; (c) Tier is A, B or Unverified",
   "clause_2_no_source_line_naming_the_contact": "stepd.contact_source_bound(row, phone, email) at head is False: no ISO date in the Phone or Email cell itself, and no dated Src: line (validate.py’s own line rule) whose closing sentence carries the phone’s last seven digits, the email address, or a contact word (phone, tel, telephone, main line, switchboard, e-mail, contact page/completed/details/form/information/info, contact found, number)",
-  "reproduce_with": "the clause-1 code is stepd.assess as committed at e986c45 (2026-10-31); the clause-2 code is stepd.contact_source_bound at the head being counted",
+  "reproduce_with": "the clause-1 code is stepd.assess as committed at 6410771 (2026-10-31); the clause-2 code is stepd.contact_source_bound at the head being counted",
   "measured": {
    "date": "2026-11-01",
-   "head": "71fad92",
+   "head": "b1ad4c4",
    "total": 197,
    "by_market": {
     "florida": 39,
@@ -9010,7 +9010,7 @@
    "predicate": "Tier A, B or Unverified; a phone matching the same pattern in the Phone cell; not call-ready under the rule in force; contact_source_bound False",
    "measured": {
     "date": "2026-11-01",
-    "head": "71fad92",
+    "head": "b1ad4c4",
     "total": 552,
     "by_market": {
      "florida": 38,
@@ -9045,8 +9045,8 @@
   }
  },
  "acquisition_backlog_203_withdrawn": {
-  "published": "Acquisition backlog: 203 rows (index, commit 5d44b36, 2026-10-31)",
-  "re_measured_at_publishing_commit": "267 under its stated definition (the predicate above, read at 5d44b36) — Florida 58 against 13 published, Texas 56 against 52, Chicago 56 against 48",
+  "published": "Acquisition backlog: 203 rows (index, commit 6e9e1b0, 2026-10-31)",
+  "re_measured_at_publishing_commit": "267 under its stated definition (the predicate above, read at 6e9e1b0) — Florida 58 against 13 published, Texas 56 against 52, Chicago 56 against 48",
   "finding": "the commit records no definition that yields 203",
   "status": "WITHDRAWN — not corrected, not restated",
   "dated": "2026-11-01",
@@ -9056,7 +9056,7 @@
   {
    "date": "2026-11-01",
    "kind": "withdrawal",
-   "text": "The published acquisition backlog of 203 is withdrawn: re-measured at its publishing commit (5d44b36) under its own stated sentence it reads 267, with a per-market split that disagrees three ways; the commit records no definition that yields 203. Replaced by the Item 354 predicate, measured at 197 on 2026-11-01."
+   "text": "The published acquisition backlog of 203 is withdrawn: re-measured at its publishing commit (6e9e1b0) under its own stated sentence it reads 267, with a per-market split that disagrees three ways; the commit records no definition that yields 203. Replaced by the Item 354 predicate, measured at 197 on 2026-11-01."
   },
   {
    "date": "2026-11-01",
@@ -9281,7 +9281,7 @@
   {
    "date": "2026-11-01",
    "kind": "finding — a removal that did not hold",
-   "text": "The operator view had grown 19 per-item notes (Items 326–357) between its title and its figures; the first number a reader met was 150 (a Florida practice count), not call-ready. They were introduced by the build’s own passes, first at 4cb0e27 (Item 326, 31 Oct) and last at fffc5a3 (Item 357), one note per item — including after the Chair’s Item 351 ruling. Relocated whole and unedited into history_operator_view; the call-ready line now leads, and the first number a reader meets is 327."
+   "text": "The operator view had grown 19 per-item notes (Items 326–357) between its title and its figures; the first number a reader met was 150 (a Florida practice count), not call-ready. They were introduced by the build’s own passes, first at cb3699f (Item 326, 31 Oct) and last at ea9a0a8 (Item 357), one note per item — including after the Chair’s Item 351 ruling. Relocated whole and unedited into history_operator_view; the call-ready line now leads, and the first number a reader meets is 327."
   },
   {
    "date": "2026-11-01",
@@ -9359,7 +9359,7 @@
    {
     "page": "index.html",
     "element": "p",
-    "html": "<p class=\"acquisition-backlog\" data-measured=\"2026-11-01\" style=\"font-size:12px;margin:0 0 8px\"><strong>Acquisition backlog: 182 rows</strong> (measured 2026-11-01 at the close of Item 357; 193 at the close of Item 356; 195 at the close of Item 355; 197 at head 71fad92, 196 at 129ce57) that read call-ready under the old rule and carry no source line naming their contact — Florida 39 · Texas 36 · Chicago 32 · Pennsylvania 19 · Georgia 12 · North Carolina 9 · the rest 1–3 each. The predicate is written in the standard (acquisition_backlog_predicate) so the next count can be checked against this one. <em>The earlier figure of 203 is withdrawn:</em> re-measured at its own commit under its own sentence it reads 267, and no recorded definition yields 203. Kept separate, not backlog: 552 dialable rows carry a number with no source naming it (prospecting).</p>",
+    "html": "<p class=\"acquisition-backlog\" data-measured=\"2026-11-01\" style=\"font-size:12px;margin:0 0 8px\"><strong>Acquisition backlog: 182 rows</strong> (measured 2026-11-01 at the close of Item 357; 193 at the close of Item 356; 195 at the close of Item 355; 197 at head b1ad4c4, 196 at f574c60) that read call-ready under the old rule and carry no source line naming their contact — Florida 39 · Texas 36 · Chicago 32 · Pennsylvania 19 · Georgia 12 · North Carolina 9 · the rest 1–3 each. The predicate is written in the standard (acquisition_backlog_predicate) so the next count can be checked against this one. <em>The earlier figure of 203 is withdrawn:</em> re-measured at its own commit under its own sentence it reads 267, and no recorded definition yields 203. Kept separate, not backlog: 552 dialable rows carry a number with no source naming it (prospecting).</p>",
     "replaced_with": "<p class=\"acquisition-backlog\" style=\"font-size:12px;margin:0 0 8px\"><strong>Acquisition backlog: 182 rows</strong></p>"
    },
    {
@@ -9556,7 +9556,7 @@
   {
    "date": "2026-11-01",
    "kind": "a removal that did not hold — twice",
-   "text": "Operator-view narrative was ruled off in Item 351, came back, was removed in Item 358, and was still on the page in a second form: derivation inside the figures themselves. Commits that brought it in: 5f6f98e (31 Oct, the “Measured 2026-10-31, self-overlap checked…” block), c82dd28 (31 Oct, “Item 325 added 160 rows…” on the call-ready line), a634164 (1 Nov, the backlog’s “at the close of Item 355…” history) — each written by the build’s own passes. Found by the Chair reading the live page, not by any instrument. The guard exists because the ruling alone did not hold."
+   "text": "Operator-view narrative was ruled off in Item 351, came back, was removed in Item 358, and was still on the page in a second form: derivation inside the figures themselves. Commits that brought it in: c66cd18 (31 Oct, the “Measured 2026-10-31, self-overlap checked…” block), 6e67c36 (31 Oct, “Item 325 added 160 rows…” on the call-ready line), b1d523f (1 Nov, the backlog’s “at the close of Item 355…” history) — each written by the build’s own passes. Found by the Chair reading the live page, not by any instrument. The guard exists because the ruling alone did not hold."
   },
   {
    "date": "2026-11-01",
@@ -9719,7 +9719,7 @@
   {
    "date": "2026-11-01",
    "kind": "wrong-repository upload, second today",
-   "text": "The website pointer pack was uploaded into hotleads-repo (a8c7d83), turning chicago.html into a page that redirected to itself; caught by the validator (53 of 54) at the gate and restored from 8c92fc3 (f3c7109). Zips now carry their destination first in the name, and the manifest names its target repository."
+   "text": "The website pointer pack was uploaded into hotleads-repo (d4649f3), turning chicago.html into a page that redirected to itself; caught by the validator (53 of 54) at the gate and restored from ff7808c (938683a). Zips now carry their destination first in the name, and the manifest names its target repository."
   }
  ],
  "history_operator_view_item364": {
@@ -10034,7 +10034,7 @@
   {
    "date": "2026-11-01",
    "kind": "hole closed, and two misses found by it",
-   "text": "The lone-stale-stamp hole found in Item 365 is closed. Moving the registry-access lines out of the header (24 pages one line, Florida, Illinois and Chicago two) let the extension run; it then found what Item 364 missed: Chicago’s p.lede (typed totals, “Updated 26 September 2026”), Florida’s route note (98 call-ready, measured 2026-10-31) and Pennsylvania’s 2026-10-31 sourcing flag — each relocated whole. The index “updated 4 September 2026” stamp named in the Item 366 brief was not on the live page (0 occurrences at c05f3d0): it existed only as an Item 365 plant in a working copy, removed before that close."
+   "text": "The lone-stale-stamp hole found in Item 365 is closed. Moving the registry-access lines out of the header (24 pages one line, Florida, Illinois and Chicago two) let the extension run; it then found what Item 364 missed: Chicago’s p.lede (typed totals, “Updated 26 September 2026”), Florida’s route note (98 call-ready, measured 2026-10-31) and Pennsylvania’s 2026-10-31 sourcing flag — each relocated whole. The index “updated 4 September 2026” stamp named in the Item 366 brief was not on the live page (0 occurrences at eaf43ba): it existed only as an Item 365 plant in a working copy, removed before that close."
   }
  ],
  "register_item367": [
@@ -10148,7 +10148,7 @@
   {
    "n": 3,
    "what": "Typed Practice flags — a regression the validator named",
-   "detail": "Item 371 wrote 277 Practice flags derived from row text with no dated signal line; the validator fell from 54 of 54 (056f431) to 18 of 54 (72df625) and no proof list of mine ran it. All 277 are struck to Blind; validator 54 of 54."
+   "detail": "Item 371 wrote 277 Practice flags derived from row text with no dated signal line; the validator fell from 54 of 54 (d3d9620) to 18 of 54 (c5ccd5f) and no proof list of mine ran it. All 277 are struck to Blind; validator 54 of 54."
   },
   {
    "n": 4,
