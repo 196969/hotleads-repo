@@ -29,6 +29,17 @@ FL=r'\bFL\b|\bFlorida\b|Miami|Tampa|Orlando|Jacksonville|Fort Lauderdale|Boca Ra
 def items(src,body):
     """Items on a source page: anchors whose href matches the source's declared pattern (derived from the live form); the name is the anchor's text with tags stripped, else the href's slug in words. Nothing is guessed: the name comes from the page's own link."""
     pat=src['item_pattern']; out=[]; seen=set()
+    if re.search(r'href=|data-|<',pat):
+        # A whole-tag pattern (job boards, Florida Trend, BizBuySell) carries its own groups: the first is the link or id, the second the name.
+        for m in re.finditer(pat,body,re.S|re.I):
+            g=[x for x in m.groups() if x]
+            if not g: continue
+            u=html.unescape(g[0]); t=re.sub(r'\s+',' ',html.unescape(g[1])).strip() if len(g)>1 else ''
+            if re.search(r'[<>\s]|&sa=|&ved=',u) or u in seen: continue
+            seen.add(u); card=card_text(body,m.start(),m.end())
+            rev=re.search(r'\$\s?([\d.,]+)\s?(million|M|billion|B)\b',card,re.I); fig=float(rev.group(1).replace(',',''))*(1e9 if rev.group(2).lower().startswith('b') else 1e6) if rev else None
+            out.append((u,t,bool(re.search(FL,card)),card[:300],fig))
+        return out
     for m in re.finditer(r'<a\b[^>]*href="('+pat+r')"[^>]*>(.*?)</a>',body,re.S|re.I):
         u=html.unescape(m.group(1)); 
         if re.search(r'[<>\s]|&sa=|&ved=|/feed/?$|oembed',u) or u in seen: continue

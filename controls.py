@@ -6,7 +6,7 @@ PLANT={'hig':('<a href="https://hig.com/portfolio/acme-foods/">Acme Foods</a><a 
  'suncap':('<a href="https://www.suncappart.com/portfolio/beta-logistics/">Beta Logistics</a>',[('https://www.suncappart.com/portfolio/beta-logistics/','Beta Logistics')]),
  'trivest':('<a href="https://www.trivest.com/portfolio/gamma-marine/">Gamma Marine</a>',[('https://www.trivest.com/portfolio/gamma-marine/','Gamma Marine')]),
  'comvest':('<a href="https://www.comvest.com/portfolio/delta-health/">Delta Health</a>',[('https://www.comvest.com/portfolio/delta-health/','Delta Health')]),
- 'boyne':('<a href="https://boynecapital.com/portfolio/epsilon-spices/">Epsilon Spices</a>',[('https://boynecapital.com/portfolio/epsilon-spices/','Epsilon Spices')]),
+ 'boyne':('<a href="https://boynecapital.com/portfolio-epsilon-spices/">Epsilon Spices</a>',[('https://boynecapital.com/portfolio-epsilon-spices/','Epsilon Spices')]),
  'florida_trend':('<a href="https://www.floridatrend.com/article/12345/zeta-acquired">Zeta</a> https://www.floridatrend.com/article/12345/&sa=U <div>https://www.floridatrend.com/article/1/</div>',[('https://www.floridatrend.com/article/12345/zeta-acquired','')]),
  'bizbuysell':('<a href="https://www.bizbuysell.com/Business-Opportunity/eta-co-inc/123/">Eta Co Inc</a>',[('https://www.bizbuysell.com/Business-Opportunity/eta-co-inc/123/','Eta Co Inc')]),
  'indeed':('<a data-jk="abcdef1234" href="/x"><span title="Controller - Theta Industries">Controller</span></a>',None),
@@ -16,8 +16,12 @@ def probe_all():
     out={}
     for p,v in D['practices'].items():
         for src in v['sources']:
-            page,expect=PLANT[src['id']]; got=discovery.items(src,page); other=discovery.items(src,'<a href="https://example.com/x">x</a>')
+            page,expect=PLANT[src['id']]; got=[(g[0],g[1]) for g in discovery.items(src,page)]; other=discovery.items(src,'<a href="https://example.com/x">x</a>')
             ok=(got==expect if expect is not None else len(got)>0) and other==[]
             out[src['id']]={'practice':p,'classes':['the source\u2019s own link form / a page of another form','a clean href / a malformed tail (Florida Trend)'],'planted_items':expect,'parsed':got,'other_form_parsed':other,'result':'PROBE PASSED' if ok else 'PROBE FAILED'}
     return out
-if __name__=='__main__': print(json.dumps(probe_all(),indent=1,ensure_ascii=False))
+if __name__=='__main__':
+    r=probe_all(); print(json.dumps(r,indent=1,ensure_ascii=False))
+    bad=[k for k,v in r.items() if v['result']!='PROBE PASSED']
+    print('controls: %d of %d probes passed'%(len(r)-len(bad),len(r))+(' · failed '+', '.join(bad) if bad else ''))
+    sys.exit(1 if bad else 0)

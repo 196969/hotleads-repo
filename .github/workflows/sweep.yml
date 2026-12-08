@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Gate — the integrity stops (a stop fails the sweep)
         run: python3 gate.py check
+      - name: Source controls — every discovery source's known-answer probe (a failed probe fails the sweep)
+        run: python3 controls.py > controls-out.json; tail -1 controls-out.json
       - name: Founders 72 lenses — seat readings on every part (reported, not blocking)
         if: always()
         run: |
