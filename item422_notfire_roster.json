@@ -1,6 +1,6 @@
 {
- "_doc": "Founders 72 roster for the HOT Leads programme (Item 320 ruling, 29 Oct 2026): every seat, its weight and the field it reads per part. A seat with no field for a part reads Blind by rule. Read by f72seats.py; never remembered. Corrected 29 Oct 2026: five brief-named seats already existed in the lens roster (The purpose of a business is to create a customer, Trust earns the right to advise, Price the value, never the hour, Find the constraint; everything else waits on it, Security is a process, not a product) and had been added twice; merged, one seat each.",
- "governing_weight": 10.0,
+ "_doc": "Item 422 NOT-FIRE case: the live roster plus three struck seats that the app does not hold; the eval must FAIL on it.",
+ "governing_weight": 11.0,
  "seats": [
   {
    "seat": "chair",
@@ -10,9 +10,31 @@
    "origin": "Dash Founders lens roster"
   },
   {
+   "seat": "mindset",
+   "name": "Chief Advisor to the Chair",
+   "weight": 13.0,
+   "domain": "advisory",
+   "origin": "Chair rulings, 1 Dec 2026 (Item 530): Chief Advisor to the Chair holds the Mindset seat as Chief Advisor to the Chair, directly after the Chair; the former mindset holder steps out and stays a brief lens",
+   "holder": "Chief Advisor to the Chair"
+  },
+  {
+   "seat": "platform",
+   "name": "Platform",
+   "weight": 12.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "velocity",
+   "name": "Velocity",
+   "weight": 12.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
    "seat": "L1",
    "name": "Legal seat L1",
-   "weight": 10.0,
+   "weight": 11.0,
    "domain": "legal",
    "origin": "Dash Founders lens roster",
    "fields_by_part": {
@@ -23,48 +45,101 @@
   {
    "seat": "L2",
    "name": "Legal seat L2",
-   "weight": 10.0,
+   "weight": 11.0,
    "domain": "legal",
    "origin": "Dash Founders lens roster"
   },
   {
    "seat": "A1",
    "name": "Accounting seat A1",
-   "weight": 10.0,
+   "weight": 11.0,
    "domain": "accounting",
    "origin": "Dash Founders lens roster"
   },
   {
    "seat": "A2",
    "name": "Accounting seat A2",
-   "weight": 10.0,
+   "weight": 11.0,
    "domain": "accounting",
    "origin": "Dash Founders lens roster"
   },
   {
+   "seat": "sales",
+   "name": "Sales cures all",
+   "weight": 11.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "planverify",
+   "name": "Plan, then verify the work",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster · Chair ruling 29 Nov 2026 (Item 521), replacing seat edick"
+  },
+  {
+   "seat": "swlev",
+   "name": "Software leverage",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "userplat",
+   "name": "User-first platform",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "learn",
+   "name": "Learn-it-all",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "companion",
+   "name": "Contained companion",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "frontier",
+   "name": "Frontier",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "trust",
+   "name": "Trust by design",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "aigov",
+   "name": "AI governance to a published standard, in every state",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster"
+  },
+  {
+   "seat": "securityprocess",
+   "name": "Security is a process, not a product",
+   "weight": 10.0,
+   "domain": "advisory",
+   "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
+   "fields_by_part": {
+    "6": "containment and failure modes",
+    "7": "containment and failure modes"
+   }
+  },
+  {
    "seat": "capital",
    "name": "Capital",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "mindset",
-   "name": "Mindset",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "velocity",
-   "name": "Velocity",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "platform",
-   "name": "Platform",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
@@ -79,13 +154,6 @@
   {
    "seat": "distribution",
    "name": "Distribution",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "frontier",
-   "name": "Frontier",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
@@ -125,50 +193,8 @@
    }
   },
   {
-   "seat": "sales",
-   "name": "Sales cures all",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
    "seat": "cashsb",
    "name": "Cash scoreboard",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "learn",
-   "name": "Learn-it-all",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "swlev",
-   "name": "Software leverage",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "userplat",
-   "name": "User-first platform",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "companion",
-   "name": "Contained companion",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "trust",
-   "name": "Trust by design",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
@@ -328,7 +354,7 @@
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "branson",
+   "seat": "badlyserved",
    "name": "Serve the badly served, bet small",
    "weight": 10.0,
    "domain": "advisory",
@@ -354,35 +380,35 @@
    }
   },
   {
-   "seat": "blakely",
+   "seat": "rejectiondata",
    "name": "Rejection is data",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "saintjohn",
+   "seat": "audiencehero",
    "name": "The audience is the hero",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "vaynerchuk",
+   "seat": "attention",
    "name": "Attention is the only asset",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "murphy",
+   "seat": "enteredonce",
    "name": "Entered once, read everywhere",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "jain",
+   "seat": "pricerisk",
    "name": "Price the risk, say no",
    "weight": 10.0,
    "domain": "advisory",
@@ -408,92 +434,78 @@
    }
   },
   {
-   "seat": "rose",
+   "seat": "shipdoc",
    "name": "A shipment is a document first",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "edick",
-   "name": "Execution before preparation",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "hesch",
+   "seat": "taxposition",
    "name": "Tax position, elections, and what survives examination",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "carlzon",
+   "seat": "momenttruth",
    "name": "The moment of truth — the encounter that earns the next one",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "bock",
+   "seat": "hireevidence",
    "name": "Hiring on evidence, paying for contribution, proving the process",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "tufte",
+   "seat": "honestfigure",
    "name": "Whether a figure is shown honestly or merely shown",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "ballard",
+   "seat": "lastplanner",
    "name": "The last planner — whether a schedule was committed to or only published",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "deming",
+   "seat": "variation",
    "name": "Variation is the enemy, and the process owns the defect",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "kerzner",
+   "seat": "earnedvalue",
    "name": "Scope, baseline and earned value — maturity over heroics",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "kroc",
+   "seat": "unitruns",
    "name": "The unit must run identically without the founder in it",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "skou",
+   "seat": "landedcost",
    "name": "Landed cost is the only cost — ocean, air, duty, and the law that moves them",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "tabassi",
-   "name": "AI governance to a published standard, in every state",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster"
-  },
-  {
-   "seat": "drucker",
-   "name": "Principle not yet recorded (B)",
+   "seat": "createcustomer",
+   "name": "The purpose of a business is to create a customer",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -509,8 +521,8 @@
    }
   },
   {
-   "seat": "maister",
-   "name": "Principle not yet recorded (C)",
+   "seat": "trustedadvisor",
+   "name": "Trust earns the right to advise",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -526,8 +538,8 @@
    }
   },
   {
-   "seat": "baker",
-   "name": "Principle not yet recorded (D)",
+   "seat": "valuepricing",
+   "name": "Price the value, never the hour",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -543,22 +555,22 @@
    }
   },
   {
-   "seat": "reichheld",
-   "name": "Principle not yet recorded (E)",
+   "seat": "loyalty",
+   "name": "Loyalty is the measure: would they recommend us?",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "warrillow",
-   "name": "Principle not yet recorded (F)",
+   "seat": "sellable",
+   "name": "Build it to run, and sell, without the owner",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "goldratt",
-   "name": "Principle not yet recorded (G)",
+   "seat": "constraint",
+   "name": "Find the constraint; everything else waits on it",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
@@ -568,26 +580,15 @@
    }
   },
   {
-   "seat": "voss",
-   "name": "Principle not yet recorded (H)",
+   "seat": "tacticalempathy",
+   "name": "Never split the difference: tactical empathy first",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "schneier",
-   "name": "Principle not yet recorded (A)",
-   "weight": 10.0,
-   "domain": "advisory",
-   "origin": "Dash Founders lens roster; fields per part added by Item 320 Section 2 (29 Oct 2026)",
-   "fields_by_part": {
-    "6": "containment and failure modes",
-    "7": "containment and failure modes"
-   }
-  },
-  {
-   "seat": "bogle",
-   "name": "Principle not yet recorded (I)",
+   "seat": "costsmatter",
+   "name": "Costs matter: keep it simple, stay the course",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster; fields per part merged from the duplicate seat P5 (fault #24, 30 Oct 2026)",
@@ -603,15 +604,15 @@
    }
   },
   {
-   "seat": "tsmurphy",
-   "name": "Principle not yet recorded (J)",
+   "seat": "leanoverhead",
+   "name": "Decentralize to the bone, keep overhead lean",
    "weight": 10.0,
    "domain": "advisory",
    "origin": "Dash Founders lens roster"
   },
   {
-   "seat": "chen",
-   "name": "Principle not yet recorded (K)",
+   "seat": "compliancework",
+   "name": "A compliance program that works, not one that exists",
    "weight": 10.0,
    "domain": "advisory, reading in its ground",
    "origin": "Dash Founders lens roster",
@@ -622,57 +623,25 @@
    }
   },
   {
-   "seat": "B1",
+   "seat": "struck1",
    "name": "Struck seat X",
    "weight": 10.0,
-   "domain": "brief-named",
-   "origin": "Item 320 Section 2, added 29 Oct 2026 (weight equal to the named governing seats)",
-   "fields_by_part": {
-    "4": "evidence standard",
-    "5": "Private Equity",
-    "9": "Private Equity: every admitted PE row sits at or below the band ceiling ($25M published annual revenue) with the figure stated and its operating address evidenced on the company’s own page (test 1); fails on either absence"
-   },
-   "check_part9": {
-    "part": "9",
-    "practice": "Private Equity",
-    "check": "every admitted PE row sits at or below the band ceiling ($25M published annual revenue) with the figure stated and its operating address evidenced on the company’s own page (test 1); fails on either absence"
-   },
-   "votes": false,
-   "vote_note": "Item 323 Amendment 3 (2026-10-31): duplicates a member already seated in The Founders; reading kept on record, does not vote. Its theme seat sits inside the 72 and reads Blind until item 307 names it.",
-   "item307": "Item 307 (2026-10-31): theme seat not established by this roster — no record or field names the seat this entry duplicates; stays non-voting, reading kept on record; its theme seat reads Blind."
+   "domain": "advisory",
+   "origin": "planted: a struck seat"
   },
   {
-   "seat": "P2",
+   "seat": "struck2",
    "name": "Struck seat Y",
    "weight": 10.0,
-   "domain": "brief-named",
-   "origin": "Item 320 Section 2, added 29 Oct 2026 (weight equal to the named governing seats)",
-   "fields_by_part": {
-    "3": "Acquisitions",
-    "5": "Acquisitions",
-    "9": "Acquisitions: every admitted Acquisitions row sits at or below the band ceiling ($25M published annual revenue) with the figure stated; fails on any admitted row above the ceiling or with no figure"
-   },
-   "check_part9": {
-    "part": "9",
-    "practice": "Acquisitions",
-    "check": "every admitted Acquisitions row sits at or below the band ceiling ($25M published annual revenue) with the figure stated; fails on any admitted row above the ceiling or with no figure"
-   },
-   "votes": false,
-   "vote_note": "Item 323 Amendment 3 (2026-10-31): duplicates a member already seated in The Founders; reading kept on record, does not vote. Its theme seat sits inside the 72 and reads Blind until item 307 names it.",
-   "item307": "Item 307 (2026-10-31): theme seat not established by this roster — the records label the “Sales cures all” reading “out-prepare”, which is no seat’s name; stays non-voting, reading kept on record; its theme seat reads Blind."
+   "domain": "advisory",
+   "origin": "planted: a struck seat"
   },
   {
-   "seat": "P9",
+   "seat": "struck3",
    "name": "Struck seat Z",
    "weight": 10.0,
-   "domain": "brief-named",
-   "origin": "Item 320 Part 9 brief, added 29 Oct 2026 (weight equal to the named governing seats)",
-   "fields_by_part": {},
-   "note": "Part 9 ground withdrawn by the second edition’s Section 2 table; reads Blind by rule on Part 9",
-   "votes": false,
-   "vote_note": "Item 323 Amendment 3 (2026-10-31): duplicates a member already seated in The Founders; reading kept on record, does not vote. Its theme seat sits inside the 72 and reads Blind until item 307 names it.",
-   "part9_decision": "Item 307 (2026-10-31), outcome (b): Blind by construction. No Part 9 check is defined for this seat; it reads Blind on Part 9 until one exists. Basis, read in this roster: the Part 9 ground was withdrawn by the second edition’s Section 2 table (record of 2026-10-30, step 9.0, and this entry’s own note). Supplying a check would reverse that recorded withdrawal and would also require the instrument’s Part 9 column map (f72seats.py) to carry a “People, process, product” column, which it does not.",
-   "item307": "Item 307 (2026-10-31): theme seat not established by this roster — the records label the “People, process, product” readings “process”, one word of seat “ppp” (“People, process, product”) and not its name; a partial match is not a reading, so the seat is not named; stays non-voting; and on Part 9 it would read Blind regardless (outcome (b))."
+   "domain": "advisory",
+   "origin": "planted: a struck seat"
   }
  ],
  "standing_rules": [
@@ -702,7 +671,7 @@
   {
    "date": "2026-10-29",
    "part": 9,
-   "seat": "Struck seat Z",
+   "seat": "the “People, process, product” seat",
    "reading": "Blind, then Pass",
    "class": "instrument-label fault",
    "note": "the seat reader imported practice.py, which opens practice-classes.json relative to the working directory; the keyword set never loaded and the seat read Blind. The reader now parses the keyword set from the file text. The instrument, not the data, was wrong."
@@ -1542,7 +1511,7 @@
     "§2.1 merges applied: P1 Richard “Serve the badly served, bet small” → branson; P4 Price the risk, say no → jain (fields_by_part and check_part9 moved; the duplicate entries retired after merge, readings carried on the original seat)",
     "Amendment 3: B1, P2, P3, P9 marked votes:false — readings kept on record; their four theme seats are unnamed (item 307) and read Blind",
     "File after merge: 76 entries, 765.0; council: 72 seats, 725.0 (Chair included)",
-    "Known gap against item 307: P9 Struck seat Z carries no check_part9 key; not merged in this pass"
+    "Known gap against item 307: P9 the “People, process, product” seat carries no check_part9 key; not merged in this pass"
    ],
    "merges": [
     {
@@ -1588,9 +1557,9 @@
     }
    ],
    "not_named": {
-    "B1 Struck seat X": "no roster text names the seat",
-    "P2 Struck seat Y": "the roster’s label “out-prepare” matches no seat name",
-    "P9 Struck seat Z": "the roster’s label “process” is one word of seat “ppp”, not its name — partial match held as not established"
+    "B1 the “Capital” seat": "no roster text names the seat",
+    "P2 the “Sales cures all” seat": "the roster’s label “out-prepare” matches no seat name",
+    "P9 the “People, process, product” seat": "the roster’s label “process” is one word of seat “ppp”, not its name — partial match held as not established"
    },
    "file_after": "75 entries, 755.0",
    "council": "72 seats, 725.0 (Chair included)"
