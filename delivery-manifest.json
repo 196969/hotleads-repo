@@ -1,12 +1,12 @@
 {
- "item": "Tracker alignment, 9 Dec 2026: The Peachbark Winery and BITCO Insurance added; P.J. Hoerr tracker line carried to the kept row",
+ "item": "Prospect replies logged, 9 Dec 2026: Warady & Davis automatic reply and Safariland ticket acknowledgement",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "f4065e3",
+ "base": "10b7768",
  "date": "2026-12-09",
- "purpose": "The Chair, 9 Dec 2026: the Business Development Excel trackers and HOT Leads 100% aligned. The Peachbark Winery (tracker no. 455) and BITCO Insurance Companies (no. 456), each sent its Week 1 first email on 9 Dec 2026 and added to the Illinois BD Tracker V3 on the Chair's word, enter illinois-expansion.html as rows 81 and 82, Tier B, Unverified, with their tracker lines and the addresses their own sites publish. P.J. Hoerr's tracker line (no. 420) was on the retired duplicate in the archive; it is carried to illinois-expansion.html row 35, the row kept for the company. Count line and index figures re-measured: expansion rows 797 to 799, dialable A and B 6,290 to 6,292, call-ready 936 to 938, Illinois 452 to 454.",
+ "purpose": "The Chair, 9 Dec 2026: log what came back from the 9 Dec prospect emails. Warady & Davis (Illinois BD Tracker V3 no. 274) sent an automatic out-of-office reply; Safariland (Florida BD Tracker V3 no. 289) sent a customer-care ticket acknowledgement, #1400316. Each row's tracker line gains one sentence; neither is a STOP, and no address or count changes.",
  "files": [
-  "illinois-expansion.html",
-  "index.html"
+  "florida.html",
+  "illinois.html"
  ]
 }
