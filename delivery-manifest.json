@@ -1,15 +1,20 @@
 {
- "item": "Florida tracker sync, Week 1 and Week 2, 7 Dec 2026",
+ "item": "Tracker sync, 9 Dec 2026: Week 1 first emails of 7 and 9 Dec and the 9 Dec bounces",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "5a3a50b",
- "date": "2026-12-07",
- "purpose": "The Chair, 7 Dec 2026: HOT Leads match the Florida BD Tracker V3 for every Week 1 and Week 2 touch. 564 Florida companies carry a Florida BD Tracker V3 line read 2026-12-07 with their send status, logged from Outlook Sent Items: Week 1 first emails of 23 and 25 Nov and 3 and 6 Dec, and Week 2 follow-ups of 3 and 6 Dec. 76 addresses enter their rows. Eight bounced or stopped addresses are off the pages: seven bounces hashed onto suppression-hashed.json, and Paulo Folster's STOP address, already hashed on 6 Dec, removed from his row. Index call-ready count 613 to 687.",
+ "base": "d0b7942",
+ "date": "2026-12-09",
+ "purpose": "The Chair, 9 Dec 2026: HOT Leads match the Florida, Georgia, Illinois and Texas BD Tracker V3 files for every Week 1 first email of 7 and 9 Dec 2026. 267 company rows carry a tracker line read 2026-12-09 with their send status: 184 of the 186 first emails of 9 Dec (two Illinois companies, The Peachbark Winery and BITCO Insurance Companies, sit on no tracker and no HOT Leads page) and the 84 of the 7 Dec late batch (Florida 33, Illinois 26, Texas 25). 255 addresses enter their rows; two Gmail addresses stay on the trackers only. Seven 9 Dec bounces are hashed onto suppression-hashed.json and no readable copy is on any page. Index call-ready count 687 to 936; Illinois verified call-ready 99 to 135.",
  "files": [
-  "florida-bd-three-industries.html",
   "florida-expansion.html",
   "florida.html",
+  "georgia-expansion.html",
+  "georgia.html",
+  "illinois-expansion.html",
+  "illinois.html",
   "index.html",
-  "suppression-hashed.json"
+  "suppression-hashed.json",
+  "texas-expansion.html",
+  "texas.html"
  ]
 }

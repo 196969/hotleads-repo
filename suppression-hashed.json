@@ -1,7 +1,7 @@
 {
  "list": "DashRite Advisory — outreach suppression list, hashed route",
  "format": "entries[] carry only the SHA-256 of the lower-case, trimmed address (scope address) or domain (scope domain). No readable address or domain is published. Every send page reads this file before an address becomes actionable; if it cannot be read, every address is held.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "entries": [
   {
    "scope": "address",
@@ -98,6 +98,48 @@
    "sha256": "50b7f2cafebed65439390cbba084a248dd7286cfd1e810493d8bc69dd59ea969",
    "reason": "Bounced 2026-12-03; removed from the tracker",
    "added": "2026-12-07"
+  },
+  {
+   "scope": "address",
+   "sha256": "015045c17f7491cb051cbb68b882b759e391b2c195c0dea401fbbe1483892421",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "3dd434972740cd934fd8779f6f47b1c92abb740042f320456a990e8feb84ff6b",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "71016478f077c47a44c9660bda6053e046b49d83f377cfca455059f4cce82bc4",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "22d2c02d158791044a245bab741be87852b4c957b9d2ef819873991847c6cb0f",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "5c115fdab5e4732d9de7f64a4df554d6808ffed46b240c62f81221c7ab0ba62b",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "fa9e65c468048b0480aa93135ffc452100471595186c4f04742469c037bfd3ec",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "233edb36e4831b21eb9f8e7953d80b09b0d847de4f9ccdc18f49013c339bdd0c",
+   "reason": "Bounced 2026-12-09; removed from the tracker",
+   "added": "2026-12-09"
   }
  ]
 }
