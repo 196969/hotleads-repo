@@ -1,20 +1,12 @@
 {
- "item": "Tracker sync, 9 Dec 2026: Week 1 first emails of 7 and 9 Dec and the 9 Dec bounces",
+ "item": "Tracker alignment, 9 Dec 2026: The Peachbark Winery and BITCO Insurance added; P.J. Hoerr tracker line carried to the kept row",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "d0b7942",
+ "base": "f4065e3",
  "date": "2026-12-09",
- "purpose": "The Chair, 9 Dec 2026: HOT Leads match the Florida, Georgia, Illinois and Texas BD Tracker V3 files for every Week 1 first email of 7 and 9 Dec 2026. 267 company rows carry a tracker line read 2026-12-09 with their send status: 184 of the 186 first emails of 9 Dec (two Illinois companies, The Peachbark Winery and BITCO Insurance Companies, sit on no tracker and no HOT Leads page) and the 84 of the 7 Dec late batch (Florida 33, Illinois 26, Texas 25). 255 addresses enter their rows; two Gmail addresses stay on the trackers only. Seven 9 Dec bounces are hashed onto suppression-hashed.json and no readable copy is on any page. Index call-ready count 687 to 936; Illinois verified call-ready 99 to 135.",
+ "purpose": "The Chair, 9 Dec 2026: the Business Development Excel trackers and HOT Leads 100% aligned. The Peachbark Winery (tracker no. 455) and BITCO Insurance Companies (no. 456), each sent its Week 1 first email on 9 Dec 2026 and added to the Illinois BD Tracker V3 on the Chair's word, enter illinois-expansion.html as rows 81 and 82, Tier B, Unverified, with their tracker lines and the addresses their own sites publish. P.J. Hoerr's tracker line (no. 420) was on the retired duplicate in the archive; it is carried to illinois-expansion.html row 35, the row kept for the company. Count line and index figures re-measured: expansion rows 797 to 799, dialable A and B 6,290 to 6,292, call-ready 936 to 938, Illinois 452 to 454.",
  "files": [
-  "florida-expansion.html",
-  "florida.html",
-  "georgia-expansion.html",
-  "georgia.html",
   "illinois-expansion.html",
-  "illinois.html",
-  "index.html",
-  "suppression-hashed.json",
-  "texas-expansion.html",
-  "texas.html"
+  "index.html"
  ]
 }
