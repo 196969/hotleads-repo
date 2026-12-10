@@ -1,7 +1,7 @@
 {
  "list": "DashRite Advisory — outreach suppression list, hashed route",
  "format": "entries[] carry only the SHA-256 of the lower-case, trimmed address (scope address) or domain (scope domain). No readable address or domain is published. Every send page reads this file before an address becomes actionable; if it cannot be read, every address is held.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "entries": [
   {
    "scope": "address",
@@ -140,6 +140,30 @@
    "sha256": "233edb36e4831b21eb9f8e7953d80b09b0d847de4f9ccdc18f49013c339bdd0c",
    "reason": "Bounced 2026-12-09; removed from the tracker",
    "added": "2026-12-09"
+  },
+  {
+   "scope": "address",
+   "sha256": "18b17d236d48086df901cdb307d9543c5275325dfdf88938ba4ffec49beada84",
+   "reason": "Bounced 2026-12-10 (address no longer in service); tracker removal owed",
+   "added": "2026-12-10"
+  },
+  {
+   "scope": "address",
+   "sha256": "1e91457231298675035fc44c800e6d538d7de0e4b2b927ce9e7d46e13538de8b",
+   "reason": "Bounced 2026-12-10 (recipient not found); tracker removal owed",
+   "added": "2026-12-10"
+  },
+  {
+   "scope": "address",
+   "sha256": "7bb5bc3296f2a66e15176cb6f6226b6a2a41b4a7d57ee3736619eea178300db5",
+   "reason": "Rejected 2026-12-10 by recipient spam filter (550 5.7.350); hold, tracker removal owed",
+   "added": "2026-12-10"
+  },
+  {
+   "scope": "address",
+   "sha256": "c3bce0f02c79b6cb939b5a25f3b998a890d36b751750c5682b5ed38acf8b38a1",
+   "reason": "Rejected 2026-12-10 by recipient spam filter; hold, tracker removal owed",
+   "added": "2026-12-10"
   }
  ]
 }
