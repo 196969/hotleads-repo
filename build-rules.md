@@ -1,6 +1,7 @@
 # Build rules carried as files (Build Stack v4 ch.41 item 1) — each a Chair ruling, dated
 - Item 381 (9 Nov 2026): a public repository holds no governance records. State files, ballots and briefs go to the Complete Package; build-config.json points the state file outside the repository tree.
-- Item 368 (2 Nov 2026): the app roster (`_councilRoster()` in Dash) is the Founders 72 ballot: 72 seats, 725.0.
+- Item 368 (2 Nov 2026): the app roster (`_councilRoster()` in Dash) is the Founders 72 ballot: 72 seats, 725.0. Superseded 11 Dec 2026 by Item 559: 72 seats, 737.0, with the Board of Advisors.
 - Google/Gmail (9 Nov 2026): the rule governs communication channels (mail, drive, calendar, forms, login); not a browser voice name matched by Bella's guard, not the analytics record.
 - Gate (5 Nov 2026): raw plus a fresh clone agreeing; the API tree is third when it answers, its refusal recorded with status and time; exit codes are read from the program.
 - A Chair's figure is a claim, and so is the build session's: measure it before acting on it.
+- Item 559 (11 Dec 2026): founders-roster.json carries three tiers, read and never typed: the council of 63 seats at 10 (630.0), the Board of Advisors of 8 seats at 92.0 (Chief Advisor mindset 13; platform and velocity 12; L1, L2, A1, A2 and sales 11 each), and the Chair at 15. Total 737.0. A Board veto needs more than half of 92 (line 46.5); a tie goes to the Chief Advisor's side; a Blind seat casts nothing; the Chair rules last. Dash holds the veto logic; this roster must agree with Dash's `_councilRoster()` seat for seat.
