@@ -1,0 +1,788 @@
+{
+ "market": "illinois",
+ "page": "illinois-expansion.html",
+ "schema": "outreach v2 — keyed by the row key (# cell) of illinois-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "cadence": {
+  "days": [
+   0,
+   3,
+   8,
+   15,
+   25,
+   40
+  ],
+  "labels": [
+   "First approach",
+   "A second angle",
+   "The one-page proof",
+   "A short, direct ask",
+   "The call, from the published number",
+   "Close the loop"
+  ],
+  "rule": "Week N of the BD trackers is touch N; touch 5 is the call"
+ },
+ "built": "ledger.py build from the rows of illinois-expansion.html; zero web reads",
+ "rows": {
+  "6": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "elarson@mel-o-cream.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Mel-O-Cream Donuts International",
+   "ground": "Wholesale donuts / bakery · food",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "7": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "robert.schroeder@pbclinear.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "PBC Linear (Pacific Bearing Company)",
+   "ground": "Linear bearings / guides · manufacturing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "10": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "info@nudo.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Nudo Products, Inc.",
+   "ground": "Laminated panels / building products · manufacturing",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "18": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "terrybaum@ottobaum.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Otto Baum Company, Inc.",
+   "ground": "Masonry / concrete / construction · manufacturing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "26": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "delene.bane@meoi.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Martin Equipment of Illinois, Inc.",
+   "ground": "John Deere construction/ag dealer · distribution",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "29": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "bfoster@birkeys.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Birkey's Farm Store, Inc.",
+   "ground": "Case IH ag equipment dealer · distribution",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "35": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "nickh@pjhoerr.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "P.J. Hoerr, Inc.",
+   "ground": "Commercial construction / concrete · manufacturing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "36": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": null,
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [
+    {
+     "code": "stop",
+     "date": "2026-11-25",
+     "by": "tracker",
+     "note": "the contact asked not to be emailed again"
+    }
+   ],
+   "terminal": {
+    "state": "stop",
+    "reason": "STOP received — never written to again",
+    "date": "2026-11-25"
+   },
+   "company": "Hagerty Brothers Company",
+   "ground": "Industrial / janitorial supply distribution — distribution",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "37": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "mcullinan@rccllc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "mcullinan@rccllc.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "River City Construction, L.L.C.",
+   "ground": "Commercial / industrial construction · manufacturing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "38": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "garyuftring@uftring.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "garyuftring@uftring.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Uftring Auto Group",
+   "ground": "Automotive dealer group · distribution",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "40": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "mkoenig@koenigbody.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Koenig Body & Equipment, Inc.",
+   "ground": "Truck bodies / equipment upfit · manufacturing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "41": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "mwilliams@alucasiron.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "A. Lucas & Sons Steel",
+   "ground": "Structural steel fabrication · manufacturing",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "42": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "jknepp@jtecindustries.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "JTEC Industries, Inc.",
+   "ground": "Material-handling equipment · manufacturing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "43": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "lhampton@hamptonsshowrooms.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Hampton Distributing Co.",
+   "ground": "Foodservice / grocery distribution · distribution",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "53": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "dave.marcucci@gonnella.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Gonnella Baking Company",
+   "ground": "Food & Beverage Processing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "59": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "johnfellowes@fellowes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "johnfellowes@fellowes.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Fellowes Brands",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "61": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-24",
+     "address": "art.velasquez@aztecafoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-27",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Azteca Foods, Inc.",
+   "ground": "Food & Beverage Processing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "62": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "rsierra@el-milagro.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "El Milagro, Inc.",
+   "ground": "Food & Beverage Processing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "63": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "dstramaglia@supremelobster.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Supreme Lobster & Seafood Co.",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "64": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "soscannlain@fortunefishco.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "soscannlain@fortunefishco.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Fortune Fish & Gourmet",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "65": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-06",
+     "address": "stevet@testaproduce.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "stevet@testaproduce.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-14",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Testa Produce, Inc.",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "68": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "sales@chicagotube.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "sales@chicagotube.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Chicago Tube & Iron Company",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "73": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "emily@eatevergreen.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "emily@eatevergreen.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Evergreen",
+   "ground": "Food & Beverage Processing",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "74": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "info@foodbyfare.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "info@foodbyfare.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "FARE",
+   "ground": "Food & Beverage Processing",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "76": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "anant@groomie.club",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "anant@groomie.club",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Groomie",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "77": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "hello@houndsy.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "hello@houndsy.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Houndsy",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "79": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "kyle.heyen@promowise.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "kyle.heyen@promowise.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Promowise",
+   "ground": "Brand, Marketing & Design",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "80": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "cdamm@rsd-construction.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "RSD Construction",
+   "ground": "Construction & Specialty Trades",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "81": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "admin@peachbarkwinery.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "The Peachbark Winery",
+   "ground": "Winery · café · Alto Pass",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "82": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "info@bitco.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "BITCO Insurance Companies (Old Republic Bitco)",
+   "ground": "Commercial insurance · Old Republic group",
+   "tier": "B",
+   "status": "Unverified"
+  }
+ }
+}

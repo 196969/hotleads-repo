@@ -1,0 +1,879 @@
+{
+ "market": "florida",
+ "page": "florida-expansion.html",
+ "schema": "outreach v2 — keyed by the row key (# cell) of florida-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "cadence": {
+  "days": [
+   0,
+   3,
+   8,
+   15,
+   25,
+   40
+  ],
+  "labels": [
+   "First approach",
+   "A second angle",
+   "The one-page proof",
+   "A short, direct ask",
+   "The call, from the published number",
+   "Close the loop"
+  ],
+  "rule": "Week N of the BD trackers is touch N; touch 5 is the call"
+ },
+ "built": "ledger.py build from the rows of florida-expansion.html; zero web reads",
+ "rows": {
+  "1": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jeffjr@globetrailers.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Globe Trailers",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "2": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "peter.pero@perofamilyfarms.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-06",
+     "address": "peter.pero@perofamilyfarms.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-03",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Pero Family Farms Food Company",
+   "ground": "Food & Beverage Processing",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "3": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "smeaney@tampamaid.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "smeaney@tampamaid.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Tampa Maid Foods",
+   "ground": "Food & Beverage Processing",
+   "tier": "B",
+   "status": "Downgraded"
+  },
+  "4": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "samarledge@mdisales.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Manufacturers Distributor, Inc. (mdi)",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "5": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mike@cfdflooring.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Commercial Flooring Distributors (CFD)",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "6": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "dpenland@cypresstruck.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Cypress Truck Lines",
+   "ground": "Transportation & Logistics",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "7": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "jeff@schwendinc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "jeff@schwendinc.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Schwend, Inc.",
+   "ground": "Transportation & Logistics",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "8": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "American Tool & Mold",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "9": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "charlie@doudney.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Doudney Sheet Metal Works",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "10": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "sking@fabcometal.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Fabco Metal Products",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "11": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "aj@floridametalcraft.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Florida Metal Craft",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "12": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "admin@chanceymetals.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Chancey Metals",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "13": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "daymon@eastcoastmetals.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "East Coast Metal Structures",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "15": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "yehuda@royalfoodfl.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "yehuda@royalfoodfl.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Royal Food Distributors",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "17": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "scooley@nylacarb.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-06",
+     "address": "scooley@nylacarb.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-03",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Nylacarb Corporation",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "18": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Cox Distributing (Uncle Matt's adjacency)",
+   "ground": "Food & Beverage Processing",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "19": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Southern Companies",
+   "ground": "Transportation & Logistics",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "20": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "nwhitney@transphos.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Trans-Phos",
+   "ground": "Transportation & Logistics",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "21": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "mvenson@fmxtruck.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "mvenson@fmxtruck.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "FMX, Inc.",
+   "ground": "Transportation & Logistics",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "22": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "gianni@primelinedist.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Prime Line Distributors",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "23": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "iyad@gfcus.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Global Food Corp.",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "24": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "mike.gilardi@thefatherstable.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "mike.gilardi@thefatherstable.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "The Father's Table",
+   "ground": "Food & Beverage Processing",
+   "tier": "B",
+   "status": "Downgraded"
+  },
+  "25": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "thoversen@comarco.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Comarco Products",
+   "ground": "Food & Beverage Processing",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "26": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "morris@hhproductscompany.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "H&H Products Company",
+   "ground": "Food & Beverage Processing",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "27": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Intrepid Powerboats",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "28": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "joe@contenderboats.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Contender Boats",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "31": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Pipe Welders Marine",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "32": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Aero Precision Products",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "33": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jeffd@southernspring.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Southern Spring & Stamping",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "34": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "faldun@solutionsmfg.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Solutions Manufacturing",
+   "ground": "Manufacturing & Industrial",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "35": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Enser Corporation",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "36": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "HAYDU (MD3 Company)",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "37": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rob.metzger@brandlabelinc.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Brand Label Inc.",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "38": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "steve@rittersprinting.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Ritter's Printing & Packaging",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "39": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "peter@tagsandlabels.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Tags & Labels Printing",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "40": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "company": "Conimar Corporation",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Downgraded"
+  },
+  "41": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "blair@howardwholesale.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "blair@howardwholesale.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Howard Grocery Company",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "42": {
+   "source": "BD Tracker V3 line read 2026-12-07",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "tmingus@quantum-distributors.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "phone only",
+   "next": "2026-12-06",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Quantum Distributors",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Unverified"
+  },
+  "43": {
+   "source": "BD Tracker V3 line read 2026-11-15",
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "contact": "none on file",
+   "company": "Mr. Greens Produce",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  }
+ }
+}

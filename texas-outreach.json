@@ -1,7 +1,780 @@
 {
  "market": "texas",
- "schema": "outreach v1 — keyed by the row key (# cell); touches[{n,date,address,by}], dispositions[{code,date,user,note,next}], terminal{state,reason,date}, next, by",
- "created": "2026-11-01",
- "rows": {},
- "_note": "Item 353: created empty so the page’s outreach read returns 200 instead of 404; no touch is recorded here yet."
+ "page": "texas.html",
+ "schema": "outreach v2 — keyed by the row key (# cell) of texas.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "cadence": {
+  "days": [
+   0,
+   3,
+   8,
+   15,
+   25,
+   40
+  ],
+  "labels": [
+   "First approach",
+   "A second angle",
+   "The one-page proof",
+   "A short, direct ask",
+   "The call, from the published number",
+   "Close the loop"
+  ],
+  "rule": "Week N of the BD trackers is touch N; touch 5 is the call"
+ },
+ "built": "ledger.py build from the rows of texas.html; zero web reads",
+ "rows": {
+  "19": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "kevin@ameritexpipe.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Ameritex Pipe & Products",
+   "ground": "Distribution & Wholesale",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "20": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "donnydemarie@cameronashleybp.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "donnydemarie@cameronashleybp.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Cameron Ashley Building Products",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "22": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "rrudolph@rudolphfoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Rudolph Foods",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "33": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-06",
+     "address": "jmcafee@r-o.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "jmcafee@r-o.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-14",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Rogers-O’Brien Construction",
+   "ground": "Construction & Specialty Trades",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "52": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "whodges@cadencemcshane.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "whodges@cadencemcshane.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Cadence McShane Construction",
+   "ground": "Construction & Specialty Trades",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "53": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-06",
+     "address": "moswald@hill-wilkinson.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "moswald@hill-wilkinson.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-14",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Hill & Wilkinson",
+   "ground": "Construction & Specialty Trades",
+   "tier": "A",
+   "status": "Reclassified"
+  },
+  "55": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "brint.ryan@gattispizza.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "brint.ryan@gattispizza.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Gattis Pizza",
+   "ground": "Multi-Site Retail",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "65": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "james.mcingvale@galleryfurniture.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "james.mcingvale@galleryfurniture.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Gallery Furniture",
+   "ground": "Multi-Site Retail",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "67": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "joe@cavenders.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "joe@cavenders.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Cavender’s Boot City",
+   "ground": "Multi-Site Retail",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "68": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "john.mccullough@jamesavery.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "john.mccullough@jamesavery.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "James Avery Artisan Jewelry",
+   "ground": "Multi-Site Retail",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "70": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "parmerlee@goldenchick.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-11-28",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Golden Chick",
+   "ground": "Multi-Site Retail",
+   "tier": "A",
+   "status": "Reclassified"
+  },
+  "80": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "ctrowbridge@bellnunnally.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "ctrowbridge@bellnunnally.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Bell Nunnally & Martin",
+   "ground": "Professional Services",
+   "tier": "B",
+   "status": "Reclassified"
+  },
+  "82": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "jmatthews@winstead.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "jmatthews@winstead.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Winstead PC",
+   "ground": "Professional Services",
+   "tier": "B",
+   "status": "Reclassified"
+  },
+  "83": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "larry.carbo@chamberlainlaw.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "larry.carbo@chamberlainlaw.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Chamberlain Hrdlicka",
+   "ground": "Professional Services",
+   "tier": "B",
+   "status": "Reclassified"
+  },
+  "84": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "gcokinos@cokinoslaw.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "gcokinos@cokinoslaw.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Cokinos Young",
+   "ground": "Professional Services",
+   "tier": "B",
+   "status": "Reclassified"
+  },
+  "91": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "rperdue@rosewd.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "rperdue@rosewd.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Rosewood Property Company",
+   "ground": "Professional Services",
+   "tier": "B",
+   "status": "Reclassified"
+  },
+  "92": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "dhernandez@huntconsolidated.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "dhernandez@huntconsolidated.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Hunt Consolidated",
+   "ground": "Professional Services",
+   "tier": "B",
+   "status": "Reclassified"
+  },
+  "97": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "CustomerService@Averitt.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Averitt Express Texas",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "98": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "jrichards@ffex.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "jrichards@ffex.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "FFE Transportation",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "100": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "blabatt@labattfood.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "blabatt@labattfood.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Labatt Food Service",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "103": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "flintprewitt@benekeith.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "flintprewitt@benekeith.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Ben E. Keith Beverages",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "111": {
+   "source": "BD Tracker V3 line read 2026-12-14",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-07",
+     "address": "felix@alamocandy.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-14",
+     "address": "felix@alamocandy.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-15",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Alamo Candy Company",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "112": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "stacivoll@texasaromatics.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Texas Aromatics",
+   "ground": "Manufacturing & Industrial",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "133": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "partnerships@racetrac.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Racetrac Texas",
+   "ground": "Multi-Site Retail",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "144": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "customerservice@sgproof.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Southern Glazer’s Texas",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "153": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "sales_info@encorewire.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Encore Wire",
+   "ground": "Construction & Specialty Trades",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "160": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "pricing@gwii.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Gulf Winds International",
+   "ground": "Distribution & Wholesale",
+   "tier": "B",
+   "status": "Unverified"
+  },
+  "174": {
+   "source": "BD Tracker V3 line read 2026-12-09",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-09",
+     "address": "corporatecoordinators@parkplace.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-12",
+   "nextTouch": {
+    "n": 2,
+    "label": "A second angle",
+    "channel": "email"
+   },
+   "company": "Park Place Dealerships",
+   "ground": "Multi-Site Retail",
+   "tier": "B",
+   "status": "Unverified"
+  }
+ },
+ "created": "2026-11-01"
 }

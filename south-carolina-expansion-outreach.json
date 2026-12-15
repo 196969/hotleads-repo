@@ -1,0 +1,26 @@
+{
+ "market": "south-carolina",
+ "page": "south-carolina-expansion.html",
+ "schema": "outreach v2 — keyed by the row key (# cell) of south-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "cadence": {
+  "days": [
+   0,
+   3,
+   8,
+   15,
+   25,
+   40
+  ],
+  "labels": [
+   "First approach",
+   "A second angle",
+   "The one-page proof",
+   "A short, direct ask",
+   "The call, from the published number",
+   "Close the loop"
+  ],
+  "rule": "Week N of the BD trackers is touch N; touch 5 is the call"
+ },
+ "built": "ledger.py build from the rows of south-carolina-expansion.html; zero web reads",
+ "rows": {}
+}
