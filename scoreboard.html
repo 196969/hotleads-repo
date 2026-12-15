@@ -23,11 +23,12 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .ta
 <h2>By industry</h2><div class="mut" style="font-size:12px">The ground line under each company name, grouped as the email composer groups it.</div><div id="byi"></div>
 <h2>By touch</h2><div id="byt"></div>
 <h2>By week of the touch</h2><div id="byw"></div>
+<h2>Opens, meetings and hand-offs (the firm record in Dash Growth)</h2><div class="mut" style="font-size:12px">Read from Dash Growth while a member of the firm is signed in (the same sign-in as the market pages). Opens count each tracked email once, however often its image loads; some mail programs block images and some load them on arrival, so the open rate is approximate. Stages are the ones shared across devices.</div><div id="cloud" class="note">Not signed in: open any market page and use the button at the bottom left to sign in, then reload this page.</div>
 <h2>Pilot: twenty named targets</h2><div id="pil"></div>
 <p><button id="bcsv">Download the by-market table (CSV)</button></p>
 </main>
 <footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
-<script src="hl-ops.js?v=20261215e"></script>
+<script src="hl-ops.js?v=20261215f"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -62,6 +63,41 @@ HLOps.load().then(function(D){
  $('pil').innerHTML='<div class="note">'+P.length+' named targets · '+pa+' with an address · '+ps+' started · '+pr+' replied · reply rate '+pct(pr,ps)+'. The pilot is read against the program’s own reply rate above; it is not compared with any other market’s figure (a market’s rate is its own).</div>';
 }).catch(function(e){$('sub').textContent='The ledgers could not be read ('+(e.message||e)+') — nothing is counted.';$('sub').classList.add('err');});
 $('bcsv').onclick=function(){HLOps.download('hot-leads-scoreboard-by-market-'+HLOps.today()+'.csv',HLOps.csv(MK,[['Market',function(r){return r[0]}],['Rows worked',function(r){return r[1].worked}],['Touches',function(r){return r[1].touches}],['First emails',function(r){return r[1].t1}],['Follow-ups',function(r){return r[1].fu}],['Replies',function(r){return r[1].replies}],['Automatic replies',function(r){return r[1].auto}],['Stops',function(r){return r[1].stops}],['Bounces',function(r){return r[1].bounced}],['Suppressed',function(r){return r[1].supp}]]))};
+})();
+</script>
+<script>
+/* Item 615 · the report screen: opens by market and week from hltouch, stages from hlrow (dash-api 024). Read only. */
+(function(){
+var API='https://dash-api-steel.vercel.app',SB='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.js',el=document.getElementById('cloud');
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function mk(pg){return String(pg||'').replace(/\.html$/,'').replace(/-expansion$/,'')}
+function wk(d){if(!d)return'—';var x=new Date(d+'T12:00:00Z');var day=(x.getUTCDay()+6)%7;x.setUTCDate(x.getUTCDate()-day);return x.toISOString().slice(0,10)}
+function pct(a,b){return b?Math.round(100*a/b)+'%':'—'}
+function table(head,rows){return '<table><thead><tr>'+head.map(function(h){return'<th>'+esc(h)+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(r,i){return'<tr'+(r.tot?' class="tot"':'')+'>'+r.c.map(function(c){return'<td>'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'}
+fetch(API+'/api/public-config').then(function(r){return r.json()}).then(function(cfg){
+ if(!cfg||!cfg.accounts||!cfg.accounts.enabled)return;
+ var s=document.createElement('script');s.src=SB;s.onload=function(){
+  var c=window.supabase.createClient(cfg.accounts.supabaseUrl,cfg.accounts.supabaseAnonKey,{auth:{persistSession:true,storageKey:'dash-hl-auth'}});
+  c.auth.getSession().then(function(r){if(!r.data||!r.data.session)return;
+   return c.rpc('dash_my_products').then(function(p){var g=(p.data||[]).filter(function(x){return x.product==='growth'})[0];if(!g){el.textContent='Signed in, but this account has no Dash Growth.';return}
+    return Promise.all([c.from('dash_items').select('data').eq('company',g.company).eq('product','growth').eq('kind','hltouch').limit(10000),
+                        c.from('dash_items').select('data').eq('company',g.company).eq('product','growth').eq('kind','hlrow').limit(10000)]).then(function(res){
+     var T=(res[0].data||[]).map(function(x){return x.data}).filter(function(d){return d&&String(d.key).indexOf('TEST-')!==0}),R=(res[1].data||[]).map(function(x){return x.data});
+     var byM={},byW={},tot={sent:0,opened:0,opens:0};
+     T.forEach(function(d){var m=mk(d.page),w=wk(d.sent),o=+d.opens||0;[byM[m]=byM[m]||{sent:0,opened:0,opens:0},byW[w]=byW[w]||{sent:0,opened:0,opens:0},tot].forEach(function(a){a.sent++;a.opens+=o;if(o)a.opened++})});
+     var ST=['Reached','Replied','Meeting','Proposal','Won','Handed to Dash CRM','Lost','Not now','Stopped'],sm={},st={};
+     R.forEach(function(d){var m=mk(d.page);sm[m]=sm[m]||{};sm[m][d.stage]=(sm[m][d.stage]||0)+1;st[d.stage]=(st[d.stage]||0)+1});
+     var h='<b>Tracked emails:</b> '+tot.sent+' · <b>opened:</b> '+tot.opened+' ('+pct(tot.opened,tot.sent)+') · <b>image loads:</b> '+tot.opens+' · <b>rows with a shared stage:</b> '+R.length+'<br>';
+     h+='<h3 style="font-size:14px;margin:12px 0 4px">Opens by market</h3>'+table(['Market','Tracked','Opened','Open rate','Image loads'],Object.keys(byM).sort().map(function(m){var a=byM[m];return{c:[m,a.sent,a.opened,pct(a.opened,a.sent),a.opens]}}).concat([{tot:1,c:['All',tot.sent,tot.opened,pct(tot.opened,tot.sent),tot.opens]}]));
+     h+='<h3 style="font-size:14px;margin:12px 0 4px">Opens by week sent (weeks start Monday)</h3>'+table(['Week of','Tracked','Opened','Open rate'],Object.keys(byW).sort().map(function(w){var a=byW[w];return{c:[w,a.sent,a.opened,pct(a.opened,a.sent)]}}));
+     h+='<h3 style="font-size:14px;margin:12px 0 4px">Shared stages by market</h3>'+table(['Market'].concat(ST),Object.keys(sm).sort().map(function(m){return{c:[m].concat(ST.map(function(x){return sm[m][x]||0}))}}).concat([{tot:1,c:['All'].concat(ST.map(function(x){return st[x]||0}))}]));
+     if(!T.length)h+='<div class="mut">No tracked email yet: the first round carrying the open image starts the count.</div>';
+     el.innerHTML=h;
+    });
+   });
+  }).catch(function(e){el.textContent='The firm record could not be read ('+(e.message||e)+').'});
+ };document.head.appendChild(s);
+}).catch(function(){el.textContent='dash-api could not be reached; the ledger tables above still stand.'});
 })();
 </script>
 </body></html>
