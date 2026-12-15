@@ -31,14 +31,20 @@
      "date": "2026-11-25",
      "address": "kevin@ameritexpipe.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-03",
+     "address": "kevin@ameritexpipe.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-02",
+   "next": "2026-12-09",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Ameritex Pipe & Products",
@@ -89,14 +95,20 @@
      "date": "2026-11-25",
      "address": "rrudolph@rudolphfoods.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-03",
+     "address": "rrudolph@rudolphfoods.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-02",
+   "next": "2026-12-09",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Rudolph Foods",
@@ -339,14 +351,20 @@
      "date": "2026-11-25",
      "address": "parmerlee@goldenchick.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-03",
+     "address": "parmerlee@goldenchick.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-02",
+   "next": "2026-12-09",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Golden Chick",
