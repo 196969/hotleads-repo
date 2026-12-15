@@ -82,6 +82,19 @@
       sel.addEventListener('change', show); sel.parentNode.appendChild(b); show();
     });
   }
+  function track() {   // Item 614 · open tracking: one token per outgoing email, made by hl_touch_log while a member is signed in
+    // HLTrack.mint([{k: company, n: week 1-6, to: address}]) answers [{k, n, token, img}]. Only an md5 of the address is stored.
+    window.HLTrack = {
+      page: PAGE,
+      img: function (t) { return '<img src="' + API + '/api/o/' + t + '.gif" width="1" height="1" alt="" style="display:block;width:1px;height:1px;border:0">'; },
+      mint: function (list) {
+        return Promise.all((list || []).map(function (x) {
+          return client.rpc('hl_touch_log', { c: firm, pg: x.pg || PAGE, k: String(x.k), n: Number(x.n), channel: 'email', address: x.to || null })
+            .then(function (r) { return r.error ? { k: x.k, n: x.n, error: r.error.message } : { k: x.k, n: x.n, token: r.data, img: window.HLTrack.img(r.data) }; });
+        }));
+      }
+    };
+  }
   fetch(API + '/api/public-config').then(function (r) { return r.json(); }).then(function (cfg) {
     if (!cfg || !cfg.accounts || !cfg.accounts.enabled) return;
     return load(SB).then(function () {
@@ -92,7 +105,7 @@
       return client.rpc('dash_my_products').then(function (p) {
         var g = (p.data || []).filter(function (x) { return x.product === 'growth'; })[0];
         if (!g) { badge('Stages: no Dash Growth on this account', s.user.email); return; }
-        firm = g.company; watch(); handoffs();
+        firm = g.company; watch(); handoffs(); track();
         return pull().then(function (n) { badge('Stages: shared · ' + s.user.email, n ? n + ' stage(s) read from other devices; reload to see them' : 'In step with the firm record'); });
       });
     });
