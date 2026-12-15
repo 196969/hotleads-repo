@@ -49,10 +49,10 @@
     "georgia-expansion-outreach.json"
    ],
    "verifiedAB": 114,
-   "email": 69,
+   "email": 70,
    "phone": 17,
    "phoneOnly": 1,
-   "neither": 44,
+   "neither": 43,
    "started": 73
   },
   {
@@ -175,10 +175,10 @@
     "illinois-expansion-outreach.json"
    ],
    "verifiedAB": 304,
-   "email": 156,
+   "email": 177,
    "phone": 92,
-   "phoneOnly": 37,
-   "neither": 111,
+   "phoneOnly": 30,
+   "neither": 97,
    "started": 160
   },
   {
@@ -481,9 +481,9 @@
     "texas-expansion-outreach.json"
    ],
    "verifiedAB": 78,
-   "email": 26,
+   "email": 32,
    "phone": 73,
-   "phoneOnly": 50,
+   "phoneOnly": 44,
    "neither": 2,
    "started": 26
   }
@@ -1427,17 +1427,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "239",
-   "company": "Turano Baking Company",
-   "tier": "A",
-   "dm": "Joe Turano",
-   "phone": true,
-   "city": "Berwyn",
-   "site": "turano.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "240",
    "company": "Vienna Beef",
    "tier": "A",
@@ -1537,17 +1526,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "268",
-   "company": "Berglund Construction",
-   "tier": "A",
-   "dm": "Fred Berglund",
-   "phone": true,
-   "city": "Chicago",
-   "site": "berglundco.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "283",
    "company": "V3 Companies",
    "tier": "A",
@@ -1610,17 +1588,6 @@
    "phone": false,
    "city": "Rockdale",
    "site": "meade100.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "334",
-   "company": "Aldridge Electric",
-   "tier": "A",
-   "dm": "Alex Aldridge",
-   "phone": true,
-   "city": "Libertyville",
-   "site": "aldridgegroup.com"
   },
   {
    "m": "illinois",
@@ -3242,17 +3209,6 @@
   {
    "m": "texas",
    "page": "texas.html",
-   "key": "6",
-   "company": "Del Papa Distributing",
-   "tier": "A",
-   "dm": "Larry Del Papa",
-   "phone": true,
-   "city": "Texas City",
-   "site": "delpapadistributing.com"
-  },
-  {
-   "m": "texas",
-   "page": "texas.html",
    "key": "7",
    "company": "Elliott Electric Supply",
    "tier": "A",
@@ -3271,17 +3227,6 @@
    "phone": true,
    "city": "Beaumont",
    "site": "coburns.com"
-  },
-  {
-   "m": "texas",
-   "page": "texas.html",
-   "key": "16",
-   "company": "Texas Pipe & Supply",
-   "tier": "A",
-   "dm": "Keith Rubenstein",
-   "phone": true,
-   "city": "Houston",
-   "site": "texaspipe.com"
   },
   {
    "m": "texas",
@@ -3326,28 +3271,6 @@
    "phone": true,
    "city": "Selma",
    "site": "spawglass.com"
-  },
-  {
-   "m": "texas",
-   "page": "texas.html",
-   "key": "37",
-   "company": "Joeris General Contractors",
-   "tier": "A",
-   "dm": "Gary Joeris",
-   "phone": true,
-   "city": "San Antonio",
-   "site": "joeris.com"
-  },
-  {
-   "m": "texas",
-   "page": "texas.html",
-   "key": "39",
-   "company": "Tellepsen Builders",
-   "tier": "A",
-   "dm": "Howard Tellepsen Jr.",
-   "phone": true,
-   "city": "Houston",
-   "site": "tellepsen.com"
   },
   {
    "m": "texas",
@@ -3462,28 +3385,6 @@
   {
    "m": "texas",
    "page": "texas.html",
-   "key": "77",
-   "company": "Improving",
-   "tier": "A",
-   "dm": "Curtis Hite (CEO/Chairman, co-founder 2007) — but Trinity Hunt Partners holds MAJORITY interest since Jul 2018",
-   "phone": true,
-   "city": "Dallas",
-   "site": "improving.com"
-  },
-  {
-   "m": "texas",
-   "page": "texas.html",
-   "key": "85",
-   "company": "Transwestern",
-   "tier": "A",
-   "dm": "Robert Duncan",
-   "phone": true,
-   "city": "Houston",
-   "site": "transwestern.com"
-  },
-  {
-   "m": "texas",
-   "page": "texas.html",
    "key": "86",
    "company": "Stream Realty Partners",
    "tier": "A",
@@ -3582,17 +3483,6 @@
   },
   {
    "m": "illinois",
-   "page": "illinois.html",
-   "key": "3",
-   "company": "Rockford Systems",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Rockford",
-   "site": "rockfordsystems.com"
-  },
-  {
-   "m": "illinois",
    "page": "illinois-expansion.html",
    "key": "8",
    "company": "The Knapheide Manufacturing Company",
@@ -3601,28 +3491,6 @@
    "phone": true,
    "city": "Quincy",
    "site": "knapheide.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "10",
-   "company": "Morton Buildings",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Morton",
-   "site": "mortonbuildings.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois-expansion.html",
-   "key": "11",
-   "company": "Bi-Petro, Inc.",
-   "tier": "A",
-   "dm": "",
-   "phone": true,
-   "city": "Springfield",
-   "site": "bipetro.com"
   },
   {
    "m": "illinois",
@@ -3682,17 +3550,6 @@
   {
    "m": "illinois",
    "page": "illinois-expansion.html",
-   "key": "39",
-   "company": "Standard Sheet Metal Works, Inc.",
-   "tier": "A",
-   "dm": "",
-   "phone": true,
-   "city": "Peoria",
-   "site": "standardsheet.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois-expansion.html",
    "key": "54",
    "company": "V&V Supremo Foods, Inc.",
    "tier": "A",
@@ -3700,17 +3557,6 @@
    "phone": true,
    "city": "Chicago",
    "site": "vvsupremo.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "55",
-   "company": "Ingersoll Machine Tools",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Rockford",
-   "site": "ingersoll.com"
   },
   {
    "m": "illinois",
@@ -3736,17 +3582,6 @@
   },
   {
    "m": "illinois",
-   "page": "illinois-expansion.html",
-   "key": "66",
-   "company": "La Preferida, Inc.",
-   "tier": "A",
-   "dm": "",
-   "phone": true,
-   "city": "Chicago",
-   "site": "lapreferida.com"
-  },
-  {
-   "m": "illinois",
    "page": "illinois.html",
    "key": "69",
    "company": "Blick Art Materials",
@@ -3755,17 +3590,6 @@
    "phone": false,
    "city": "Galesburg",
    "site": "dickblick.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "99",
-   "company": "Pepsi MidAmerica",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Marion",
-   "site": "pepsimidamerica.com"
   },
   {
    "m": "illinois",
@@ -3799,17 +3623,6 @@
    "phone": false,
    "city": "Chicago",
    "site": "petesfresh.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "297",
-   "company": "ABT Electronics",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Glenview",
-   "site": "abt.com"
   },
   {
    "m": "illinois",
@@ -3909,17 +3722,6 @@
    "phone": false,
    "city": "Claxton",
    "site": "claxtonpoultry.com"
-  },
-  {
-   "m": "georgia",
-   "page": "georgia-expansion.html",
-   "key": "62",
-   "company": "ZonPrep",
-   "tier": "B",
-   "dm": "Kayvon Nazarian",
-   "phone": false,
-   "city": "McDonough",
-   "site": "zonprep.com"
   },
   {
    "m": "georgia",
@@ -9842,28 +9644,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "245",
-   "company": "Home Run Inn",
-   "tier": "B",
-   "dm": "Dan Costello",
-   "phone": true,
-   "city": "Woodridge",
-   "site": "homeruninnpizza.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "255",
-   "company": "Angelo Caputo’s Fresh Markets",
-   "tier": "B",
-   "dm": "Robertino Presta",
-   "phone": false,
-   "city": "Addison",
-   "site": "shopcaputos.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "267",
    "company": "W.E. O’Neil Construction",
    "tier": "B",
@@ -9893,28 +9673,6 @@
    "phone": false,
    "city": "Chicago",
    "site": "rushortho.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "325",
-   "company": "Christy Webber Landscapes",
-   "tier": "B",
-   "dm": "Christy Webber",
-   "phone": false,
-   "city": "Chicago",
-   "site": "christywebber.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "348",
-   "company": "Focus Development",
-   "tier": "B",
-   "dm": "Tim Anderson",
-   "phone": false,
-   "city": "Northfield",
-   "site": "workwithfocus.com"
   },
   {
    "m": "illinois",
@@ -32315,17 +32073,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "2",
-   "company": "Bergstrom Inc.",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Rockford",
-   "site": "bergstrominc.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "26",
    "company": "Alcast Company",
    "tier": "B",
@@ -32333,28 +32080,6 @@
    "phone": false,
    "city": "Peoria",
    "site": "alcastcompany.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "28",
-   "company": "Midwestern Wood Products",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Peoria",
-   "site": "woodgrid.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "29",
-   "company": "Enercon Engineering",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Peoria",
-   "site": "enerconpower.com"
   },
   {
    "m": "illinois",
@@ -32476,17 +32201,6 @@
    "phone": false,
    "city": "Spring Grove",
    "site": "scotforge.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "78",
-   "company": "Ideal Industries",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Sycamore",
-   "site": "idealindustries.com"
   },
   {
    "m": "illinois",
@@ -32656,17 +32370,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "140",
-   "company": "Hennig Inc",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Machesney Park",
-   "site": "hennigworldwide.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "141",
    "company": "Prince Manufacturing",
    "tier": "B",
@@ -32729,17 +32432,6 @@
    "phone": false,
    "city": "Springfield",
    "site": "cmtengr.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "157",
-   "company": "Gully Transportation",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Quincy",
-   "site": "gullytransport.com"
   },
   {
    "m": "illinois",
