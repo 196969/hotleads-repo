@@ -1,16 +1,12 @@
 {
- "item": "Illinois #329 Arrow Road retired",
+ "item": "Arrow Road archive row",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "58f5161",
+ "base": "93e5903",
  "date": "2026-12-15",
- "purpose": "acquired",
+ "purpose": "Tier C Downgraded",
  "files": [
   "delivery-manifest.json",
-  "illinois-archive.html",
-  "illinois-outreach.json",
-  "illinois.html",
-  "index.html",
-  "ledger-index.json"
+  "illinois-archive.html"
  ]
 }
