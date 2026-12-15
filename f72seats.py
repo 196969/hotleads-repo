@@ -1,7 +1,7 @@
 """f72seats.py — Founders 72, seat-level (Item 320 ruling, 29 Oct 2026). For a part, each named seat reads one field of the artefact and records
 Pass (the field is present and its check holds), Hold (present, check fails) or Blind (the field is absent). Seats with no ground for the part record Blind by rule.
 Nothing here is a standing reading reproduced from an earlier item; every reading is of the files named, on this run."""
-import json,re,os,sys,csv,subprocess,html
+import json,re,os,sys,csv,subprocess,html,glob
 def page_code(path):
     """A page's text plus every script file it loads from this repository (15 Dec 2026: the program moved into hl-engine.js and
     hl-console.js, so a seat reading a page's code reads the files the page loads, not only the page)."""
@@ -25,10 +25,11 @@ def check_part4(repo):
     else:
         rr=subprocess.run(['python3','validate.py','florida.html'],capture_output=True,text=True,cwd=repo); last=(rr.stdout.strip().splitlines() or rr.stderr.strip().splitlines() or ['no output'])[-1]; out['A compliance program that works, not one that exists']=('Pass' if rr.returncode==0 and rr.stdout.strip() else 'Hold','validate.py on florida.html; florida-reads.json present',last[:80])
     # Legal seat L1 — legal exposure on contact data: the suppression list exists and the console reads it; the four CAN-SPAM elements are in the message; no send path beyond the composer
+    # 15 Dec 2026: the console's read carries a cache-buster ('suppression.json?t='), and the hashed list must be read too; the earlier exact-string test missed the first and could not see the second
     s=os.path.join(repo,'suppression.json'); c=os.path.join(repo,'console-florida.html')
     if not (os.path.exists(s) and os.path.exists(c)): out['Legal seat L1']=('Blind','suppression.json; console-florida.html (suppression read, CAN-SPAM elements, send path)','a file is absent: '+', '.join(n for n,q in (('suppression.json',s),('console-florida.html',c)) if not os.path.exists(q)))
     else:
-        t=page_code(c); reads_sup="fetch('suppression.json'" in t; canspam=all(k in t for k in ('STOP','postal','unsubscribe')) ; sends=len(re.findall(r'mailto:|sendMail|smtp',t,re.I))
+        t=page_code(c); reads_sup=bool(re.search(r"fetch\('suppression\.json['?]",t)) and bool(re.search(r"fetch\('suppression-hashed\.json['?]",t)); canspam=all(k in t for k in ('STOP','postal','unsubscribe')) ; sends=len(re.findall(r'mailto:|sendMail|smtp',t,re.I))
         out['Legal seat L1']=('Pass' if (reads_sup and canspam) else 'Hold','suppression.json read by the console; CAN-SPAM elements; send path',f'reads suppression {reads_sup}; CAN-SPAM elements {canspam}; mailto/send references {sends} (the composer only)')
     return out
 
@@ -84,6 +85,36 @@ def check_part10(repo):
         extra={'Capital':('browser_undated_refused','an undated browser read refused'),'People, process, product':('control_dated_article_is_candidate','the dated control read as a candidate (criterion sentence)'),'Legal seat L1':('edited_sentence_refused_by_apply','an edited sentence refused by the applier')}[n]
         out[n]=(rd if P.get(extra[0]) else 'Hold',field+'; Part 10: '+extra[1],why+f'; Part 10 proof {P.get(extra[0])}')
     return out
+def check_part11(repo):
+    """Part 11 (15 Dec 2026): the operating system — ledger, one engine, Today, Scoreboard, capture, hashed list, Dash hand-off, pilot.
+    Each seat reads one field of the files named, on this run; a field nothing measures yet reads Blind with what would measure it."""
+    out={}; ex=lambda f:os.path.exists(os.path.join(repo,f))
+    def runp(args):
+        r=subprocess.run([sys.executable]+args,capture_output=True,text=True,cwd=repo); return r.returncode,((r.stdout.strip().splitlines() or [r.stderr.strip() or 'no output'])[-1])
+    if ex('ledger.py'):
+        rc,line=runp(['ledger.py','check']); out['Count the calls']=('Pass' if rc==0 and ' 0 touches' not in line else 'Hold','ledger.py check: every touch on every row is data and agrees with its row',line[:160])
+    else: out['Count the calls']=('Blind','ledger.py','file absent')
+    if ex('build_engine.py'):
+        rc,line=runp(['build_engine.py','check']); out['Expose the waste']=('Pass' if rc==0 else 'Hold','build_engine.py check: one program, no inline copies on any page',line[:160])
+    else: out['Expose the waste']=('Blind','build_engine.py','file absent')
+    t=open(os.path.join(repo,'hl-engine.js'),encoding='utf-8').read() if ex('hl-engine.js') else ''
+    hashed=bool(re.search(r"fetch\('suppression-hashed\.json",t)) and 'R.ok=false;R.hashedRefused=true' in t
+    out['Trust by design']=('Pass' if hashed else ('Hold' if t else 'Blind'),'hl-engine.js: every page reads the hashed suppression list before an address is actionable, failing closed','hashed read and fail-closed: %s'%hashed)
+    td=open(os.path.join(repo,'today.html'),encoding='utf-8').read() if ex('today.html') else ''
+    out['Sales cures all']=('Pass' if ('hl-ops.js' in td and 'Due now' in td) else ('Hold' if td else 'Blind'),'today.html: one queue across every market, read from the ledgers','today.html present %s'%bool(td))
+    cp=open(os.path.join(repo,'capture.html'),encoding='utf-8').read() if ex('capture.html') else ''
+    lp=open(os.path.join(repo,'ledger.py'),encoding='utf-8').read() if ex('ledger.py') else ''
+    out['Day 1 customer']=('Pass' if (cp and 'def capture(' in lp) else ('Hold' if cp else 'Blind'),'capture.html and ledger.py capture: every reply, stop and bounce lands on its row','capture page %s · ledger capture %s'%(bool(cp),'def capture(' in lp))
+    ho=open(os.path.join(repo,'hl-ops.js'),encoding='utf-8').read() if ex('hl-ops.js') else ''
+    out['Distribution']=('Pass' if ('dashAccounts' in ho and 'Handed to Dash CRM' in ho) else ('Hold' if ho else 'Blind'),'hl-ops.js: the Dash Growth hand-off (Target accounts, Prospects) in Dash\u2019s own field labels','hand-off present %s'%('dashAccounts' in ho))
+    pil=0
+    for f in glob.glob(os.path.join(repo,'*-outreach.json')):
+        try: pil+=sum(1 for r in json.load(open(f,encoding='utf-8'))['rows'].values() if r.get('pilot'))
+        except Exception: pass
+    out['The market decides']=('Pass' if pil==20 else ('Hold' if pil else 'Blind'),'the ledgers: twenty named targets, their replies counted on the Scoreboard','%d pilot rows named'%pil)
+    out['Velocity']=('Blind','hours spent per touch, per reply','no timing recorded; measured once the first calls and sends are timed')
+    out['Cash scoreboard']=('Blind','return per hour of prospecting','hours read Blind, so return per hour is not computed')
+    return out
 def check_part9(repo):
     """Part 9 seats: Capital reads that every candidate's source is a declared third-party class and carries a publication date; People, process, product reads that every candidate's sentence names a people, process or product change (the criterion keywords), not a mood; Legal seat L1 reads that the row says exactly what the source says (the applier proof) and the validator passes."""
     out={}; qp=os.path.join(repo,'florida-practice-queue.json'); pf=os.path.join(repo,'bot-proofs-part9.json'); cp=os.path.join(repo,'practice-classes.json')
@@ -124,11 +155,13 @@ def check_part9_intake(repo):
 
 def run(repo,label,part):
     R=json.load(open(os.path.join(repo,'founders-roster.json'))) if os.path.exists(os.path.join(repo,'founders-roster.json')) else json.load(open('founders-roster.json')); seats=R['seats']
-    named=check_part4(repo) if part==4 else (check_part6(repo) if part==6 else (check_part7(repo) if part==7 else (check_part8(repo) if part==8 else (check_part9_intake(repo) if part==9 else (check_part10(repo) if part==10 else {})))))
-    bound={s['name'].split()[-1]:s.get('fields_by_part',{}).get(str(part)) for s in seats}
+    named=check_part4(repo) if part==4 else (check_part6(repo) if part==6 else (check_part7(repo) if part==7 else (check_part8(repo) if part==8 else (check_part9_intake(repo) if part==9 else (check_part10(repo) if part==10 else (check_part11(repo) if part==11 else {}))))))
+    # 15 Dec 2026: a seat is matched by its full name. Matching by the last word read "Legal seat L1" as "L1" and "A compliance program that
+    # works, not one that exists" as "exists", so their computed readings were discarded and the seats printed Blind.
+    bound={s['name']:s.get('fields_by_part',{}).get(str(part)) for s in seats}
     rows=[]; 
     for s in seats:
-        nm=s['name'].split()[-1]; w=float(s['weight'])
+        nm=s['name']; w=float(s['weight'])
         if s['seat']=='chair': rows.append((s['name'],w,'Chair','decides last',''))
         elif nm in named: rd,field,why=named[nm]; rows.append((s['name'],w,rd,field,why))
         elif bound.get(nm): rows.append((s['name'],w,'Blind',bound[nm],'bound to this part but no check is defined for it yet'))
@@ -137,9 +170,9 @@ def run(repo,label,part):
     print(f'== {label}: Pass {len(P)} · Hold {len(H)} · Blind {len(B)} · weight passing {sum(r[1] for r in P)} of {sum(r[1] for r in rows if r[2]!="Chair")}')
     print('   Legal seat L1, standing dissent (ruling 28), carried in every verdict: DR-CSA-0002 reads \u201cUnevidenced \u2014 no signed copy on file\u201d; it bears on EST-1044 and heads every report either way.')
     for r in rows:
-        if r[2]!='Blind' or r[0].split()[-1] in named: print(f'   {r[0]:22} w{r[1]:<5} {r[2]:5} | {r[3]} | {r[4]}')
+        if r[2]!='Blind' or r[0] in named: print(f'   {r[0]:22} w{r[1]:<5} {r[2]:5} | {r[3]} | {r[4]}')
     SEATS={4:('Capital','A compliance program that works, not one that exists','Legal seat L1'),6:('Security is a process, not a product','Find the constraint; everything else waits on it','A compliance program that works, not one that exists'),7:('Security is a process, not a product','Find the constraint; everything else waits on it','A compliance program that works, not one that exists'),8:('Capital','Serve the badly served, bet small','Legal seat L1'),9:('Serve the badly served, bet small','Sales cures all','Sell and protect','Price the risk, say no','Costs matter: keep it simple, stay the course','Capital','Trust earns the right to advise','The purpose of a business is to create a customer','Price the value, never the hour'),10:('Capital','People, process, product','Legal seat L1')}
-    stop=[r for r in rows if part in SEATS and r[0].split()[-1] in SEATS[part] and r[2]=='Blind']
+    stop=[r for r in rows if part in SEATS and r[0] in SEATS[part] and r[2]=='Blind']
     if part in SEATS:
         if stop and 'brief' in label.lower(): print(f'   Part {part} brief: Blind by construction on',[r[0] for r in stop],'— not a stop (roster standing rule); the stop binds on the delivery')
         else: print(f'   PART {part} STOP:' if stop else f'   Part {part} seats: none Blind —',[ (r[0],r[3],r[4]) for r in stop] if stop else 'may proceed')

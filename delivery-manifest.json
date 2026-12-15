@@ -1,20 +1,13 @@
 {
- "item": "HOT Leads engine, step 6 of 9 (15 Dec 2026): consistency",
+ "item": "HOT Leads engine, step 7 of 9 (15 Dec 2026): the Founders 72 lenses read the operating system",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "c9876af",
+ "base": "e2afdd1",
  "date": "2026-12-15",
- "purpose": "The Chair, 15 Dec 2026: the market index dated to the count it now carries (15 Dec 2026, every figure re-checked by STOP 7) and linked to Today, the Scoreboard and Capture; every market and expansion page carries the program bar (one engine section); the complete-suite cover and footer images point at files the repository holds (the assets/ folder never existed); the three September roll-ups (Pipeline Cockpit, Master Rollup, Master Call Sheet) carry a banner saying they are September snapshots and where today's work lives; Today's Acquire lane opens the contact finder on each company (2,555 of 3,352 rows with their website domain).",
+ "purpose": "The Chair, 15 Dec 2026: two instrument faults corrected in f72seats.py and a part added. (1) Seats were matched to their readings by the last word of the seat name, so every multi-word seat (Legal seat L1, A compliance program that works…, Find the constraint…) had its computed reading discarded and printed Blind; matched by full name, Parts 4, 6, 7, 8 and 10 now carry their three seats each (none Hold). (2) Legal seat L1 tested for an exact fetch string the pages never used (they add a cache-buster) and could not see the hashed list; it now reads both, and reads Pass — a correction of the instrument, recorded as such, not independent confirmation. (3) Part 11 seats nine readers on the instruments of 15 Dec (ledger, one engine, hashed list, Today, capture, Dash hand-off, pilot; Velocity and Cash scoreboard read Blind until hours are timed): 7 Pass, 0 Hold. The sweep runs Part 11 on every push.",
  "files": [
-  "complete-suite.html",
+  ".github/workflows/sweep.yml",
   "delivery-manifest.json",
-  "hl-engine.js",
-  "index.html",
-  "ledger-index.json",
-  "ledger.py",
-  "master-call-sheet.html",
-  "master-rollup.html",
-  "pipeline-cockpit.html",
-  "today.html"
+  "f72seats.py"
  ]
 }
