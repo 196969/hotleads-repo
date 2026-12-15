@@ -158,7 +158,7 @@ var g=known?[known]:[];var tools=document.createElement('div');tools.className='
 
 if(!emailTd){var bd=document.createElement('span');bd.className='dr-blind';bd.title='The composer reads columns by name; this page has no Email column';bd.textContent='Email: Blind \u2014 no Email column';tools.appendChild(bd);}
 if(n){var li=document.createElement('a');li.className='li';li.target='_blank';li.textContent='LinkedIn';li.href='https://www.linkedin.com/search/results/people/?keywords='+encodeURIComponent(n.full+' '+co);tools.appendChild(li);}
-var lg=document.createElement('button');lg.className='g';lg.textContent='Log touch';lg.title='Logs a touch and sets the next of the six touches (day 0, 3, 8, 15, 25, 40 from the first)';lg.onclick=function(){log('Attempted');lg.textContent='Logged \u2713';};tools.appendChild(lg);
+var lg=document.createElement('button');lg.className='g';lg.textContent='Log touch';lg.title='Logs a touch and sets the next of the six touches (day 0, 7, 14, 21, 28, 35 from the first: one a week)';lg.onclick=function(){log('Attempted');lg.textContent='Logged \u2713';};tools.appendChild(lg);
 function log(stage){if(window.DR370)DR370.logTouch(co);}
 dmTd.appendChild(tools);});
 })();
@@ -326,7 +326,7 @@ try{
 /* Item 370 (2026-11-03): the BD pipeline layer — sequence dates, disposition with note and timestamp, the day's queue and the operator panel. Reads the rows already in this page; types no figure and no fact. The six-touch cadence is lifted verbatim from the Phase 7 console (CAD). Everything here is stored in this browser only. */
 (function(){try{
 var page=location.pathname.split('/').pop().replace('.html','')||'florida';var KEY='dr-pipe-'+page;var BASE=page.replace(/-expansion$/,'');
-var CAD=[[0,'First approach','email'],[3,'A second angle','email'],[8,'The one-page proof','email'],[15,'A short, direct ask','email'],[25,'The call, from the published number','call'],[40,'Close the loop','email']];
+var CAD=[[0,'First approach','email'],[7,'A second angle','email'],[14,'The one-page proof','email'],[21,'A short, direct ask','email'],[28,'The call, from the published number','call'],[35,'Close the loop','email']];
 var STOP=['Reached','Meeting','Proposal','Won','Lost','Parked'];
 var NOSTATE={chicago:1,illinois:1,'las-vegas':1};
 var RL={'https://196969.github.io/hotleads-repo/who-we-are-what-we-do.html':'Who we are, what we do','https://dashriteadvisory.com/services.html':'Services and pricing','https://dashriteadvisory.com/quote.html':'Request a scoped number','https://dashriteadvisory.com/DashRite-Business-Health-Assessment.pdf':'The 60-second Business Health Assessment'};

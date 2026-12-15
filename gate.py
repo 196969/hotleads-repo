@@ -66,7 +66,7 @@ def stop4():
 
 def stop5():
     # Item 413 (2026-11-06): the Day 3/10/30 Log-touch cadence arrived three times with a stale copy and was caught each time
-    # only by inference from the counts. This stop names it. The one cadence is the six-step page sequence (days 0, 3, 8, 15, 25, 40).
+    # only by inference from the counts. This stop names it. The one cadence is the six-step weekly sequence (days 0, 7, 14, 21, 28, 35; Founders 72 cadence ruling, 15 Dec 2026).
     import glob, re
     M = sorted({os.path.basename(p)[:-len('-expansion.html')] for p in glob.glob('*-expansion.html')})
     pages = [g for m in M for g in (m + '.html', m + '-expansion.html', m + '-archive.html') if os.path.exists(g)]

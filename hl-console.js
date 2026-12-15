@@ -48,7 +48,7 @@ var MARKET=(location.pathname.split('/').pop().replace(/\.html$/,'').replace(/^c
 var KEY='dra-outreach-'+MARKET, LEGACY='dr-pipe-'+MARKET;
 var DISP=[['1','No reply','noreply'],['2','Reached, interested','interested'],['3','Reached, not now','notnow'],['4','Reached, no','no'],['5','Wrong person','wrongperson'],['6','Wrong number','wrongnumber'],['7','Gatekeeper','gatekeeper'],['8','Left voicemail','voicemail'],['9','Bounced','bounced'],['0','Unsubscribed','unsub'],['-','Do not contact','dnc']];
 var TERMINAL={interested:'reply — handed to the human',no:'reply — handed to the human',bounced:'bounce — address marked unsourced, row returned to acquisition',unsub:'unsubscribe — honored, never re-enters outreach',dnc:'do-not-contact — set by the Chair'};
-var CAD=[[0,'First approach'],[3,'A second angle'],[8,'The one-page proof'],[15,'A short, direct ask'],[25,'The call, from the published number'],[40,'Close the loop']];
+var CAD=[[0,'First approach'],[7,'A second angle'],[14,'The one-page proof'],[21,'A short, direct ask'],[28,'The call, from the published number'],[35,'Close the loop']];
 var OPEN={ 'Distribution & Wholesale':'the margin that hides between landed cost and the price list — inventory ordering, carrying cost and quote discipline',
  'Manufacturing & Industrial':'job cost, machine-rate and quote margin — what a first look at the shop floor numbers returns',
  'Food & Beverage Processing':'yield, batch cost and the margin that hides in the line'};
@@ -226,7 +226,7 @@ try{
 /* Item 370 (2026-11-03): the BD pipeline layer — sequence dates, disposition with note and timestamp, the day's queue and the operator panel. Reads the rows already in this page; types no figure and no fact. The six-touch cadence is lifted verbatim from the Phase 7 console (CAD). Everything here is stored in this browser only. */
 (function(){try{
 var page=location.pathname.split('/').pop().replace('.html','')||'florida';var KEY='dr-pipe-'+page;var BASE=page.replace(/-expansion$/,'');
-var CAD=[[0,'First approach','email'],[3,'A second angle','email'],[8,'The one-page proof','email'],[15,'A short, direct ask','email'],[25,'The call, from the published number','call'],[40,'Close the loop','email']];
+var CAD=[[0,'First approach','email'],[7,'A second angle','email'],[14,'The one-page proof','email'],[21,'A short, direct ask','email'],[28,'The call, from the published number','call'],[35,'Close the loop','email']];
 var STOP=['Reached','Meeting','Proposal','Won','Lost','Parked'];
 var NOSTATE={chicago:1,illinois:1,'las-vegas':1};
 var RL={'https://196969.github.io/hotleads-repo/who-we-are-what-we-do.html':'Who we are, what we do','https://dashriteadvisory.com/services.html':'Services and pricing','https://dashriteadvisory.com/quote.html':'Request a scoped number','https://dashriteadvisory.com/DashRite-Business-Health-Assessment.pdf':'The 60-second Business Health Assessment'};

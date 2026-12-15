@@ -6,7 +6,7 @@
    Nothing here writes to the repository. Figures are counted from what was read on this load, never typed. */
 (function (g) {
   'use strict';
-  var CAD = [0, 3, 8, 15, 25, 40];
+  var CAD = [0, 7, 14, 21, 28, 35];
   var LABEL = ['First approach', 'A second angle', 'The one-page proof', 'A short, direct ask', 'The call, from the published number', 'Close the loop'];
   var STOP = ['Reached', 'Meeting', 'Proposal', 'Won', 'Lost', 'Parked'];
   function today() { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }

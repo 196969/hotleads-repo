@@ -14,13 +14,13 @@ Usage:
 
 Rules:
   - The newest tracker line on a row is the row's outreach state; a line marked "superseded" is skipped.
-  - Week N is touch N of the one six-step cadence (days 0, 3, 8, 15, 25, 40 from touch 1).
+  - Week N is touch N of the one six-step cadence (days 0, 7, 14, 21, 28, 35 from touch 1: one touch a week, Founders 72 cadence ruling of 15 Dec 2026).
   - Fields the rows do not carry are not written. No date is inferred; a touch with no date on its line is not recorded.
   - A record the console wrote (retired, callSheet, any disposition with by="human") is kept as written.
 """
 import re, sys, json, glob, os, html, datetime, hashlib
 
-CAD = [0, 3, 8, 15, 25, 40]
+CAD = [0, 7, 14, 21, 28, 35]
 LABEL = ['First approach', 'A second angle', 'The one-page proof', 'A short, direct ask', 'The call, from the published number', 'Close the loop']
 ISO = r'(\d{4}-\d\d-\d\d)'
 MONTHS = {m: i + 1 for i, m in enumerate(['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
