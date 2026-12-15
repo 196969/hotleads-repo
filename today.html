@@ -20,6 +20,7 @@ td{padding:8px;border-bottom:1px solid #23263a;vertical-align:top}td .s{color:va
 .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}.flow span{background:#232843;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px}.flow i{color:var(--mut);font-style:normal}
 .err{color:#ffb4a8}.empty{color:var(--mut);padding:14px 4px}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .tag{color:var(--acc);font-weight:700;font-size:13px}
+@media (max-width:760px){/* Item 618: phone view */main{padding:8px}table{font-size:12px}th:nth-child(1),td:nth-child(1),th:nth-child(6),td:nth-child(6){display:none}td{padding:6px 4px}.k{min-width:44%}}
 </style></head><body>
 <header><h1>HOT Leads — Today</h1><div class="sub" id="sub">Every market, one queue · reading the outreach ledgers…</div>
 <nav class="top"><a href="index.html">Market index</a><a href="scoreboard.html">Scoreboard</a><a href="capture.html">Capture replies and bounces</a><a href="who-we-are-what-we-do.html">Who we are</a></nav></header>
@@ -39,7 +40,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .ta
 <div class="note">The hand-off is two files Dash Growth imports as they are (Target accounts, Prospects), their columns named exactly as Dash names its fields. Set the stage on the market page (Reached, Meeting, Proposal); the Target account status follows it, and a Proposal or Won row arrives in Dash Growth as “Handed to Dash CRM”, where the deal, the quote, the e-signature and the invoice live. <button id="bdash" class="p">Hand off this list to Dash Growth</button></div>
 </main>
 <footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
-<script src="hl-ops.js?v=20261215h"></script>
+<script src="hl-ops.js?v=20261215i"></script>
 <script>
 (function(){
 var S={lane:'due',D:null};var $=function(i){return document.getElementById(i)};
@@ -51,6 +52,7 @@ var LANES=[
  ['handle','To handle','replies, notes and stages that need a person',function(r){return (r.auto&&r.auto.length)||['Reached','Meeting','Proposal'].indexOf(r.m.stage)>-1}],
  ['pilot','Pilot: twenty named','the Founders 72 test — twenty targets, then measure the replies',function(r){return !!r.pilot}],
  ['acquire','Acquire contacts','Verified A/B rows with no address — the constraint in 22 markets',null],
+ ['recheck','Re-check addresses','addresses last read or checked more than 90 days ago — check again before the next send',function(r,T){return !!r.address&&!!r.checked&&HLOps.days(r.checked,T)>90&&!(r.p&&r.p.stopped)}],
  ['closed','Closed','stops, bounces and suppressed addresses — never written to again',function(r){return r.m.stage==='Parked'||!!r.rec.terminal}]];
 function filt(rs){var m=$('fm').value,t=$('ft').value,c=$('fc').value,q=$('fq').value.toLowerCase().trim();
  return rs.filter(function(r){if(m&&r.market!==m&&r.m!==m)return false;var tr=r.tier;if(t&&tr!==t)return false;if(!t&&tr&&tr!=='A'&&tr!=='B'&&S.lane!=='closed')return false;
@@ -58,7 +60,7 @@ function filt(rs){var m=$('fm').value,t=$('ft').value,c=$('fc').value,q=$('fq').
   if(q){var h=((r.company||'')+' '+(r.dm||'')+' '+(r.city||'')).toLowerCase();if(h.indexOf(q)<0)return false;}return true;});}
 function laneRows(id){var D=S.D,T=D.today;if(id==='acquire'){return D.IX.acquire.map(function(a){return{market:a.m,m:a.m,page:a.page.replace(/\.html$/,''),key:a.key,company:a.company,tier:a.tier,dm:a.dm,city:a.city,hasPhone:a.phone,site:a.site||'',name:(D.IX.markets.filter(function(c){return c.market===a.m})[0]||{}).name}})}
  var L=LANES.filter(function(l){return l[0]===id})[0];var rs=D.rows.filter(function(r){return L[3](r,T)});
- if(id==='due'||id==='week')rs.sort(function(a,b){return (b.late-a.late)||(a.due<b.due?-1:a.due>b.due?1:0)||(a.tier<b.tier?-1:1)});return rs;}
+ if(id==='due'||id==='week'||id==='handle'){rs.forEach(function(r){r.sc=HLOps.score(r)});rs.sort(function(a,b){return (b.sc.n-a.sc.n)||(b.late-a.late)||(a.due<b.due?-1:a.due>b.due?1:0)});}return rs;}/* Item 618: ranked by who's next — fit, engagement, lateness */
 function render(){var D=S.D;var T=D.today;var rs=filt(laneRows(S.lane)),h='';
  if(!rs.length){$('lane').innerHTML='<div class="empty">Nothing in this lane for the filters set.</div>';return rs;}
  var cap=S.lane==='acquire'?400:2000,more=rs.length>cap?'<div class="empty">Showing the first '+cap+' of '+rs.length+' (ranked: Tier A first, a named decision maker first, then BD priority). Narrow by market to see the rest, or download the list.</div>':'';
@@ -67,7 +69,7 @@ function render(){var D=S.D;var T=D.today;var rs=filt(laneRows(S.lane)),h='';
   var nx=r.p?(r.p.stopped?'stopped — '+esc(r.p.stopped):r.p.complete?'all six made':'touch '+r.p.n+' · '+esc(r.p.label)+' · <b>'+esc(r.p.channel)+'</b>'):(r.pilot?'acquire the address, then touch 1':'not started');
   var due=r.p&&r.p.due?(r.late?'<span class="late">'+esc(r.p.due)+' · '+r.late+'d late</span>':r.p.due===T?'<span class="due">today</span>':esc(r.p.due)):'';
   var notes=[];if(r.m.stage)notes.push(esc(r.m.stage));if(r.m.why)notes.push(esc(r.m.why));(r.auto||[]).forEach(function(a){notes.push(esc(a.code==='auto-reply'?'automatic reply '+a.date+(a.note.indexOf('merger')>-1?' — reports a merger; re-check ownership':''):'second address emailed '+a.date))});if(r.m.note)notes.push(esc(r.m.note));
-  return '<tr><td>'+esc(r.name)+'</td><td><b>'+esc(r.company)+'</b><div class="s">'+esc(r.dm)+(r.city?' · '+esc(r.city):'')+'</div></td><td>'+tier(r.tier)+'</td><td>'+nx+'</td><td class="nw">'+due+'</td><td class="nw">'+esc(r.m.last||'')+'</td><td>'+(r.address?esc(r.address):'')+(r.phone?'<div class="s">'+esc(r.phone)+'</div>':'')+'</td><td class="s">'+notes.join(' · ')+'</td><td><a href="'+HLOps.rowLink(r)+'" target="_blank">open row</a></td></tr>'}).join('')+'</tbody></table>';
+  return '<tr><td>'+esc(r.name)+'</td><td><b>'+esc(r.company)+'</b><div class="s">'+esc(r.dm)+(r.city?' · '+esc(r.city):'')+'</div></td><td>'+tier(r.tier)+'</td><td>'+nx+'</td><td class="nw">'+due+'</td><td class="nw">'+esc(r.m.last||'')+'</td><td>'+(r.address?esc(r.address):'')+(r.phone?'<div class="s">'+esc(r.phone)+'</div>':'')+'</td><td class="s">'+notes.join(' · ')+(r.sc?'<div title="'+esc(r.sc.why)+'">score <b>'+r.sc.n+'</b></div>':'')+'</td><td><a href="'+HLOps.rowLink(r)+'" target="_blank">open row</a><div class="s"><a href="'+esc(HLOps.linkedin(r))+'" target="_blank" rel="noopener">LinkedIn</a></div></td></tr>'}).join('')+'</tbody></table>';
  $('lane').innerHTML=h+more;return rs;}
 function kpis(){var D=S.D,T=D.today;var n={};LANES.forEach(function(l){n[l[0]]=l[0]==='acquire'?D.IX.acquire.length:D.rows.filter(function(r){return l[3](r,T)}).length});
  var dueE=D.rows.filter(function(r){return r.p&&r.p.due&&r.p.due<=T&&r.p.channel==='email'}).length,dueC=D.rows.filter(function(r){return r.p&&r.p.due&&r.p.due<=T&&r.p.channel==='call'}).length,late=D.rows.filter(function(r){return r.late>0}).length;
@@ -78,7 +80,7 @@ HLOps.load().then(function(D){S.D=D;
  $('sub').textContent='Every market, one queue · '+D.today+' · '+D.rows.length.toLocaleString()+' rows with an outreach record across '+D.IX.markets.length+' markets, read from '+(D.pages.length-D.unread.length)+' of '+D.pages.length+' ledgers and the touches logged in this browser'+(D.unread.length?' · NOT READ: '+D.unread.map(function(p){return p.ledger}).join(', '):'')+' · cadence: days '+HLOps.CAD.join(', ')+' from touch 1, touch 5 is the call';
  if(D.unread.length)$('sub').classList.add('err');
  D.IX.markets.forEach(function(c){var o=document.createElement('option');o.value=c.market;o.textContent=c.name;$('fm').appendChild(o)});
- kpis();cov();render();
+ kpis();cov();render();HLOps.engage().then(function(n){if(n)render();});/* Item 618: opens and clicks from the firm record re-rank the lane when signed in */
 }).catch(function(e){$('sub').textContent='The ledgers could not be read ('+(e.message||e)+') — nothing on this page is counted until they read.';$('sub').classList.add('err');});
 ['fm','ft','fc'].forEach(function(i){$(i).onchange=render});$('fq').oninput=render;
 $('bcsv').onclick=function(){var rs=filt(laneRows(S.lane));HLOps.download('hot-leads-'+S.lane+'-'+S.D.today+'.csv',HLOps.csv(rs,[['Market',function(r){return r.name}],['Page',function(r){return r.page+'.html'}],['Row',function(r){return r.key}],['Company',function(r){return r.company}],['Tier',function(r){return r.tier}],['Decision maker',function(r){return r.dm}],['City',function(r){return r.city}],['Next touch',function(r){return r.p&&r.p.n?r.p.n+' '+r.p.label:''}],['Channel',function(r){return r.p&&r.p.channel||''}],['Due',function(r){return r.p&&r.p.due||''}],['Days late',function(r){return r.late||''}],['Address',function(r){return r.address||''}],['Phone',function(r){return r.phone||''}],['Stage',function(r){return r.m?r.m.stage:''}]]));};

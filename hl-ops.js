@@ -59,7 +59,7 @@
             rows.push({ market: P.market, name: P.name, page: P.page, key: k, rec: r, m: m, p: p,
               company: r.company, tier: r.tier, status: r.status, dm: r.dm || '', city: r.city || '', phone: r.phone || '', ground: r.ground || '',
               address: ((r.touches || []).filter(function (t) { return t.address; }).slice(-1)[0] || {}).address || '',
-              due: p && p.due ? p.due : '', late: p && p.due && p.due < T ? days(p.due, T) : 0, auto: auto, pilot: r.pilot || null });
+              due: p && p.due ? p.due : '', late: p && p.due && p.due < T ? days(p.due, T) : 0, auto: auto, pilot: r.pilot || null, checked: r.checked || '' });
           });
         });
         return { IX: IX, rows: rows, pages: PS, unread: unread, today: T };
@@ -101,6 +101,41 @@
       }]]);
   }
 
+  /* Item 618 · who's next: fit plus engagement plus lateness, every part shown, so the ranking can be read and argued with.
+     Fit: tier A 30 / B 15, Verified 10, a named decision maker 10, an address 8, a phone 5. Engagement (the firm record, when signed in):
+     a person's click 25, an open 10 (opens are approximate), a captured reply or stage Reached or later 30. Lateness: a point a day, up to 14. */
+  var ENG = {};
+  function named(dm) { return !!dm && !/^(\u2014|-|owners?|family)/i.test(String(dm).trim()) && /[A-Za-z]{2,}\s+[A-Za-z]{2,}/.test(dm); }
+  function score(r) {
+    var e = ENG[r.page + '.html#' + r.key] || {}, parts = [];
+    function add(n, why) { if (n) parts.push([n, why]); }
+    add(r.tier === 'A' ? 30 : r.tier === 'B' ? 15 : 0, 'tier ' + r.tier); add(r.status === 'Verified' ? 10 : 0, 'verified'); add(named(r.dm) ? 10 : 0, 'decision maker named');
+    add(r.address ? 8 : 0, 'address'); add(r.phone ? 5 : 0, 'phone');
+    add(e.clicks ? 25 : 0, 'clicked'); add(!e.clicks && e.opens ? 10 : 0, 'opened'); add(['Reached', 'Replied', 'Meeting', 'Proposal'].indexOf(r.m.stage) > -1 ? 30 : 0, 'talking');
+    add(Math.min(r.late || 0, 14), 'days late');
+    return { n: parts.reduce(function (a, x) { return a + x[0]; }, 0), why: parts.map(function (x) { return '+' + x[0] + ' ' + x[1]; }).join(', ') };
+  }
+  /* reads opens and clicks from the firm record when this browser is signed in to Dash (the market pages' sign-in); otherwise nothing */
+  function engage() {
+    var API = 'https://dash-api-steel.vercel.app', SB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.js';
+    var has = false; try { has = !!localStorage.getItem('dash-hl-auth'); } catch (e) {}
+    if (!has) return Promise.resolve(0);
+    return fetch(API + '/api/public-config').then(function (r) { return r.json(); }).then(function (cfg) {
+      if (!cfg || !cfg.accounts || !cfg.accounts.enabled) return 0;
+      return new Promise(function (ok, no) { if (g.supabase) return ok(); var s = document.createElement('script'); s.src = SB; s.onload = ok; s.onerror = no; document.head.appendChild(s); }).then(function () {
+        var c = g.supabase.createClient(cfg.accounts.supabaseUrl, cfg.accounts.supabaseAnonKey, { auth: { persistSession: true, storageKey: 'dash-hl-auth' } });
+        return c.rpc('dash_my_products').then(function (p) {
+          var gr = (p.data || []).filter(function (x) { return x.product === 'growth'; })[0]; if (!gr) return 0;
+          return c.from('dash_items').select('data').eq('company', gr.company).eq('product', 'growth').eq('kind', 'hltouch').limit(10000).then(function (res) {
+            (res.data || []).forEach(function (x) { var d = x.data || {}; if (!d.armed_at) return; var k = d.page + '#' + d.key, e = ENG[k] = ENG[k] || { opens: 0, clicks: 0 }; e.opens += +d.opens || 0; e.clicks += +d.clicks || 0; });
+            return Object.keys(ENG).length;
+          });
+        });
+      });
+    }).catch(function () { return 0; });
+  }
+  function linkedin(r) { var q = (named(r.dm) ? String(r.dm).split(/[,(\u2014]/)[0].trim() + ' ' : '') + r.company; return 'https://www.linkedin.com/search/results/people/?keywords=' + encodeURIComponent(q); }
+
   g.HLOps = { CAD: CAD, LABEL: LABEL, STOP: STOP, today: today, addD: addD, days: days, load: load, merge: merge, plan: plan, csv: csv, download: download,
-    rowLink: rowLink, dashAccounts: dashAccounts, dashProspects: dashProspects, dashStatus: dashStatus, STATE: STATE };
+    rowLink: rowLink, score: score, engage: engage, linkedin: linkedin, named: named, dashAccounts: dashAccounts, dashProspects: dashProspects, dashStatus: dashStatus, STATE: STATE };
 })(window);

@@ -1,7 +1,7 @@
 {
  "market": "texas",
  "page": "texas-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of texas-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of texas-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -52,6 +52,7 @@
    "dm": "Michael Kiolbassa (family); Michael Johnson, President",
    "city": "San Antonio",
    "phone": "210-436-3244",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -84,6 +85,7 @@
    "dm": "McNutt family ownership",
    "city": "Corsicana",
    "phone": "903-874-7477",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -116,6 +118,7 @@
    "dm": "Slovacek family ownership",
    "city": "Snook",
    "phone": "979-272-8625",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -148,6 +151,7 @@
    "dm": "Jessica Anderson Tello; Timothy Tello",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -180,6 +184,7 @@
    "dm": "Kelly Johnson",
    "city": "Richardson",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -212,6 +217,7 @@
    "dm": "Jason Blackerby",
    "city": "Edgecliff Village",
    "phone": "817-423-3636",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -244,6 +250,7 @@
    "dm": "Jacob Nelson; Trenton Jardine",
    "city": "Addison",
    "phone": "972-767-9242",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -276,6 +283,7 @@
    "dm": "Brady Sticker",
    "city": "Conroe",
    "phone": "409-248-1657",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -302,6 +310,7 @@
    "dm": "Justin Dyson",
    "city": "Nevada",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -334,6 +343,7 @@
    "dm": "Dustin Mayers",
    "city": "Dallas",
    "phone": "469-669-3902",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -366,6 +376,7 @@
    "dm": "Colin Hald",
    "city": "Wimberley",
    "phone": "512-910-3806",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -398,6 +409,7 @@
    "dm": "Jack Savage",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -430,6 +442,7 @@
    "dm": "Aaron Henry",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -462,6 +475,7 @@
    "dm": "Reed Rivers",
    "city": "Denton",
    "phone": "817-668-0666",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -494,6 +508,7 @@
    "dm": "Joe Spisak",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -526,6 +541,7 @@
    "dm": "Dru Riess",
    "city": "McKinney",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -558,6 +574,7 @@
    "dm": "Jonas Berntsen",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -590,6 +607,7 @@
    "dm": "Lane Harris",
    "city": "El Paso",
    "phone": "915-247-2002",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -622,6 +640,7 @@
    "dm": "Tom Currier",
    "city": "McKinney",
    "phone": "972-499-4040",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -654,6 +673,7 @@
    "dm": "Markus Trillsch; JR Krcmar",
    "city": "Bastrop",
    "phone": "877-462-5227",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -686,6 +706,7 @@
    "dm": "Daniel Garnier; Amanda Garnier",
    "city": "Houston",
    "phone": "936-259-3366",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -718,6 +739,7 @@
    "dm": "Ryan Riley",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -750,6 +772,7 @@
    "dm": "Deb Millard",
    "city": "Galveston",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -782,6 +805,7 @@
    "dm": "Kyle Reynolds",
    "city": "Von Ormy",
    "phone": "830-900-3190",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -814,6 +838,7 @@
    "dm": "Russell Laeding",
    "city": "Houston",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -846,6 +871,7 @@
    "dm": "Anuj Pakhare",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -878,6 +904,7 @@
    "dm": "Eleanor Hayden",
    "city": "Plano",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -904,6 +931,7 @@
    "dm": "Shristi Mishra",
    "city": "Cedar Park",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   }

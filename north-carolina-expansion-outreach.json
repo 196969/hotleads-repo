@@ -1,7 +1,7 @@
 {
  "market": "north-carolina",
  "page": "north-carolina-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of north-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of north-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -40,6 +40,7 @@
    "dm": "Dixon Mitchell, President & CEO (non-family)",
    "city": "Lenoir",
    "phone": "828-758-5571",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -60,6 +61,7 @@
    "dm": "David Littlefield, CEO",
    "city": "High Point",
    "phone": "336-884-7363",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -80,6 +82,7 @@
    "dm": "Lynda Smith Swann, President (2nd gen)",
    "city": "Lexington",
    "phone": "800-433-0580",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -100,6 +103,7 @@
    "dm": "Bill Goodnight, Owner (Goodnight family, 3rd gen)",
    "city": "Boone",
    "phone": "(828) 264-8892",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   }

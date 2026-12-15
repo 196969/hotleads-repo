@@ -1,7 +1,7 @@
 {
  "market": "south-carolina",
  "page": "south-carolina-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of south-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of south-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -40,6 +40,7 @@
    "dm": "Chalmers R. Carr III, Owner",
    "city": "Ridge Spring",
    "phone": "(803) 685-3505",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -60,6 +61,7 @@
    "dm": "Russell Hurst III, CEO",
    "city": "Bamberg",
    "phone": "(800) 845-2813",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -80,6 +82,7 @@
    "dm": "Charlie Martin, President/COO",
    "city": "Landrum",
    "phone": "(864) 457-3301",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -100,6 +103,7 @@
    "dm": "Kim Kent, Owner/CEO",
    "city": "Pickens",
    "phone": "864-878-6367",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -120,6 +124,7 @@
    "dm": "Tom O'Hanlan, Founder/CEO",
    "city": "Liberty",
    "phone": "(864) 843-4343",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -140,6 +145,7 @@
    "dm": "Ingram family, 4th generation (management)",
    "city": "Effingham",
    "phone": "843-662-8548",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -160,6 +166,7 @@
    "dm": "Micky Scott, President",
    "city": "Allendale",
    "phone": "(803) 259-7446",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -180,6 +187,7 @@
    "dm": "Frederick H. 'Freddy' Renken, President/Owner",
    "city": "Moncks Corner",
    "phone": "843-408-1350",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -200,6 +208,7 @@
    "dm": "Victor O. 'Bubba' Roof Jr., Owner/Key Principal",
    "city": "Columbia",
    "phone": "803-755-6539",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -220,6 +229,7 @@
    "dm": "Chad Helms, President/CMO",
    "city": "Hartsville",
    "phone": "(843) 383-4507",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -240,6 +250,7 @@
    "dm": "Loy Stewart Jr., President",
    "city": "North Charleston",
    "phone": "843-308-8000",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -260,6 +271,7 @@
    "dm": "Jonathan Steinberg, President",
    "city": "North Charleston",
    "phone": "843-722-7278",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -280,6 +292,7 @@
    "dm": "Arch Thomason, Owner/CEO",
    "city": "Simpsonville",
    "phone": "(864) 295-0081",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -300,6 +313,7 @@
    "dm": "Charles Randolph, President",
    "city": "Gaffney",
    "phone": "864-489-3184",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -320,6 +334,7 @@
    "dm": "Thomas Moran",
    "city": "Mount Pleasant",
    "phone": "843-804-6686",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   }

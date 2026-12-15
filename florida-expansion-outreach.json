@@ -1,7 +1,7 @@
 {
  "market": "florida",
  "page": "florida-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of florida-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of florida-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -46,6 +46,7 @@
    "dm": "",
    "city": "Bradenton",
    "phone": "(800) 800-3484",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -79,6 +80,7 @@
    "dm": "",
    "city": "Delray Beach",
    "phone": "561-498-5771",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Unverified"
   },
@@ -112,6 +114,7 @@
    "dm": "",
    "city": "Lakeland",
    "phone": "(800) 237-7637",
+   "checked": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -139,6 +142,7 @@
    "dm": "",
    "city": "Odessa",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -166,6 +170,7 @@
    "dm": "",
    "city": "DeBary",
    "phone": "386-668-0121",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -193,6 +198,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "(800) 545-1351",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -226,6 +232,7 @@
    "dm": "",
    "city": "Dade City",
    "phone": "423-896-1014",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -240,6 +247,7 @@
    "dm": "",
    "city": "Clearwater",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -267,6 +275,7 @@
    "dm": "",
    "city": "Winter Park",
    "phone": "407-679-3133",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -294,6 +303,7 @@
    "dm": "",
    "city": "Daytona Beach",
    "phone": "386-252-3730",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -321,6 +331,7 @@
    "dm": "",
    "city": "Winter Garden",
    "phone": "407-656-1100",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -348,6 +359,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -375,6 +387,7 @@
    "dm": "",
    "city": "Lantana",
    "phone": "(561) 766-2579",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -408,6 +421,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -441,6 +455,7 @@
    "dm": "",
    "city": "Vero Beach",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Unverified"
   },
@@ -455,6 +470,7 @@
    "dm": "",
    "city": "Clermont",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -469,6 +485,7 @@
    "dm": "",
    "city": "Medley",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -495,6 +512,7 @@
    "dm": "",
    "city": "Mulberry",
    "phone": "(800) 940-1575",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -528,6 +546,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "(904) 598-2683",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -555,6 +574,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "954-925-4500",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -582,6 +602,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "305-777-3514",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -615,6 +636,7 @@
    "dm": "",
    "city": "Sanford",
    "phone": "(407) 324-1200",
+   "checked": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -642,6 +664,7 @@
    "dm": "",
    "city": "Palatka",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -669,6 +692,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "800-678-8448",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -683,6 +707,7 @@
    "dm": "",
    "city": "Dania Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -710,6 +735,7 @@
    "dm": "",
    "city": "Homestead",
    "phone": "305-230-1600",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -724,6 +750,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -738,6 +765,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -765,6 +793,7 @@
    "dm": "",
    "city": "Venice",
    "phone": "941-488-2276",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -792,6 +821,7 @@
    "dm": "",
    "city": "Rockledge",
    "phone": "321-848-0848",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -806,6 +836,7 @@
    "dm": "",
    "city": "Pinellas Park",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -820,6 +851,7 @@
    "dm": "",
    "city": "Miramar",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -847,6 +879,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -874,6 +907,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -901,6 +935,7 @@
    "dm": "",
    "city": "Hallandale Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -915,6 +950,7 @@
    "dm": "",
    "city": "Ocala",
    "phone": "800-874-9735",
+   "checked": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -948,6 +984,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -975,6 +1012,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "407-647-6144",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -989,6 +1027,7 @@
    "dm": "",
    "city": "Miami / Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   }

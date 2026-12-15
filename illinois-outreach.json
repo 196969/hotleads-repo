@@ -1,7 +1,7 @@
 {
  "market": "illinois",
  "page": "illinois.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of illinois.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of illinois.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -52,6 +52,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -84,6 +85,7 @@
    "dm": "",
    "city": "Cherry Valley",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -116,6 +118,7 @@
    "dm": "—",
    "city": "Morton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -148,6 +151,7 @@
    "dm": "",
    "city": "Pekin",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -180,6 +184,7 @@
    "dm": "—",
    "city": "Moline",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -212,6 +217,7 @@
    "dm": "",
    "city": "Bloomington",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -244,6 +250,7 @@
    "dm": "Shahid Khan",
    "city": "Urbana",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -270,6 +277,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -302,6 +310,7 @@
    "dm": "Hagenbuch family",
    "city": "Peoria",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -328,6 +337,7 @@
    "dm": "Wes Heinkel",
    "city": "Decatur",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -360,6 +370,7 @@
    "dm": "",
    "city": "Champaign",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -392,6 +403,7 @@
    "dm": "",
    "city": "Urbana",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -424,6 +436,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -456,6 +469,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -488,6 +502,7 @@
    "dm": "Bickhaus family",
    "city": "Quincy",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -520,6 +535,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -552,6 +568,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -584,6 +601,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -616,6 +634,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -648,6 +667,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -674,6 +694,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -706,6 +727,7 @@
    "dm": "Ferro family",
    "city": "Milan",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -738,6 +760,7 @@
    "dm": "Crawford family",
    "city": "Rock Island",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -770,6 +793,7 @@
    "dm": "",
    "city": "Galesburg",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -802,6 +826,7 @@
    "dm": "",
    "city": "Sterling",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -834,6 +859,7 @@
    "dm": "",
    "city": "Freeport",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -866,6 +892,7 @@
    "dm": "",
    "city": "Sycamore",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -898,6 +925,7 @@
    "dm": "",
    "city": "Teutopolis",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -930,6 +958,7 @@
    "dm": "",
    "city": "Effingham",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -962,6 +991,7 @@
    "dm": "",
    "city": "Teutopolis",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -988,6 +1018,7 @@
    "dm": "",
    "city": "Tremont",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1027,6 +1058,7 @@
    "dm": "",
    "city": "Morton",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1059,6 +1091,7 @@
    "dm": "Widmer family",
    "city": "Peoria",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1091,6 +1124,7 @@
    "dm": "Leman family",
    "city": "Bloomington",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1123,6 +1157,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1155,6 +1190,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1187,6 +1223,7 @@
    "dm": "O'Shea family",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1219,6 +1256,7 @@
    "dm": "Korte family",
    "city": "Highland",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1245,6 +1283,7 @@
    "dm": "Basler family",
    "city": "Highland",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1277,6 +1316,7 @@
    "dm": "",
    "city": "Highland",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1309,6 +1349,7 @@
    "dm": "",
    "city": "Cobden",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1346,6 +1387,7 @@
    "dm": "",
    "city": "Alto Pass",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1378,6 +1420,7 @@
    "dm": "",
    "city": "Makanda",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1410,6 +1453,7 @@
    "dm": "",
    "city": "Cobden",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1436,6 +1480,7 @@
    "dm": "",
    "city": "Elizabeth",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1468,6 +1513,7 @@
    "dm": "Lawlor family",
    "city": "Galena",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1500,6 +1546,7 @@
    "dm": "",
    "city": "Galena",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1532,6 +1579,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1564,6 +1612,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1596,6 +1645,7 @@
    "dm": "",
    "city": "Champaign",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1622,6 +1672,7 @@
    "dm": "",
    "city": "Urbana",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1654,6 +1705,7 @@
    "dm": "",
    "city": "Normal",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1686,6 +1738,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1718,6 +1771,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1744,6 +1798,7 @@
    "dm": "",
    "city": "Quincy",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1776,6 +1831,7 @@
    "dm": "Maze family",
    "city": "Peru",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -1802,6 +1858,7 @@
    "dm": "",
    "city": "Plano",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1834,6 +1891,7 @@
    "dm": "Etnyre family",
    "city": "Oregon",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1866,6 +1924,7 @@
    "dm": "",
    "city": "Hoopeston",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1898,6 +1957,7 @@
    "dm": "",
    "city": "Arcola",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1930,6 +1990,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1962,6 +2023,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -1994,6 +2056,7 @@
    "dm": "",
    "city": "Bloomington",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2026,6 +2089,7 @@
    "dm": "",
    "city": "Champaign",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2058,6 +2122,7 @@
    "dm": "",
    "city": "Effingham",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2090,6 +2155,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2122,6 +2188,7 @@
    "dm": "",
    "city": "Quincy",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2154,6 +2221,7 @@
    "dm": "",
    "city": "Rock Island",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2186,6 +2254,7 @@
    "dm": "",
    "city": "Red Bud",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2218,6 +2287,7 @@
    "dm": "",
    "city": "Albers",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2250,6 +2320,7 @@
    "dm": "Eckert family",
    "city": "Belleville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2282,6 +2353,7 @@
    "dm": "",
    "city": "Highland",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2314,6 +2386,7 @@
    "dm": "Mixon family",
    "city": "Murphysboro",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2340,6 +2413,7 @@
    "dm": "DeMoulin family",
    "city": "Greenville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2372,6 +2446,7 @@
    "dm": "",
    "city": "Atkinson",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2404,6 +2479,7 @@
    "dm": "",
    "city": "Lena",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2436,6 +2512,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2468,6 +2545,7 @@
    "dm": "",
    "city": "Morton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2500,6 +2578,7 @@
    "dm": "",
    "city": "Bloomington",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2532,6 +2611,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2564,6 +2644,7 @@
    "dm": "",
    "city": "Effingham",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2596,6 +2677,7 @@
    "dm": "Curtis family",
    "city": "Champaign",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2628,6 +2710,7 @@
    "dm": "",
    "city": "Speer",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2660,6 +2743,7 @@
    "dm": "",
    "city": "Malta",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -2692,6 +2776,7 @@
    "dm": "",
    "city": "Harvard",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2724,6 +2809,7 @@
    "dm": "",
    "city": "Woodstock",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2750,6 +2836,7 @@
    "dm": "",
    "city": "Champaign",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2776,6 +2863,7 @@
    "dm": "",
    "city": "Normal",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2808,6 +2896,7 @@
    "dm": "",
    "city": "Fairbury",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2834,6 +2923,7 @@
    "dm": "",
    "city": "Decatur",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2860,6 +2950,7 @@
    "dm": "",
    "city": "Bement",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2886,6 +2977,7 @@
    "dm": "",
    "city": "Urbana",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2912,6 +3004,7 @@
    "dm": "",
    "city": "Rockford",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2944,6 +3037,7 @@
    "dm": "Andrew \"Andy\" Gross",
    "city": "Bedford Park",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -2970,6 +3064,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3002,6 +3097,7 @@
    "dm": "Mike Flynn",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3028,6 +3124,7 @@
    "dm": "",
    "city": "Des Plaines",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3054,6 +3151,7 @@
    "dm": "",
    "city": "Pleasant Prairie WI",
    "phone": "(800) 295-5510",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3086,6 +3184,7 @@
    "dm": "Marc Schulman",
    "city": "Chicago",
    "phone": "(773) 205-3800",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3118,6 +3217,7 @@
    "dm": "Larry (Laurance H.) Garetto",
    "city": "Blue Island",
    "phone": "(708) 385-1234",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -3150,6 +3250,7 @@
    "dm": "Adi Mor",
    "city": "Mundelein",
    "phone": "(847) 949-9210",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3176,6 +3277,7 @@
    "dm": "",
    "city": "Niles",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3208,6 +3310,7 @@
    "dm": "Katrina Markoff",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3240,6 +3343,7 @@
    "dm": "Charles Norwesh",
    "city": "Chicago",
    "phone": "(312) 715-9200",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3272,6 +3376,7 @@
    "dm": "Jimmy Akintonde",
    "city": "Chicago",
    "phone": "(773) 374-1300",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3304,6 +3409,7 @@
    "dm": "Wilbur C. Milhouse III",
    "city": "Chicago",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -3336,6 +3442,7 @@
    "dm": "Erin Inman, PE",
    "city": "Chicago",
    "phone": "(312) 606-0910",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3368,6 +3475,7 @@
    "dm": "Leslie J. Sawyer",
    "city": "Chicago",
    "phone": "(312) 345-1400",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3400,6 +3508,7 @@
    "dm": "Karen Steingraber & Jamil Bou-Saab",
    "city": "Chicago",
    "phone": "(312) 467-0123",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3432,6 +3541,7 @@
    "dm": "Guillermo Garcia",
    "city": "Chicago",
    "phone": "(630) 994-2600",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3458,6 +3568,7 @@
    "dm": "CEO name UNRESOLVED — company is 100% employee-owned (ESOP)",
    "city": "Chicago",
    "phone": "(312) 454-9100",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3490,6 +3601,7 @@
    "dm": "Mark Wight",
    "city": "Darien",
    "phone": "(312) 261-5700",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3522,6 +3634,7 @@
    "dm": "John G. Cordogan & John W. Clark",
    "city": "Aurora",
    "phone": "(630) 896-4678",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3554,6 +3667,7 @@
    "dm": "Glen Eriksson, PE",
    "city": "Grayslake",
    "phone": "(847) 223-4804",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3586,6 +3700,7 @@
    "dm": "Dr. Christopher B. Burke",
    "city": "Rosemont",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -3612,6 +3727,7 @@
    "dm": "",
    "city": "Deerfield",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -3638,6 +3754,7 @@
    "dm": "",
    "city": "Glenview",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -3670,6 +3787,7 @@
    "dm": "",
    "city": "Elk Grove Village",
    "phone": "(847) 956-1040",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Reclassified"
   },
@@ -3696,6 +3814,7 @@
    "dm": "",
    "city": "Lincolnshire",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -3729,6 +3848,7 @@
    "dm": "",
    "city": "Deerfield",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -3761,6 +3881,7 @@
    "dm": "Keith Stout, CEO & Angela Pitzo, President",
    "city": "Bensenville",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -3793,6 +3914,7 @@
    "dm": "Eric Treiber",
    "city": "Bensenville",
    "phone": "(630) 595-4424",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3825,6 +3947,7 @@
    "dm": "Teresa Beach-Shelow",
    "city": "Machesney Park",
    "phone": "(815) 282-7581",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3856,6 +3979,7 @@
    "dm": "Dr. Brian Cole, Managing Partner",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3882,6 +4006,7 @@
    "dm": "",
    "city": "Deerfield",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3908,6 +4033,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3934,6 +4060,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3966,6 +4093,7 @@
    "dm": "Sachin Anand",
    "city": "Chicago",
    "phone": "(312) 915-0557",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -3992,6 +4120,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4024,6 +4153,7 @@
    "dm": "Jeff Sebert",
    "city": "Bartlett",
    "phone": "(630) 497-1000",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4055,6 +4185,7 @@
    "dm": "Christy Webber",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4087,6 +4218,7 @@
    "dm": "Donna Vignocchi Zych",
    "city": "Wauconda",
    "phone": "(847) 487-5200",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4119,6 +4251,7 @@
    "dm": "Jason Recob",
    "city": "Crystal Lake",
    "phone": "(815) 455-5100",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4151,6 +4284,7 @@
    "dm": "Art Baker (Arthur II), President & Rob Baker",
    "city": "Lake Bluff",
    "phone": "(847) 362-3663",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4183,6 +4317,7 @@
    "dm": "Frank Gurtz",
    "city": "Arlington Heights",
    "phone": "(847) 734-2400",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4215,6 +4350,7 @@
    "dm": "David Chorley, President",
    "city": "Oak Brook",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4247,6 +4383,7 @@
    "dm": "Justin Treutelaar, President",
    "city": "Chicago",
    "phone": "(773) 489-0400",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4279,6 +4416,7 @@
    "dm": "Jim (James B.) Hill II",
    "city": "Franklin Park",
    "phone": "(847) 451-5000",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4305,6 +4443,7 @@
    "dm": "Michael Kivland",
    "city": "Cary",
    "phone": "(847) 462-1000",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -4337,6 +4476,7 @@
    "dm": "Matt Fiascone",
    "city": "Chicago",
    "phone": "(312) 527-5400",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -4363,6 +4503,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4395,6 +4536,7 @@
    "dm": "David Goss & Jon Morgan",
    "city": "Chicago",
    "phone": "(312) 361-3140",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4427,6 +4569,7 @@
    "dm": "Lee Kiser",
    "city": "Chicago",
    "phone": "(773) 293-5000",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4459,6 +4602,7 @@
    "dm": "Doug Imber",
    "city": "Chicago",
    "phone": "(773) 305-4900",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4490,6 +4634,7 @@
    "dm": "Yuval Degani",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4522,6 +4667,7 @@
    "dm": "John D. Ammons",
    "city": "Yorkville",
    "phone": "(630) 892-2323",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4548,6 +4694,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4574,6 +4721,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4600,6 +4748,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4632,6 +4781,7 @@
    "dm": "",
    "city": "Elmhurst",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4664,6 +4814,7 @@
    "dm": "",
    "city": "Franklin Park",
    "phone": "(800) 982-5839",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4696,6 +4847,7 @@
    "dm": "F. Paul Valenti Jr. (Francis P. Valenti)",
    "city": "Libertyville",
    "phone": "(800) 826-8260",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4722,6 +4874,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4754,6 +4907,7 @@
    "dm": "Ed Napleton",
    "city": "Westmont",
    "phone": "(630) 530-3955",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -4786,6 +4940,7 @@
    "dm": "Gerald family, 3rd generation at the helm",
    "city": "Naperville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4812,6 +4967,7 @@
    "dm": "",
    "city": "McHenry",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4844,6 +5000,7 @@
    "dm": "Desmond Roberts",
    "city": "Bolingbrook",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4876,6 +5033,7 @@
    "dm": "Bredemann family, 4th generation working in the business",
    "city": "Park Ridge",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4902,6 +5060,7 @@
    "dm": "Craig Freedman",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4934,6 +5093,7 @@
    "dm": "David Scherer",
    "city": "Chicago",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },

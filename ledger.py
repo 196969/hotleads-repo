@@ -221,6 +221,8 @@ def build_page(market, kind, root='.'):
         rec['city'] = '' if cl(r.get('City', '')) in ('', '\u2014', '-') else cl(r.get('City', ''))
         tel = re.search(r'href="tel:([^"]+)"[^>]*>(.*?)</a>', r.get('Phone', ''), re.S)
         rec['phone'] = cl(tel.group(2)) if tel else ''
+        ds = re.findall(r'(20\d\d-\d\d-\d\d)', cl(r.get('Address source', '')))   # Item 618: the newest date the address was read or checked
+        rec['checked'] = max(ds) if ds and em else ''
         rec['tier'] = cl(r.get('Tier', ''))
         rec['status'] = cl(r.get('Status', ''))
         out[key] = rec
@@ -230,7 +232,7 @@ def build_page(market, kind, root='.'):
     doc = {
         'market': market, 'page': page + '.html',
         'schema': 'outreach v2 — keyed by the row key (# cell) of ' + page + '.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], '
-                  'terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source',
+                  'terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source',
         'cadence': {'days': CAD, 'labels': LABEL, 'rule': 'Week N of the BD trackers is touch N; touch 5 is the call'},
         'built': 'ledger.py build from the rows of ' + page + '.html; zero web reads',
         'rows': out,

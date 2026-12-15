@@ -1,7 +1,7 @@
 {
  "market": "georgia",
  "page": "georgia.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of georgia.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of georgia.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -52,6 +52,7 @@
    "dm": "Brian Cook, President/CEO (4th gen); HQ Decatur, ALABAMA — not Georgia",
    "city": "Various",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -84,6 +85,7 @@
    "dm": "Robby Kukler, Co-Founder/Partner",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -116,6 +118,7 @@
    "dm": "Bob Amick & Todd Rushing, Founders/Partners",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -148,6 +151,7 @@
    "dm": "Jonathan & Justin Fox, Twin Brothers/Co-Founders",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -180,6 +184,7 @@
    "dm": "— (Dave Roberts, Founder/Co-Owner, passed away unexpectedly in December 2024 — current ownership/successor not confirmed; restaurant continued normal operations per local news coverage)",
    "city": "Decatur",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -212,6 +217,7 @@
    "dm": "— (CAUTION: shared-lineage/namesake complexity — the ORIGINAL \"Atlanta Beverage Company\" founded 1930 by Stuart P. Murray was the historical predecessor that became Eagle Rock Distributing in 2000 [see #23]; the PRESENT-DAY \"Atlanta Beverage Company\" at atlantabev.com, Marietta GA, appears to be a SEPARATE, still-active current company — confirm which entity this row targets and its actual current family name at dial)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -244,6 +250,7 @@
    "dm": "Economos family, 2nd generation (John Economos co-founded 2000 with Steve Craine; son Steve Economos and Mike Economos now active) — RECENCY NOTE: Southern Glazer's Wine & Spirits announced acquisition of Eagle Rock's COLORADO operations only (March 2026, closing summer 2026) — the Georgia business appears to remain independently family-owned, confirm at dial that this transaction does not extend to Georgia",
    "city": "Norcross",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -276,6 +283,7 @@
    "dm": "Doug Hertz, President/CEO (since 1984, part of 4th-gen Hertz family leadership) — Hertz family bought out co-founding Kugelman family's stake in 1992",
    "city": "Smyrna",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -308,6 +316,7 @@
    "dm": "— (parent \"Kahn Ventures, Inc.\" acquired by McLane Company, a Berkshire Hathaway subsidiary, in 2010 — David Kahn & Michael Kahn, 3rd gen, remain President/CEO and active in operations, but ownership sits with Berkshire Hathaway)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -340,6 +349,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -372,6 +382,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -404,6 +415,7 @@
    "dm": "Gus Arrendale, CEO (2nd gen); combined Arrendale + Hatfield families' surnames form the company name",
    "city": "Baldwin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -436,6 +448,7 @@
    "dm": "W.A. Crider Jr. (Key Principal); Billy Crider, Chairman — founders' descendants",
    "city": "Stillmore",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -468,6 +481,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -500,6 +514,7 @@
    "dm": "",
    "city": "Athens",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -532,6 +547,7 @@
    "dm": "Adam Beauchamp, CEO (co-founder, elevated from COO/original brewmaster May 2024) — VERY RECENT transition: succeeded co-founder/prior CEO Chris Herron, who stepped back to an advisory role; David Stein also co-founder",
    "city": "Athens",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -564,6 +580,7 @@
    "dm": "Jonathan Baker, Jeff Heck (COO) & Joel Iverson (CPO), Co-Founders",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -596,6 +613,7 @@
    "dm": "Nick Purdy, Founder/President; Eric Johnson, Co-Owner/Brewmaster (joined 2012, left his other Athens restaurant/bar businesses to focus on Wild Heaven)",
    "city": "Avondale Estates",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -628,6 +646,7 @@
    "dm": "— (partnership/collaboration with Scottish brewer BrewDog noted in industry press — nature of the relationship [commercial collab vs. equity stake] not confirmed; confirm at dial before assuming full independence)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -660,6 +679,7 @@
    "dm": "— (founder name not confirmed in this pass — confirm at dial)",
    "city": "Decatur",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -692,6 +712,7 @@
    "dm": "Stephanie Lindley, CEO (4th gen); father Benny Curl led previously (married into the family, succeeded Kay Byrd Curl's generation); Jamie Lindley, 5th gen, active; 6th gen (\"Baby Byrd\" Ellie) already introduced publicly",
    "city": "Savannah",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -724,6 +745,7 @@
    "dm": "Ted Dennard, Founder/President/Head Beekeeper",
    "city": "Savannah",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -756,6 +778,7 @@
    "dm": "Stratton Leopold, Owner/Operator — also a notable Hollywood film producer (Mission: Impossible III, The General's Daughter) who returned to run his family's Savannah shop",
    "city": "Savannah",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -788,6 +811,7 @@
    "dm": "",
    "city": "Savannah",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -820,6 +844,7 @@
    "dm": "Nancy C. Juneau, CEO/Founder",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -852,6 +877,7 @@
    "dm": "Dan Champagne (company representative per AGC Georgia records) — specific family ownership not confirmed in this pass; confirm at dial",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -884,6 +910,7 @@
    "dm": "— (employee-owned and operated commercial construction company)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -916,6 +943,7 @@
    "dm": "Brent Reid, CEO/Owner (professional, NOT a Winter family member — joined 1984 as project engineer, became principal/co-owner 1995, purchased majority interest with other senior managers from prior owner Bob Silverman in 2009)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -948,6 +976,7 @@
    "dm": "Van Winkle family, 4th generation (descendants of founder Ed Van Winkle Sr.)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -980,6 +1009,7 @@
    "dm": "— (Reeves family, founded by Bill Reeves 1952; son Dean Reeves, Georgia Tech grad, led major projects; company REBRANDED to \"Reeves Young\" to reflect a change in current ownership — a \"Young\" principal/partner appears to have joined the ownership structure; confirm exact current ownership split at dial)",
    "city": "Sugar Hill",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1012,6 +1042,7 @@
    "dm": "— (ownership structure not confirmed in this pass; confirm at dial)",
    "city": "Macon",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1044,6 +1075,7 @@
    "dm": "Charlie Garbutt (named AGC Georgia board director, surname matches company name — Garbutt family likely still principal, confirm at dial)",
    "city": "Dublin GA",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1075,6 +1107,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1107,6 +1140,7 @@
    "dm": "— (ownership not confirmed in this pass — distinct from the historical Minneapolis firm \"Croft & Boerner\"; confirm at dial)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1139,6 +1173,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1171,6 +1206,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1203,6 +1239,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Mableton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1235,6 +1272,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1267,6 +1305,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Lawrenceville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1299,6 +1338,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Marietta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1331,6 +1371,7 @@
    "dm": "E.R. Snell family (name matches company name, suggests founder-family origin — full current ownership not confirmed; confirm at dial)",
    "city": "Snellville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1363,6 +1404,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Conyers",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1395,6 +1437,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Marietta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1427,6 +1470,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1459,6 +1503,7 @@
    "dm": "Jim Ellis (namesake founder/principal); Jim Ellis Automotive",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1491,6 +1536,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Macon",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1523,6 +1569,7 @@
    "dm": "— (Ed Voyles namesake founder; confirm current family status at dial)",
    "city": "Marietta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1555,6 +1602,7 @@
    "dm": "— (ownership not confirmed in this pass; confirm at dial)",
    "city": "Woodstock",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1587,6 +1635,7 @@
    "dm": "Milton Martin, namesake founder",
    "city": "Gainesville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1619,6 +1668,7 @@
    "dm": "Langdale family, 5th generation (descendants of founder John Wesley Langdale); Wesley Langdale, Chairman, named in Georgia Forestry Commission board records",
    "city": "Valdosta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1651,6 +1701,7 @@
    "dm": "Rabun Beasley, CEO; Darrell Beasley, Mill Manager — family name matches company",
    "city": "Hazlehurst",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1683,6 +1734,7 @@
    "dm": "Robert Jordan, CEO/Mill Manager (Jordan Forest Products, LLC) — NAMESAKE CAUTION: a different, unrelated \"Jordan Lumber & Supply Co.\" is headquartered in Mount Gilead, NORTH CAROLINA; confirm this Georgia entity is the correct one before outreach",
    "city": "Various",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -1714,6 +1766,7 @@
    "dm": "Varn family — \"wholly-owned and managed by the Varn family via a non-family general manager\"",
    "city": "Hoboken GA",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1746,6 +1799,7 @@
    "dm": "Boomsma family, 4th generation (Brian & Bruce Boomsma founded 1987, following father Archie Boomsma's earlier egg/dairy business; nephew Joel Boomsma, EVP of Sales, active) — HQ Chicago, ILLINOIS",
    "city": "Various",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1778,6 +1832,7 @@
    "dm": "Larry (2nd gen) and son Alex (3rd gen), Owners",
    "city": "Albany GA",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1810,6 +1865,7 @@
    "dm": "Lawton Pearson (5th gen, hands-on production); wife Lanier Pearson (marketing)",
    "city": "Fort Valley",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1841,6 +1897,7 @@
    "dm": "Wainwright family, 3rd generation (4th generation now entering the business)",
    "city": "Reynolds",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1873,6 +1930,7 @@
    "dm": "Alex Hardy, Brad Hardy (son), Kenneth Hardy, Ken Hardy (son), Randy Hardy, and cousin Terry Shadix — extended multi-branch family operation (3rd gen, following founder Norman Hardy's death in the late 1970s)",
    "city": "Hawkinsville",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1899,6 +1957,7 @@
    "dm": "Gerald & Joyce Calhoun, Founders (1982); son Brad Calhoun and daughter Sheila Rice, 2nd gen, now running the family business",
    "city": "Ashburn",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1931,6 +1990,7 @@
    "dm": "Mindy Selig & Greg Lewis, Co-CEOs (4th gen, since 2024) — succeeded Steve Selig, who led for 40 yrs and transitioned to Chairman",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1963,6 +2023,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1995,6 +2056,7 @@
    "dm": "Ambrish Baisiwala, CEO/Chairman (professional, NOT a Portman family member) — founder John C. Portman Jr. died Dec 2017",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2027,6 +2089,7 @@
    "dm": "",
    "city": "Decatur",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2059,6 +2122,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2091,6 +2155,7 @@
    "dm": "Ferdinand Seefried, Founder (1984) — current family/successor status not confirmed; confirm at dial",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2123,6 +2188,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -2155,6 +2221,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -2187,6 +2254,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -2219,6 +2287,7 @@
    "dm": "",
    "city": "Augusta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2251,6 +2320,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2283,6 +2353,7 @@
    "dm": "",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   }

@@ -1,7 +1,7 @@
 {
  "market": "georgia",
  "page": "georgia-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of georgia-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of georgia-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -52,6 +52,7 @@
    "dm": "Christopher M. Ball, CEO (non-family)",
    "city": "Columbus",
    "phone": "706-571-6059",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -84,6 +85,7 @@
    "dm": "Scott Edens, President & CEO (3rd gen)",
    "city": "Milledgeville",
    "phone": "844-559-2658",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Verified"
   },
@@ -116,6 +118,7 @@
    "dm": "David Katz-Doft, President (4th gen)",
    "city": "Newnan",
    "phone": "770-304-3000",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -148,6 +151,7 @@
    "dm": "Scott Rasplicka, Chairman & CEO",
    "city": "Savannah",
    "phone": "912-234-8201",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -180,6 +184,7 @@
    "dm": "Troy Bland, CEO (3rd gen)",
    "city": "Glennville",
    "phone": "912-654-3048",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -212,6 +217,7 @@
    "dm": "John Shuman, President & CEO",
    "city": "Reidsville",
    "phone": "912-557-4477",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Verified"
   },
@@ -244,6 +250,7 @@
    "dm": "Jeff Worn, President & CEO",
    "city": "Valdosta",
    "phone": "229-244-1321",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -276,6 +283,7 @@
    "dm": "Brad Ellis, President/CFO (3rd gen)",
    "city": "Vienna",
    "phone": "229-268-9041",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -308,6 +316,7 @@
    "dm": "Richard Merritt, Owner",
    "city": "Weston",
    "phone": "800-762-9152",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -340,6 +349,7 @@
    "dm": "Andrew Oliver, President & co-owner",
    "city": "Statesboro",
    "phone": "912-764-6191",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Verified"
   },
@@ -372,6 +382,7 @@
    "dm": "Jessica Little, Co-owner",
    "city": "Thomasville",
    "phone": "229-227-0752",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -404,6 +415,7 @@
    "dm": "Hugh Hardy Jr., Owner (not Carroll family)",
    "city": "Ashburn",
    "phone": "229-567-2355",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -436,6 +448,7 @@
    "dm": "Ty Cartwright, Owner",
    "city": "Tallapoosa",
    "phone": "770-574-9899",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -468,6 +481,7 @@
    "dm": "Stan Strickland, Owner",
    "city": "Savannah",
    "phone": "(800) 504-5088",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -500,6 +514,7 @@
    "dm": "Jennifer Strickland, Co-owner/VP",
    "city": "Savannah",
    "phone": "(800) 793-3876",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -532,6 +547,7 @@
    "dm": "Roland Neel, Owner (not Griffin family)",
    "city": "Macon",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -564,6 +580,7 @@
    "dm": "Steven Carse, Co-founder & CEO",
    "city": "Atlanta",
    "phone": "678-732-9321",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Verified"
   },
@@ -596,6 +613,7 @@
    "dm": "Will Harris, Owner (4th gen)",
    "city": "Bluffton",
    "phone": "(229) 641-2081",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -628,6 +646,7 @@
    "dm": "Bill Harris Jr., Co-founder & CEO",
    "city": "Americus",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -660,6 +679,7 @@
    "dm": "Philip Brown, Founder & Owner",
    "city": "Savannah",
    "phone": "912-209-0025",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -692,6 +712,7 @@
    "dm": "Joel Knox, Founder/CEO (ESOP-owned)",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -723,6 +744,7 @@
    "dm": "Lem Goodpasture, CEO (non-family)",
    "city": "Albany",
    "phone": "229-432-9696",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -755,6 +777,7 @@
    "dm": "Walt Dasher, Owner",
    "city": "Glennville",
    "phone": "(912) 654-2100",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Verified"
   },
@@ -787,6 +810,7 @@
    "dm": "Putt Wetherbee, Owner",
    "city": "Glennville",
    "phone": "912-654-2230",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -819,6 +843,7 @@
    "dm": "Tim Mercier, CEO (4th gen)",
    "city": "Blue Ridge",
    "phone": "706-632-3411",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Verified"
   },
@@ -851,6 +876,7 @@
    "dm": "Robert Mitcham Sr., Owner",
    "city": "Tiger",
    "phone": "706-782-4995",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Unverified"
   },
@@ -883,6 +909,7 @@
    "dm": "Drew Echols, Co-owner (6th gen)",
    "city": "Alto",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -915,6 +942,7 @@
    "dm": "Jason Shaw, Co-founder (GA PSC Chair)",
    "city": "Lakeland",
    "phone": "229-636-9865",
+   "checked": "2026-11-24",
    "tier": "A",
    "status": "Unverified"
   },
@@ -947,6 +975,7 @@
    "dm": "Jaime Foster, Founder & CEO",
    "city": "Chamblee",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -979,6 +1008,7 @@
    "dm": "Jan Kozak, Partner",
    "city": "Athens",
    "phone": "706-534-8860",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1011,6 +1041,7 @@
    "dm": "Suzi Sheffield, Founder & CEO",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1043,6 +1074,7 @@
    "dm": "Rusty Bowers, Owner/Head Butcher",
    "city": "Avondale Estates",
    "phone": "404-296-9672",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1075,6 +1107,7 @@
    "dm": "Michael Malakhov",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1107,6 +1140,7 @@
    "dm": "Nikki Seaman",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1139,6 +1173,7 @@
    "dm": "Tracey Pickett",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1171,6 +1206,7 @@
    "dm": "Connor Ryan",
    "city": "Alpharetta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1203,6 +1239,7 @@
    "dm": "Valentina Flores",
    "city": "Marietta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1235,6 +1272,7 @@
    "dm": "Ryan Walters",
    "city": "Roswell",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1267,6 +1305,7 @@
    "dm": "Eric Williams",
    "city": "Byron",
    "phone": "478-654-6470",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1299,6 +1338,7 @@
    "dm": "Todd Miller",
    "city": "Atlanta",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1330,6 +1370,7 @@
    "dm": "Kayvon Nazarian",
    "city": "McDonough",
    "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   }

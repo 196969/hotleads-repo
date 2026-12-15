@@ -1,7 +1,7 @@
 {
  "market": "illinois",
  "page": "illinois-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of illinois-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of illinois-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -52,6 +52,7 @@
    "dm": "Eric Larson, President/CEO; Chad & Chris Larson",
    "city": "Springfield",
    "phone": "217-525-1084",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -84,6 +85,7 @@
    "dm": "Robert Schroeder, Owner/CEO; Thomas Schroeder",
    "city": "Roscoe",
    "phone": "(815) 389-5600",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -110,6 +112,7 @@
    "dm": "",
    "city": "Springfield",
    "phone": "217-528-5636",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -142,6 +145,7 @@
    "dm": "",
    "city": "Morton",
    "phone": "309-266-7114",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -174,6 +178,7 @@
    "dm": "",
    "city": "Roanoke / East Moline",
    "phone": "309-523-2131",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -206,6 +211,7 @@
    "dm": "",
    "city": "Rantoul",
    "phone": "217-892-2100",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -232,6 +238,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "309-698-3600",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -263,6 +270,7 @@
    "dm": "Hagerty family (5th/6th gen)",
    "city": "Peoria",
    "phone": "309-676-1834",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -295,6 +303,7 @@
    "dm": "",
    "city": "East Peoria",
    "phone": "309-698-5620",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -327,6 +336,7 @@
    "dm": "",
    "city": "East Peoria",
    "phone": "309-698-3333",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -359,6 +369,7 @@
    "dm": "",
    "city": "Peoria area",
    "phone": "309-673-1611",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -391,6 +402,7 @@
    "dm": "Lucas family ownership",
    "city": "Peoria",
    "phone": "309-673-8259",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -423,6 +435,7 @@
    "dm": "",
    "city": "East Peoria",
    "phone": "309-694-9200",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -455,6 +468,7 @@
    "dm": "",
    "city": "Peoria",
    "phone": "309-673-4381",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -487,6 +501,7 @@
    "dm": "",
    "city": "Chicago / Aurora",
    "phone": "773-745-0100",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -519,6 +534,7 @@
    "dm": "Fellowes family (4th gen; John Fellowes CEO)",
    "city": "Itasca",
    "phone": "630-893-1600",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -551,6 +567,7 @@
    "dm": "Art Velasquez, Owner",
    "city": "Chicago",
    "phone": "708-563-6600",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -583,6 +600,7 @@
    "dm": "",
    "city": "Chicago",
    "phone": "312-624-8306",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -615,6 +633,7 @@
    "dm": "",
    "city": "Villa Park",
    "phone": "630-832-6700",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -647,6 +666,7 @@
    "dm": "Weinstein family / private ownership (confirm)",
    "city": "Bensenville",
    "phone": "630-860-7100",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -679,6 +699,7 @@
    "dm": "Testa family (4th gen)",
    "city": "Chicago",
    "phone": "312-521-8000",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -711,6 +732,7 @@
    "dm": "",
    "city": "Romeoville",
    "phone": "630-771-3400",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -743,6 +765,7 @@
    "dm": "Emily Groden",
    "city": "Glencoe",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -775,6 +798,7 @@
    "dm": "Kasia Bednarz",
    "city": "Chicago",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -807,6 +831,7 @@
    "dm": "Anant Handa; Ashley Handa",
    "city": "Libertyville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -839,6 +864,7 @@
    "dm": "Pavan Bapu",
    "city": "Palatine",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -871,6 +897,7 @@
    "dm": "Kyle Heyen",
    "city": "Elgin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -903,6 +930,7 @@
    "dm": "Craig Damm",
    "city": "St. Charles",
    "phone": "630-578-9797",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -929,6 +957,7 @@
    "dm": "",
    "city": "Alto Pass",
    "phone": "(618) 893-4923",
+   "checked": "2026-12-09",
    "tier": "B",
    "status": "Unverified"
   },
@@ -955,6 +984,7 @@
    "dm": "",
    "city": "Davenport, Iowa",
    "phone": "800.475.4477",
+   "checked": "2026-12-09",
    "tier": "B",
    "status": "Unverified"
   }

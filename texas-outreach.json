@@ -1,7 +1,7 @@
 {
  "market": "texas",
  "page": "texas.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of texas.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of texas.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -52,6 +52,7 @@
    "dm": "Kevin Thompson",
    "city": "Houston",
    "phone": "(830) 372-2300",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -84,6 +85,7 @@
    "dm": "",
    "city": "Dallas",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -116,6 +118,7 @@
    "dm": "Rich Rudolph",
    "city": "Dallas",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Verified"
   },
@@ -148,6 +151,7 @@
    "dm": "Justin McAfee",
    "city": "Dallas",
    "phone": "214-962-3000",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -180,6 +184,7 @@
    "dm": "",
    "city": "Addison",
    "phone": "972-239-2336",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -212,6 +217,7 @@
    "dm": "Mike Oswald",
    "city": "Richardson",
    "phone": "972-437-1000",
+   "checked": "",
    "tier": "A",
    "status": "Reclassified"
   },
@@ -244,6 +250,7 @@
    "dm": "",
    "city": "Austin",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -276,6 +283,7 @@
    "dm": "Jim \"Mattress Mack\" McIngvale (75) & Linda McIngvale",
    "city": "Houston",
    "phone": "713-694-5570",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -308,6 +316,7 @@
    "dm": "Cavender family — sons Joe, Mike & Clay in day-to-day ops; CEO Steve Breen (professional, non-family)",
    "city": "Tyler",
    "phone": "903-593-1288",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -340,6 +349,7 @@
    "dm": "Avery family — Chris Avery, Chairman (son of founder; CEO 2007-recent); founder James Avery d. 2018 at 96",
    "city": "Kerrville",
    "phone": "830-895-1122",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -372,6 +382,7 @@
    "dm": "Mark Parmerlee (President/Chairman, Golden Tree Restaurants)",
    "city": "Richardson",
    "phone": "(972) 831-0911",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Reclassified"
   },
@@ -404,6 +415,7 @@
    "dm": "— (partnership; managing partner / firm CFO is the door)",
    "city": "Dallas",
    "phone": "(214) 740-1400",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -436,6 +448,7 @@
    "dm": "— (partnership; managing partner / firm CFO is the door)",
    "city": "Dallas",
    "phone": "214-745-5400",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -468,6 +481,7 @@
    "dm": "— (partnership; managing partner / firm CFO is the door)",
    "city": "Houston",
    "phone": "713-658-1818",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -500,6 +514,7 @@
    "dm": "— (partnership; managing partner / firm CFO is the door)",
    "city": "Houston",
    "phone": "713-535-5500",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -532,6 +547,7 @@
    "dm": "Hunt family (Caroline Rose Hunt lineage / The Rosewood Corporation)",
    "city": "Dallas",
    "phone": "214-981-0400",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -564,6 +580,7 @@
    "dm": "Hunter L. Hunt / Ray L. Hunt family",
    "city": "Dallas",
    "phone": "214-978-8000",
+   "checked": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -590,6 +607,7 @@
    "dm": "",
    "city": "Dallas",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -622,6 +640,7 @@
    "dm": "",
    "city": "Lancaster",
    "phone": "214-630-8090",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -654,6 +673,7 @@
    "dm": "Labatt family, 3rd generation (Blair Labatt era; antecedents to T.W. Labatt, 1910)",
    "city": "San Antonio",
    "phone": "(210) 661-4216",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -686,6 +706,7 @@
    "dm": "— (same enterprise as #1)",
    "city": "Fort Worth",
    "phone": "817-877-5700",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -718,6 +739,7 @@
    "dm": "Samame family — founders Felix & Juanita Samame (1991); son William Samame, 2nd gen, current owner-operator",
    "city": "San Antonio",
    "phone": "(210) 734-8672",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -744,6 +766,7 @@
    "dm": "Glasscock family (founder Mr. Glasscock spun the business out of Texas Olefins in 1980) — current-generation titleholders to confirm at dial",
    "city": "Houston",
    "phone": "(713) 520-2900",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -770,6 +793,7 @@
    "dm": "",
    "city": "Dallas",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -796,6 +820,7 @@
    "dm": "",
    "city": "Dallas",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -822,6 +847,7 @@
    "dm": "",
    "city": "McKinney",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -848,6 +874,7 @@
    "dm": "— (acquired by The Sterling Group, Dec 2022; board-appointed CEO Sam Freni, Dec 2025)",
    "city": "Houston",
    "phone": "713-947-9463",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -874,6 +901,7 @@
    "dm": "",
    "city": "Dallas",
    "phone": "214-956-7000",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   }

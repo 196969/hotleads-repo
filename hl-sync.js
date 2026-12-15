@@ -137,6 +137,28 @@
     });
     flush();
   }
+  function rich() {   // Item 618 · composer emails carry the open image and tracked links (Chair, 15 Dec 2026: composer freeze lifted for tracking only)
+    // When the composer opens on a row, one token is made for that row's next touch (read from the page's ledger) and kept for this visit,
+    // so Copy rich and Open in Outlook (rich) put the image and the tracked links into the email. Opens and clicks count only once the
+    // touch is marked sent from Sent Items. Only DashRite's own addresses are tracked; any other link is left as written.
+    var TOK = {}, NEXT = {};
+    fetch(slug + '-outreach.json').then(function (r) { return r.json(); }).then(function (L) { Object.keys((L && L.rows) || {}).forEach(function (k) { var nt = L.rows[k].nextTouch; NEXT[k] = nt && nt.n ? nt.n : null; }); }).catch(function () {});
+    function keyOf(co) { var hit = ''; Array.prototype.forEach.call(document.querySelectorAll('#tb tr'), function (r) { var st = r.querySelector('td:nth-child(2) strong'); if (!hit && st && st.textContent.trim() === co) { var c = r.querySelector('td'); hit = c ? c.textContent.replace(/\s+/g, ' ').trim() : ''; } }); return hit; }
+    function ours(u) { try { var x = new URL(u); var h = x.hostname.toLowerCase(); return x.protocol === 'https:' && (h === 'dashriteadvisory.com' || /\.dashriteadvisory\.com$/.test(h) || h === '196969.github.io'); } catch (e) { return false; } }
+    window.HLRich = {
+      img: function (co) { var t = TOK[co]; return t && t.token ? window.HLTrack.img(t.token) : ''; },
+      link: function (co, u) { var t = TOK[co]; return t && t.token && ours(u) ? API + '/api/c/' + t.token + '?u=' + encodeURIComponent(u) : ''; }
+    };
+    new MutationObserver(function (ms) {
+      ms.forEach(function (m) { Array.prototype.forEach.call(m.addedNodes, function (n) {
+        if (!n.classList || !n.classList.contains('dr-ov')) return;
+        var h = n.querySelector('h3'), co = h ? h.textContent.replace(/^Email\s+/, '').trim() : '', k = keyOf(co);
+        if (!co || !k || TOK[co]) return;
+        var to = n.querySelector('#drTo'); TOK[co] = { pending: true };
+        window.HLTrack.mint([{ k: k, n: NEXT[k] || 1, to: to ? to.value.trim() : null }]).then(function (r) { TOK[co] = (r && r[0] && r[0].token) ? r[0] : null; }, function () { TOK[co] = null; });
+      }); });
+    }).observe(document.body, { childList: true });
+  }
   fetch(API + '/api/public-config').then(function (r) { return r.json(); }).then(function (cfg) {
     if (!cfg || !cfg.accounts || !cfg.accounts.enabled) return;
     return load(SB).then(function () {
@@ -147,7 +169,7 @@
       return client.rpc('dash_my_products').then(function (p) {
         var g = (p.data || []).filter(function (x) { return x.product === 'growth'; })[0];
         if (!g) { badge('Stages: no Dash Growth on this account', s.user.email); return; }
-        firm = g.company; watch(); handoffs(); track(); timing();
+        firm = g.company; watch(); handoffs(); track(); timing(); rich();
         return pull().then(function (n) { badge('Stages: shared · ' + s.user.email, n ? n + ' stage(s) read from other devices; reload to see them' : 'In step with the firm record'); });
       });
     });

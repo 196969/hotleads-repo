@@ -1,7 +1,7 @@
 {
  "market": "florida",
  "page": "florida.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of florida.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of florida.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, checked (newest date on the Address source line, Item 618), next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -62,6 +62,7 @@
    "dm": "Eyal Lalo",
    "city": "Hollywood",
    "phone": "(954) 921-2444",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -104,6 +105,7 @@
    "dm": "Joseph “Pepe” Badia",
    "city": "Doral",
    "phone": "(305) 629-8000",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -136,6 +138,7 @@
    "dm": "Frank Grande",
    "city": "Coral Gables",
    "phone": "(800) 458-5252",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -178,6 +181,7 @@
    "dm": "Byron Russell",
    "city": "Riviera Beach",
    "phone": "(800) 432-1341",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -210,6 +214,7 @@
    "dm": "Frank Schwiep",
    "city": "Doral",
    "phone": "(305) 591-9800",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -252,6 +257,7 @@
    "dm": "Susan B. McCollum",
    "city": "Miami",
    "phone": "305-599-2337",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -299,6 +305,7 @@
    "dm": "Fabian J. Martinez",
    "city": "Doral",
    "phone": "(305) 882-8282",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -326,6 +333,7 @@
    "dm": "Edilberto “Eddie” Jiron Jr.",
    "city": "Miami",
    "phone": "(305) 455-7508",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -368,6 +376,7 @@
    "dm": "Luis H. Balcazar",
    "city": "Doral",
    "phone": "(305) 592-5760",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -395,6 +404,7 @@
    "dm": "John D. Simko",
    "city": "Miami",
    "phone": "(732) 274-2900",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -409,6 +419,7 @@
    "dm": "Juan D. Alarcón",
    "city": "Coral Gables",
    "phone": "(305) 445-1542",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -451,6 +462,7 @@
    "dm": "Danny Dumas",
    "city": "Coral Gables",
    "phone": "(305) 520-8668",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -465,6 +477,7 @@
    "dm": "Carlos López Flores",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -479,6 +492,7 @@
    "dm": "Tony Latham",
    "city": "Coral Gables",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -521,6 +535,7 @@
    "dm": "Wayne E. Chaplin",
    "city": "Miramar",
    "phone": "(866) 375-9555",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -563,6 +578,7 @@
    "dm": "Nick A. Caporella",
    "city": "Fort Lauderdale",
    "phone": "(954) 581-0922",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -577,6 +593,7 @@
    "dm": "John Fieldly",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -624,6 +641,7 @@
    "dm": "Albert H. Nahmad",
    "city": "Miami",
    "phone": "(305) 714-4100",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -666,6 +684,7 @@
    "dm": "Jose Hernandez",
    "city": "Miami",
    "phone": "(305) 477-8880",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -708,6 +727,7 @@
    "dm": "Joseph A. DeMaria",
    "city": "Miami",
    "phone": "(866) 441-0513",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -722,6 +742,7 @@
    "dm": "Agustín Herrán",
    "city": "Doral",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -764,6 +785,7 @@
    "dm": "Omar Rodriguez",
    "city": "Hialeah",
    "phone": "305-231-9944",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -791,6 +813,7 @@
    "dm": "Andrew Koenig",
    "city": "Tamarac",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -805,6 +828,7 @@
    "dm": "Michael Perlman",
    "city": "Fort Lauderdale",
    "phone": "(954) 797-4000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -857,6 +881,7 @@
    "dm": "Oscar Feldenkreis",
    "city": "Miami",
    "phone": "(305) 592-2830",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -884,6 +909,7 @@
    "dm": "Dan Chait",
    "city": "Deerfield Beach",
    "phone": "(954) 429-2000",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -898,6 +924,7 @@
    "dm": "Ira M. Birns",
    "city": "Miami",
    "phone": "(305) 428-8000",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -945,6 +972,7 @@
    "dm": "Eric A. & Victor H. Mendelson",
    "city": "Hollywood",
    "phone": "(954) 987-4000",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -987,6 +1015,7 @@
    "dm": "",
    "city": "Hollywood",
    "phone": "(954) 858-6920",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -1001,6 +1030,7 @@
    "dm": "John Cuomo",
    "city": "Miramar",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1015,6 +1045,7 @@
    "dm": "Shar Matin",
    "city": "Miami Lakes",
    "phone": "(800) 327-7714",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1029,6 +1060,7 @@
    "dm": "Dr. Naruhito Higo",
    "city": "Miami",
    "phone": "(305) 253-5099",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1071,6 +1103,7 @@
    "dm": "Frank Mata",
    "city": "Medley",
    "phone": "(305) 885-5299",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1113,6 +1146,7 @@
    "dm": "Alexander “Alex” Ruiz",
    "city": "Opa-locka",
    "phone": "(305) 931-4564",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1155,6 +1189,7 @@
    "dm": "Sean P. Gazitua",
    "city": "Miami",
    "phone": "(305) 594-2195",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1197,6 +1232,7 @@
    "dm": "A.J. Hernandez",
    "city": "Miami",
    "phone": "(305) 599-1812",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1239,6 +1275,7 @@
    "dm": "Abel Horvath",
    "city": "Doral",
    "phone": "(786) 622-1102",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1253,6 +1290,7 @@
    "dm": "",
    "city": "Palm Beach Gardens",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1267,6 +1305,7 @@
    "dm": "William I. (Bill) Koch",
    "city": "West Palm Beach",
    "phone": "(561) 697-4300",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1300,6 +1339,7 @@
    "dm": "J. Pepe Fanjul",
    "city": "West Palm Beach",
    "phone": "(561) 366-5100",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1333,6 +1373,7 @@
    "dm": "Vigo family",
    "city": "Tampa",
    "phone": "813-884-3491",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1375,6 +1416,7 @@
    "dm": "Tom Pepin",
    "city": "Tampa",
    "phone": "813-628-4400",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1408,6 +1450,7 @@
    "dm": "Knight family",
    "city": "St. Petersburg",
    "phone": "727-576-1900",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1435,6 +1478,7 @@
    "dm": "John J. Taylor III",
    "city": "Tampa",
    "phone": "(561) 354-2900",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1449,6 +1493,7 @@
    "dm": "Troy Taylor",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1463,6 +1508,7 @@
    "dm": "",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1477,6 +1523,7 @@
    "dm": "Chris Ball",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1504,6 +1551,7 @@
    "dm": "Jeffrey Seaman",
    "city": "Seffner",
    "phone": "(888) 709-5380",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1518,6 +1566,7 @@
    "dm": "Mike Dastoor",
    "city": "St. Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1532,6 +1581,7 @@
    "dm": "Patrick Zammit",
    "city": "Largo",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1574,6 +1624,7 @@
    "dm": "Sean Bagan",
    "city": "Sarasota",
    "phone": "(941) 362-1333",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1588,6 +1639,7 @@
    "dm": "Carlos Giraldo",
    "city": "Sarasota",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1602,6 +1654,7 @@
    "dm": "",
    "city": "Bradenton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1644,6 +1697,7 @@
    "dm": "Matt Beall",
    "city": "Bradenton",
    "phone": "(800) 683-8039",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1686,6 +1740,7 @@
    "dm": "Hosana Fieber",
    "city": "North Venice",
    "phone": "(941) 441-3100",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1700,6 +1755,7 @@
    "dm": "Acquired — decision layer at MITER Brands",
    "city": "Venice",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1742,6 +1798,7 @@
    "dm": "Richard J. Strauss",
    "city": "Sarasota",
    "phone": "(941) 756-0600",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1769,6 +1826,7 @@
    "dm": "Grady Martin",
    "city": "Lakeland",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1811,6 +1869,7 @@
    "dm": "Robbie Pearce",
    "city": "Lakeland",
    "phone": "(863) 665-8500",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -1825,6 +1884,7 @@
    "dm": "Chris Groom",
    "city": "Lake Wales",
    "phone": "(863) 676-1411",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1867,6 +1927,7 @@
    "dm": "Zach Hutcheson",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1909,6 +1970,7 @@
    "dm": "Duane Kuck / Tim Kuck",
    "city": "Orlando",
    "phone": "407-851-4360",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1951,6 +2013,7 @@
    "dm": "Rick Strube",
    "city": "Orlando",
    "phone": "(407) 293-4175",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -1978,6 +2041,7 @@
    "dm": "Charles E. Bailes III",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2005,6 +2069,7 @@
    "dm": "Mark Bassetti",
    "city": "Oviedo",
    "phone": "(407) 365-2111",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2019,6 +2084,7 @@
    "dm": "",
    "city": "Ocala",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2046,6 +2112,7 @@
    "dm": "Douglas P. Cone Jr.",
    "city": "Ocala",
    "phone": "(352) 732-4111",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2060,6 +2127,7 @@
    "dm": "Aurelio Sahagun",
    "city": "Gainesville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2102,6 +2170,7 @@
    "dm": "Sanders family",
    "city": "Williston",
    "phone": "352-528-2628",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -2142,6 +2211,7 @@
    "dm": "Hank Frisch",
    "city": "Jacksonville",
    "phone": "904-354-8912",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2184,6 +2254,7 @@
    "dm": "David Alban",
    "city": "St. Augustine",
    "phone": "(904) 737-7730",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2226,6 +2297,7 @@
    "dm": "Caleb Diffell",
    "city": "St. Augustine",
    "phone": "(800) 227-8566",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -2260,6 +2332,7 @@
    "dm": "Warren B. Kanders",
    "city": "Jacksonville",
    "phone": "(904) 741-5400",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2274,6 +2347,7 @@
    "dm": "Anthony Hucker",
    "city": "Jacksonville",
    "phone": "(904) 783-5000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2288,6 +2362,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2330,6 +2405,7 @@
    "dm": "Junior Anthony Reid",
    "city": "Jacksonville",
    "phone": "(904) 270-9387",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -2344,6 +2420,7 @@
    "dm": "Brad Zoelle",
    "city": "Edgewater",
    "phone": "(386) 428-0057",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2376,6 +2453,7 @@
    "dm": "Ben Chancey",
    "city": "Edgewater",
    "phone": "(386) 409-2202",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2418,6 +2496,7 @@
    "dm": "Luis E. Capó",
    "city": "Miami Gardens",
    "phone": "(305) 624-9700",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -2460,6 +2539,7 @@
    "dm": "",
    "city": "Hollywood",
    "phone": "954-575-9200",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2492,6 +2572,7 @@
    "dm": "Maximo Alvarez",
    "city": "Doral",
    "phone": "305-599-1300",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -2506,6 +2587,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2548,6 +2630,7 @@
    "dm": "Michael Young",
    "city": "Hialeah",
    "phone": "",
+   "checked": "2026-10-29",
    "tier": "B",
    "status": "Verified"
   },
@@ -2590,6 +2673,7 @@
    "dm": "Sara Babun",
    "city": "Miami",
    "phone": "(305) 633-6361",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2632,6 +2716,7 @@
    "dm": "Joe Mozzali",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2674,6 +2759,7 @@
    "dm": "David Ulmer",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2716,6 +2802,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2758,6 +2845,7 @@
    "dm": "Jerry Holland",
    "city": "Fort Lauderdale",
    "phone": "954-351-9900",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2772,6 +2860,7 @@
    "dm": "",
    "city": "Miramar",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2786,6 +2875,7 @@
    "dm": "Teddy Morse",
    "city": "Delray Beach",
    "phone": "(813) 565-0095",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2828,6 +2918,7 @@
    "dm": "Rita Case",
    "city": "Sunrise",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2860,6 +2951,7 @@
    "dm": "Norman Braman",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2902,6 +2994,7 @@
    "dm": "Dan Cane",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2935,6 +3028,7 @@
    "dm": "Brown family",
    "city": "West Palm Beach",
    "phone": "561-863-1300",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2962,6 +3056,7 @@
    "dm": "Kenneth W. McDuffie",
    "city": "Clewiston",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3004,6 +3099,7 @@
    "dm": "Elyse Lipman",
    "city": "Immokalee",
    "phone": "(239) 657-4421",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3046,6 +3142,7 @@
    "dm": "Reinhold D. Schmieding",
    "city": "Naples",
    "phone": "(239) 643-5553",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -3078,6 +3175,7 @@
    "dm": "",
    "city": "Fort Myers",
    "phone": "(239) 334-3520",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3092,6 +3190,7 @@
    "dm": "Keith Luomala",
    "city": "Bonita Springs",
    "phone": "(239) 919-5616",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3134,6 +3233,7 @@
    "dm": "John Kiernan",
    "city": "Fort Myers",
    "phone": "(239) 226-2000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3176,6 +3276,7 @@
    "dm": "Sam Detwiler",
    "city": "Sarasota",
    "phone": "(941) 378-2727",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3203,6 +3304,7 @@
    "dm": "Peter Durette",
    "city": "Sarasota",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3217,6 +3319,7 @@
    "dm": "Charles D. Goodwin II",
    "city": "Clearwater",
    "phone": "(727) 384-2323",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3259,6 +3362,7 @@
    "dm": "Abdul Lateef",
    "city": "St. Petersburg",
    "phone": "(727) 577-4999",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -3301,6 +3405,7 @@
    "dm": "Michael L. Benstock",
    "city": "Seminole",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3333,6 +3438,7 @@
    "dm": "Frank W. Crum Jr.",
    "city": "Clearwater",
    "phone": "(727) 799-1243",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -3360,6 +3466,7 @@
    "dm": "Ian MacKechnie",
    "city": "Tampa",
    "phone": "(800) 801-4444",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3408,6 +3515,7 @@
    "dm": "Bobby Harris",
    "city": "Riverview",
    "phone": "(800) 697-4477",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -3435,6 +3543,7 @@
    "dm": "Brett A. Morgan",
    "city": "Tampa",
    "phone": "(813) 872-5700",
+   "checked": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -3449,6 +3558,7 @@
    "dm": "Frances Allen",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3491,6 +3601,7 @@
    "dm": "James Peterson",
    "city": "Plant City",
    "phone": "(813) 752-5111",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -3505,6 +3616,7 @@
    "dm": "",
    "city": "Cape Canaveral",
    "phone": "(321) 728-4114",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3532,6 +3644,7 @@
    "dm": "",
    "city": "Sanford",
    "phone": "(407) 323-5600",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3574,6 +3687,7 @@
    "dm": "Michele P. Connors",
    "city": "Ormond Beach",
    "phone": "(386) 672-2275",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -3601,6 +3715,7 @@
    "dm": "Tony Massey",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3633,6 +3748,7 @@
    "dm": "Charles ‘Chuck’ Carns",
    "city": "Orlando",
    "phone": "(407) 422-4561",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3675,6 +3791,7 @@
    "dm": "Frank Santos",
    "city": "Orlando",
    "phone": "",
+   "checked": "2026-10-29",
    "tier": "B",
    "status": "Verified"
   },
@@ -3717,6 +3834,7 @@
    "dm": "Jim Gissy",
    "city": "Orlando",
    "phone": "(800) 925-9999",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3750,6 +3868,7 @@
    "dm": "George Fisher",
    "city": "Orlando",
    "phone": "",
+   "checked": "2026-11-25",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3792,6 +3911,7 @@
    "dm": "Bob Yarmuth",
    "city": "Maitland",
    "phone": "(407) 660-8888",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -3824,6 +3944,7 @@
    "dm": "Monique Waldrop",
    "city": "Winter Park",
    "phone": "(844) 474-8377",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -3866,6 +3987,7 @@
    "dm": "John Calcagno",
    "city": "Vero Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3908,6 +4030,7 @@
    "dm": "Timothee Sallin, Melanie Ressler & Chloe Gentry",
    "city": "Vero Beach",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3941,6 +4064,7 @@
    "dm": "Marygrace Sexton",
    "city": "Fort Pierce",
    "phone": "(772) 465-1122",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3955,6 +4079,7 @@
    "dm": "",
    "city": "Fort Pierce",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3969,6 +4094,7 @@
    "dm": "Joseph Visconti",
    "city": "Fort Pierce",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3983,6 +4109,7 @@
    "dm": "",
    "city": "Melbourne",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4025,6 +4152,7 @@
    "dm": "Todd Masley",
    "city": "Green Cove Springs",
    "phone": "(904) 493-4969",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4067,6 +4195,7 @@
    "dm": "John Wood",
    "city": "Jacksonville",
    "phone": "(904) 355-7100",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Verified"
   },
@@ -4080,6 +4209,7 @@
    "dm": "William “Billy” Morris",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4122,6 +4252,7 @@
    "dm": "Harry Graves",
    "city": "Jacksonville",
    "phone": "(904) 389-3646",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -4136,6 +4267,7 @@
    "dm": "Henry Brown",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4163,6 +4295,7 @@
    "dm": "Paul Jones",
    "city": "Jacksonville",
    "phone": "(904) 388-2696",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -4190,6 +4323,7 @@
    "dm": "John Peyton",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4217,6 +4351,7 @@
    "dm": "Neil Kiely",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4231,6 +4366,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4245,6 +4381,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4277,6 +4414,7 @@
    "dm": "Mori Hosseini",
    "city": "Daytona Beach",
    "phone": "(386) 788-0820",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Verified"
   },
@@ -4319,6 +4457,7 @@
    "dm": "Mitch Luciano",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4333,6 +4472,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4360,6 +4500,7 @@
    "dm": "Ted Ent",
    "city": "Pensacola",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -4393,6 +4534,7 @@
    "dm": "",
    "city": "Pensacola",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4426,6 +4568,7 @@
    "dm": "Max Milam",
    "city": "Miami",
    "phone": "(305) 945-1890",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Verified"
   },
@@ -4452,6 +4595,7 @@
    "dm": "John Alfano",
    "city": "Sunrise",
    "phone": "(954) 749-1919",
+   "checked": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -4466,6 +4610,7 @@
    "dm": "",
    "city": "Hialeah",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4480,6 +4625,7 @@
    "dm": "Gary Nemmers",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4513,6 +4659,7 @@
    "dm": "Joe Costigan",
    "city": "Miami",
    "phone": "(954) 834-1700",
+   "checked": "2026-11-25",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4527,6 +4674,7 @@
    "dm": "",
    "city": "Auburndale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4569,6 +4717,7 @@
    "dm": "Chris Kelly",
    "city": "Miami",
    "phone": "(305) 592-5360",
+   "checked": "2026-10-29",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4601,6 +4750,7 @@
    "dm": "Harry Arnon",
    "city": "Sanford",
    "phone": "(407) 322-4000",
+   "checked": "2026-11-15",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4634,6 +4784,7 @@
    "dm": "William Vogel",
    "city": "Jacksonville",
    "phone": "(732) 894-9810",
+   "checked": "2026-11-15",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4667,6 +4818,7 @@
    "dm": "Raquel Licata",
    "city": "Sunrise",
    "phone": "(954) 472-4008",
+   "checked": "2026-11-15",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4700,6 +4852,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "(904) 356-9905",
+   "checked": "2026-11-15",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4732,6 +4885,7 @@
    "dm": "Robert (Rob) Hooper Jr.",
    "city": "Jacksonville",
    "phone": "(904) 886-1101",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4765,6 +4919,7 @@
    "dm": "Aubrey Greene",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4798,6 +4953,7 @@
    "dm": "Emmanuel Cerf and Olivier Cerf",
    "city": "Pinellas Park",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4825,6 +4981,7 @@
    "dm": "John Larmoyeux",
    "city": "West Palm Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4852,6 +5009,7 @@
    "dm": "Chuck Parliment",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4885,6 +5043,7 @@
    "dm": "David Cordy",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4918,6 +5077,7 @@
    "dm": "Eugene Raffield",
    "city": "Port St. Joe",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4945,6 +5105,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4978,6 +5139,7 @@
    "dm": "Nicolas Garrido",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5018,6 +5180,7 @@
    "dm": "Allan Arch",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5045,6 +5208,7 @@
    "dm": "Cecelia Lukas Waldrop",
    "city": "Oviedo",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5072,6 +5236,7 @@
    "dm": "Dan Robuck III",
    "city": "Leesburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5099,6 +5264,7 @@
    "dm": "Cliff Mills",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5113,6 +5279,7 @@
    "dm": "Gary Feldmann",
    "city": "Ocala",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5127,6 +5294,7 @@
    "dm": "",
    "city": "Melbourne",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5141,6 +5309,7 @@
    "dm": "Tammy Livers",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5155,6 +5324,7 @@
    "dm": "",
    "city": "Sunrise",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5169,6 +5339,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5183,6 +5354,7 @@
    "dm": "Sumit Singh",
    "city": "Plantation",
    "phone": "(800) 672-4399",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5197,6 +5369,7 @@
    "dm": "Robert E. Sanchez",
    "city": "Miami",
    "phone": "(305) 500-3726",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5211,6 +5384,7 @@
    "dm": "Nicolas Finazzo",
    "city": "Coral Gables",
    "phone": "(305) 764-3200",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5225,6 +5399,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5252,6 +5427,7 @@
    "dm": "Alexandre Mongeon",
    "city": "Fort Lauderdale",
    "phone": "(954) 926-5250",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5266,6 +5442,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5280,6 +5457,7 @@
    "dm": "",
    "city": "Doral",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5294,6 +5472,7 @@
    "dm": "Scott McNichols",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5308,6 +5487,7 @@
    "dm": "Mark Stewart",
    "city": "Tampa",
    "phone": "(813) 626-4108",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5322,6 +5502,7 @@
    "dm": "DOWNGRADED",
    "city": "Sarasota",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5336,6 +5517,7 @@
    "dm": "Wylie Nagler",
    "city": "Sarasota",
    "phone": "(941) 753-7828",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5350,6 +5532,7 @@
    "dm": "Kevin Murphy",
    "city": "Lakeland",
    "phone": "(863) 688-1188",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5364,6 +5547,7 @@
    "dm": "Joe Ens",
    "city": "Ocala",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5378,6 +5562,7 @@
    "dm": "Tom Henry",
    "city": "Orange Park",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5392,6 +5577,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5406,6 +5592,7 @@
    "dm": "Thomas B. Crowley Jr.",
    "city": "Jacksonville",
    "phone": "(800) 276-9539",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5420,6 +5607,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5447,6 +5635,7 @@
    "dm": "",
    "city": "Deerfield Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5461,6 +5650,7 @@
    "dm": "",
    "city": "Dania Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5475,6 +5665,7 @@
    "dm": "",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5489,6 +5680,7 @@
    "dm": "",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5503,6 +5695,7 @@
    "dm": "",
    "city": "Palm Beach Gardens",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5517,6 +5710,7 @@
    "dm": "Scott Biddle",
    "city": "Fort Myers",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5531,6 +5725,7 @@
    "dm": "Scot Burris",
    "city": "Fort Myers",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5545,6 +5740,7 @@
    "dm": "",
    "city": "Bonita Springs",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5559,6 +5755,7 @@
    "dm": "",
    "city": "Fort Myers",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5573,6 +5770,7 @@
    "dm": "",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5587,6 +5785,7 @@
    "dm": "",
    "city": "Tampa (Lithia)",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5601,6 +5800,7 @@
    "dm": "",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5615,6 +5815,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5629,6 +5830,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5643,6 +5845,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5657,6 +5860,7 @@
    "dm": "",
    "city": "Lake Mary",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5671,6 +5875,7 @@
    "dm": "Christopher Gratz",
    "city": "Fort Pierce",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5685,6 +5890,7 @@
    "dm": "",
    "city": "Melbourne",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5699,6 +5905,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5713,6 +5920,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5727,6 +5935,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5741,6 +5950,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5755,6 +5965,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5769,6 +5980,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5783,6 +5995,7 @@
    "dm": "",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5797,6 +6010,7 @@
    "dm": "",
    "city": "Yulee (Wildlight)",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5811,6 +6025,7 @@
    "dm": "",
    "city": "Panama City Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5844,6 +6059,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5858,6 +6074,7 @@
    "dm": "",
    "city": "Mulberry",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5872,6 +6089,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5886,6 +6104,7 @@
    "dm": "",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5919,6 +6138,7 @@
    "dm": "",
    "city": "Lutz",
    "phone": "(813) 991-7111",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5951,6 +6171,7 @@
    "dm": "",
    "city": "Tampa",
    "phone": "(813) 606-4141",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5965,6 +6186,7 @@
    "dm": "",
    "city": "Miami",
    "phone": "(305) 921-0100",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5992,6 +6214,7 @@
    "dm": "Justin Hoskins",
    "city": "St. Johns County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6025,6 +6248,7 @@
    "dm": "Michael Smith",
    "city": "Oldsmar",
    "phone": "(727) 490-1000",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6057,6 +6281,7 @@
    "dm": "Justin Perry",
    "city": "Sanford",
    "phone": "(407) 299-2088",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6089,6 +6314,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "(954) 493-9160",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6116,6 +6342,7 @@
    "dm": "Gary Mishkin",
    "city": "Ocala",
    "phone": "(352) 732-3244",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6143,6 +6370,7 @@
    "dm": "George Woodruff",
    "city": "Titusville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6157,6 +6385,7 @@
    "dm": "",
    "city": "Pompano Beach",
    "phone": "(954) 978-3410",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6190,6 +6419,7 @@
    "dm": "",
    "city": "Ormond Beach",
    "phone": "(386) 265-4300",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6204,6 +6434,7 @@
    "dm": "Sherman Miller",
    "city": "Longwood",
    "phone": "(407) 331-7779",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6236,6 +6467,7 @@
    "dm": "",
    "city": "Orlando",
    "phone": "(407) 676-5530",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6263,6 +6495,7 @@
    "dm": "Vishal Lalani",
    "city": "Bradenton",
    "phone": "(941) 538-7775",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6296,6 +6529,7 @@
    "dm": "Kirk Hall",
    "city": "Melbourne",
    "phone": "(321) 777-4222",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6329,6 +6563,7 @@
    "dm": "",
    "city": "Fort Myers",
    "phone": "(239) 939-5454",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6361,6 +6596,7 @@
    "dm": "Mark Reyes",
    "city": "West Palm Beach",
    "phone": "(561) 932-9140",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6388,6 +6624,7 @@
    "dm": "Harrison Kendall and Jonathan Kendall",
    "city": "Lee County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6421,6 +6658,7 @@
    "dm": "",
    "city": "Orange County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6448,6 +6686,7 @@
    "dm": "Dan Hedger",
    "city": "Volusia County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6475,6 +6714,7 @@
    "dm": "Kenneth Croston",
    "city": "Orange County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6507,6 +6747,7 @@
    "dm": "Carlos Ramirez",
    "city": "Miami-Dade County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6534,6 +6775,7 @@
    "dm": "John Marhoefer",
    "city": "Brevard County",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6548,6 +6790,7 @@
    "dm": "",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6575,6 +6818,7 @@
    "dm": "Jeffrey Bonk",
    "city": "Cape Coral",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6608,6 +6852,7 @@
    "dm": "Cindy Mullen",
    "city": "Temple Terrace",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6622,6 +6867,7 @@
    "dm": "",
    "city": "New Port Richey",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6649,6 +6895,7 @@
    "dm": "",
    "city": "Miami Lakes",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6676,6 +6923,7 @@
    "dm": "",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6690,6 +6938,7 @@
    "dm": "",
    "city": "Port Saint Lucie",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6704,6 +6953,7 @@
    "dm": "",
    "city": "Crestview",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6718,6 +6968,7 @@
    "dm": "",
    "city": "Lakewood Ranch",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6732,6 +6983,7 @@
    "dm": "",
    "city": "Clearwater",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6759,6 +7011,7 @@
    "dm": "Robert Dahlstrom",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6786,6 +7039,7 @@
    "dm": "Summer Vyne",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6819,6 +7073,7 @@
    "dm": "Nick Blasco, General Manager (Src: page · 2026-10-31)",
    "city": "",
    "phone": "(877) 322-3446",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6852,6 +7107,7 @@
    "dm": "Manuel Benitez, Founder (Src: page · read 2026-10-31)",
    "city": "",
    "phone": "(305) 885-1717",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6866,6 +7122,7 @@
    "dm": "Heyward Donigan, CEO (Src: page · read 2026-10-31)",
    "city": "",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6898,6 +7155,7 @@
    "dm": "Matthew Brosious, President (Src: page · read 2026-10-31)",
    "city": "",
    "phone": "(800) 716-7608",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6925,6 +7183,7 @@
    "dm": "Mark Smith, President (Src: article · read 2026-10-31)",
    "city": "",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6957,6 +7216,7 @@
    "dm": "Lloyd D. Riley",
    "city": "Fort Pierce",
    "phone": "(772) 465-6546",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6989,6 +7249,7 @@
    "dm": "Ike Sherlock",
    "city": "Jacksonville",
    "phone": "(904) 741-4930",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7022,6 +7283,7 @@
    "dm": "Kevin Keegan",
    "city": "Ponte Vedra Beach",
    "phone": "(855) 280-5565",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7054,6 +7316,7 @@
    "dm": "Gian Carlo Alonso",
    "city": "Hialeah",
    "phone": "(305) 884-8384",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7086,6 +7349,7 @@
    "dm": "Kevin Connelly",
    "city": "Sarasota",
    "phone": "(941) 925-3000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7118,6 +7382,7 @@
    "dm": "Jean Fabio Zolet",
    "city": "Pensacola",
    "phone": "(850) 332-6126",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7150,6 +7415,7 @@
    "dm": "Ben Burgess",
    "city": "Tampa",
    "phone": "(813) 906-1350",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7182,6 +7448,7 @@
    "dm": "Harry Bush",
    "city": "Royal Palm Beach",
    "phone": "(561) 832-6666",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7215,6 +7482,7 @@
    "dm": "Misael Rosario",
    "city": "Miami Gardens",
    "phone": "(305) 474-3994",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7247,6 +7515,7 @@
    "dm": "David Stark",
    "city": "Fort Myers",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -7279,6 +7548,7 @@
    "dm": "Pablo Conde",
    "city": "Jacksonville",
    "phone": "(888) 904-2722",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7311,6 +7581,7 @@
    "dm": "Dr. Nancy Crews",
    "city": "Pinellas Park",
    "phone": "(727) 547-9799",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7343,6 +7614,7 @@
    "dm": "Daniel E. Massa",
    "city": "Fort Lauderdale",
    "phone": "(954) 791-3385",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7376,6 +7648,7 @@
    "dm": "David C. Moorefield",
    "city": "Jacksonville",
    "phone": "(904) 371-1962",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7408,6 +7681,7 @@
    "dm": "Stephenie Davis",
    "city": "Tampa",
    "phone": "(813) 247-3620",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7440,6 +7714,7 @@
    "dm": "Joy Gendusa",
    "city": "Clearwater",
    "phone": "(800) 956-4129",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7472,6 +7747,7 @@
    "dm": "Terry A. Drake",
    "city": "Fort Myers",
    "phone": "(239) 590-9199",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7504,6 +7780,7 @@
    "dm": "Shailesh Patel",
    "city": "Port Orange",
    "phone": "(386) 304-6505",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7536,6 +7813,7 @@
    "dm": "Nicole Northway",
    "city": "Clearwater",
    "phone": "(727) 238-3222",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7568,6 +7846,7 @@
    "dm": "Mark Hess",
    "city": "Orlando",
    "phone": "(407) 292-5395",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7600,6 +7879,7 @@
    "dm": "Trey Bowmar",
    "city": "Orlando",
    "phone": "(855) 933-9773",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7632,6 +7912,7 @@
    "dm": "Michael Collins",
    "city": "Orlando",
    "phone": "(321) 401-6060",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7664,6 +7945,7 @@
    "dm": "Michael Robertson",
    "city": "Fort Lauderdale",
    "phone": "(954) 900-2448",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7696,6 +7978,7 @@
    "dm": "Kevin Dole",
    "city": "Sanford",
    "phone": "(407) 571-2060",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7728,6 +8011,7 @@
    "dm": "Timothy Girard",
    "city": "Vero Beach",
    "phone": "(800) 526-4330",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7760,6 +8044,7 @@
    "dm": "Guido Tremolini",
    "city": "Fort Walton Beach",
    "phone": "(850) 243-5455",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7792,6 +8077,7 @@
    "dm": "Jay Rogers",
    "city": "St. Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -7825,6 +8111,7 @@
    "dm": "Jay R. Conroy",
    "city": "Clearwater",
    "phone": "(813) 818-0777",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7857,6 +8144,7 @@
    "dm": "Lynette Barry",
    "city": "Clearwater",
    "phone": "(727) 216-6416",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7889,6 +8177,7 @@
    "dm": "Kern Halls",
    "city": "Ocoee",
    "phone": "(888) 994-3476",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7903,6 +8192,7 @@
    "dm": "Stanley Adwell",
    "city": "Leesburg",
    "phone": "(352) 406-4284",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7935,6 +8225,7 @@
    "dm": "Charles Kinsey",
    "city": "Tampa",
    "phone": "(813) 222-0460",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7967,6 +8258,7 @@
    "dm": "Clay Keel",
    "city": "Plant City",
    "phone": "(813) 752-9100",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7999,6 +8291,7 @@
    "dm": "Ruben D. Leon",
    "city": "Oviedo",
    "phone": "(407) 542-3971",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8032,6 +8325,7 @@
    "dm": "Nick Engels",
    "city": "Wildwood",
    "phone": "(352) 400-4222",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8064,6 +8358,7 @@
    "dm": "Tonya Donati",
    "city": "Saint Petersburg",
    "phone": "(727) 767-0408",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8096,6 +8391,7 @@
    "dm": "Scott Bartnick",
    "city": "St. Petersburg",
    "phone": "(800) 648-6854",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8128,6 +8424,7 @@
    "dm": "Maximiliano Trujillo",
    "city": "Doral",
    "phone": "(833) 744-7480",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8160,6 +8457,7 @@
    "dm": "Tony King and Jeff Swink",
    "city": "Fort Myers",
    "phone": "(888) 514-5151",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8192,6 +8490,7 @@
    "dm": "Teri Hansen",
    "city": "Fort Myers",
    "phone": "(239) 267-2638",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8224,6 +8523,7 @@
    "dm": "Howard Murrell Jr.",
    "city": "Naples",
    "phone": "(239) 435-7200",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8256,6 +8556,7 @@
    "dm": "Brandon Nobile",
    "city": "Fort Pierce",
    "phone": "(772) 577-5850",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8288,6 +8589,7 @@
    "dm": "Tim Vogel",
    "city": "Jupiter",
    "phone": "(561) 203-2489",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8320,6 +8622,7 @@
    "dm": "Dan Soviero",
    "city": "Tampa",
    "phone": "(813) 544-6695",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8352,6 +8655,7 @@
    "dm": "Robert Hessel",
    "city": "Clearwater",
    "phone": "(727) 538-4114",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8384,6 +8688,7 @@
    "dm": "Lourdes McAgy",
    "city": "Leesburg",
    "phone": "(352) 435-0050",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8416,6 +8721,7 @@
    "dm": "Denver J. Stutler Jr.",
    "city": "Sarasota",
    "phone": "(407) 809-5556",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8448,6 +8754,7 @@
    "dm": "Eric Bartsch",
    "city": "Daytona Beach",
    "phone": "(386) 248-9190",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8480,6 +8787,7 @@
    "dm": "Andrew Kossowski",
    "city": "Largo",
    "phone": "(727) 572-9470",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8512,6 +8820,7 @@
    "dm": "Tara Lordi",
    "city": "Stuart",
    "phone": "(561) 204-5765",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8544,6 +8853,7 @@
    "dm": "Elizabeth A. Dvorak",
    "city": "Tampa",
    "phone": "(877) 967-5722",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8576,6 +8886,7 @@
    "dm": "Jim Byron",
    "city": "Lutz",
    "phone": "(813) 920-3224",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8608,6 +8919,7 @@
    "dm": "Aaron Cordovez",
    "city": "Clearwater",
    "phone": "(727) 386-9117",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8622,6 +8934,7 @@
    "dm": "John Hemken",
    "city": "Alachua",
    "phone": "(386) 462-3077",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8655,6 +8968,7 @@
    "dm": "John Staszewski",
    "city": "Clearwater",
    "phone": "(727) 531-5871",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8688,6 +9002,7 @@
    "dm": "Jaime E. Zabala",
    "city": "Fort Myers",
    "phone": "(239) 260-0020",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8721,6 +9036,7 @@
    "dm": "Jim Adinolfe",
    "city": "West Palm Beach",
    "phone": "(561) 863-6659",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8754,6 +9070,7 @@
    "dm": "Christian Smith",
    "city": "Fort Myers",
    "phone": "(239) 690-9589",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8768,6 +9085,7 @@
    "dm": "Brian Farr",
    "city": "Winter Park",
    "phone": "(321) 689-3133",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8782,6 +9100,7 @@
    "dm": "Gaet Tyranski",
    "city": "Largo",
    "phone": "(727) 507-7655",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8815,6 +9134,7 @@
    "dm": "Matthew King",
    "city": "Tampa",
    "phone": "(813) 546-4462",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8848,6 +9168,7 @@
    "dm": "Neff Jenkins",
    "city": "Jacksonville",
    "phone": "(904) 642-5303",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8881,6 +9202,7 @@
    "dm": "Michael McQuary",
    "city": "Jacksonville",
    "phone": "(904) 404-8787",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8914,6 +9236,7 @@
    "dm": "Tracy Smith",
    "city": "Saint Augustine",
    "phone": "(904) 217-4186",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8928,6 +9251,7 @@
    "dm": "McKenzie Reed",
    "city": "Belle Glade",
    "phone": "(561) 996-5900",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8942,6 +9266,7 @@
    "dm": "Nathan Kalin",
    "city": "Sarasota",
    "phone": "(941) 929-1630",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8975,6 +9300,7 @@
    "dm": "Steven Grimes",
    "city": "Oakland",
    "phone": "(407) 656-7771",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9008,6 +9334,7 @@
    "dm": "Michael Welter",
    "city": "Mount Dora",
    "phone": "(352) 589-1312",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9035,6 +9362,7 @@
    "dm": "Rolando Epstein",
    "city": "North Miami",
    "phone": "(786) 693-8600",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9068,6 +9396,7 @@
    "dm": "John L. Kelley",
    "city": "Orlando",
    "phone": "(407) 855-5120",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9101,6 +9430,7 @@
    "dm": "Sarah Laroque",
    "city": "North Port",
    "phone": "(941) 426-7878",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9134,6 +9464,7 @@
    "dm": "William Isaias",
    "city": "Kissimmee",
    "phone": "(321) 300-1104",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9167,6 +9498,7 @@
    "dm": "Jerry Comellas Jr.",
    "city": "Tampa",
    "phone": "(888) 778-3246",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9199,6 +9531,7 @@
    "dm": "Eri Lulo",
    "city": "Miami",
    "phone": "(800) 399-7414",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9232,6 +9565,7 @@
    "dm": "Toby Bostwick",
    "city": "North Port",
    "phone": "(941) 979-5316",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9246,6 +9580,7 @@
    "dm": "Chuck Brainerd",
    "city": "Leesburg",
    "phone": "(352) 365-9077",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9279,6 +9614,7 @@
    "dm": "Tim McDonald",
    "city": "Fort Walton Beach",
    "phone": "(850) 244-9095",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9312,6 +9648,7 @@
    "dm": "Eric Fox",
    "city": "Green Cove Springs",
    "phone": "(904) 531-3150",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9345,6 +9682,7 @@
    "dm": "Bill Golden",
    "city": "Fort Myers",
    "phone": "(239) 337-4141",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9378,6 +9716,7 @@
    "dm": "Jason Mobley",
    "city": "Melbourne",
    "phone": "(321) 676-3194",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9411,6 +9750,7 @@
    "dm": "Jeff Perera",
    "city": "Orlando",
    "phone": "(407) 717-8689",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9444,6 +9784,7 @@
    "dm": "David H. Rosen",
    "city": "Pompano Beach",
    "phone": "(954) 978-4549",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9458,6 +9799,7 @@
    "dm": "Erik Papenfuss",
    "city": "Naples",
    "phone": "(239) 732-5915",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9491,6 +9833,7 @@
    "dm": "Alex E. Wehner",
    "city": "Palmetto",
    "phone": "(941) 729-1111",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9505,6 +9848,7 @@
    "dm": "Dennis Dammann",
    "city": "Cocoa",
    "phone": "(321) 632-4880",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9538,6 +9882,7 @@
    "dm": "Denise Tschida",
    "city": "Bradenton",
    "phone": "(941) 567-6218",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9571,6 +9916,7 @@
    "dm": "Brian Fleming",
    "city": "Sanford",
    "phone": "(407) 323-9400",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9604,6 +9950,7 @@
    "dm": "Jim Byrne",
    "city": "Ocala",
    "phone": "(352) 867-5050",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9637,6 +9984,7 @@
    "dm": "Stuart C. Murray",
    "city": "Sarasota",
    "phone": "(866) 768-2477",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9670,6 +10018,7 @@
    "dm": "Matt Kent",
    "city": "Elkton",
    "phone": "(904) 863-5300",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9703,6 +10052,7 @@
    "dm": "Walter Leise III",
    "city": "Sarasota",
    "phone": "(941) 377-1451",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9736,6 +10086,7 @@
    "dm": "Mary Bloyd",
    "city": "Melbourne",
    "phone": "(321) 327-5930",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9769,6 +10120,7 @@
    "dm": "Jay Mariano and Rick Mariano",
    "city": "Jacksonville",
    "phone": "(866) 917-4275",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9802,6 +10154,7 @@
    "dm": "Harvey Heuvel",
    "city": "Sanford",
    "phone": "(407) 993-6300",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9835,6 +10188,7 @@
    "dm": "Brian Bosley",
    "city": "Saint Augustine",
    "phone": "(800) 793-4364",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9849,6 +10203,7 @@
    "dm": "Ronnal P. Reichard",
    "city": "Melbourne",
    "phone": "(321) 951-9464",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9876,6 +10231,7 @@
    "dm": "Robert Ly",
    "city": "Orlando",
    "phone": "(407) 826-1682",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9903,6 +10259,7 @@
    "dm": "Corey Yraguen",
    "city": "Gibsonton",
    "phone": "(813) 241-4261",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9917,6 +10274,7 @@
    "dm": "Brian A. Walsh",
    "city": "Lake Mary",
    "phone": "(407) 829-2257",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9931,6 +10289,7 @@
    "dm": "Ray Horal",
    "city": "Winter Park",
    "phone": "(321) 426-1211",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9958,6 +10317,7 @@
    "dm": "Dellinda Rabinowitz",
    "city": "Tampa",
    "phone": "(813) 512-6998",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9991,6 +10351,7 @@
    "dm": "Viv Helwig",
    "city": "Saint Augustine",
    "phone": "(904) 495-7278",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10024,6 +10385,7 @@
    "dm": "Katrina Gonzalez",
    "city": "Miami",
    "phone": "(786) 608-1406",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10057,6 +10419,7 @@
    "dm": "Randy Ware",
    "city": "Clearwater",
    "phone": "(727) 392-2800",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10071,6 +10434,7 @@
    "dm": "Ron Ben-Zeev",
    "city": "Longwood",
    "phone": "(407) 545-3030",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10103,6 +10467,7 @@
    "dm": "Jennifer Vargas",
    "city": "Miami",
    "phone": "(305) 791-3086",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10135,6 +10500,7 @@
    "dm": "Alexander Hussain",
    "city": "Miami",
    "phone": "(786) 701-0700",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10167,6 +10533,7 @@
    "dm": "Bill Burgess",
    "city": "Palm Harbor",
    "phone": "(727) 647-0961",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10199,6 +10566,7 @@
    "dm": "Douglas Kuelpman",
    "city": "Jacksonville",
    "phone": "(904) 536-8102",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10231,6 +10599,7 @@
    "dm": "Joshua Deakter",
    "city": "Jupiter",
    "phone": "(561) 745-2534",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10263,6 +10632,7 @@
    "dm": "Steven Maly",
    "city": "Tampa",
    "phone": "(331) 333-8200",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10295,6 +10665,7 @@
    "dm": "Pete Maestrales",
    "city": "Boca Raton",
    "phone": "(561) 826-7056",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10327,6 +10698,7 @@
    "dm": "Brian Sobolewski",
    "city": "Jacksonville",
    "phone": "(904) 423-5663",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10359,6 +10731,7 @@
    "dm": "Alfred Lipshultz",
    "city": "Pompano Beach",
    "phone": "(954) 781-7777",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10391,6 +10764,7 @@
    "dm": "Jose Arce",
    "city": "Not listed",
    "phone": "(904) 437-9134",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10423,6 +10797,7 @@
    "dm": "Mark Hastings",
    "city": "Largo",
    "phone": "(727) 584-2093",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10455,6 +10830,7 @@
    "dm": "Dean Caravelis",
    "city": "Clermont",
    "phone": "(407) 841-8844",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10487,6 +10863,7 @@
    "dm": "Teresa Santos",
    "city": "Pensacola",
    "phone": "(833) 794-6258",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10519,6 +10896,7 @@
    "dm": "Ana Salazar",
    "city": "Orlando",
    "phone": "(407) 453-4322",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10551,6 +10929,7 @@
    "dm": "Seth Hurd",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -10583,6 +10962,7 @@
    "dm": "Jake Kurtz",
    "city": "Tampa",
    "phone": "(724) 650-2263",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10615,6 +10995,7 @@
    "dm": "Michael Erickson",
    "city": "West Palm Beach",
    "phone": "(561) 848-2111",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10647,6 +11028,7 @@
    "dm": "Ali Derakhshani",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -10679,6 +11061,7 @@
    "dm": "Kelly Harris",
    "city": "West Palm Beach",
    "phone": "(225) 767-6608",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10711,6 +11094,7 @@
    "dm": "Steph Pettit",
    "city": "Tampa",
    "phone": "(800) 282-4293",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10743,6 +11127,7 @@
    "dm": "Carlos Almeida",
    "city": "Hallandale Beach",
    "phone": "(754) 233-0654",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10775,6 +11160,7 @@
    "dm": "Fredy Sanchez",
    "city": "Orlando",
    "phone": "(855) 460-7275",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10807,6 +11193,7 @@
    "dm": "Ryan Butler",
    "city": "Tampa",
    "phone": "(813) 635-0000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10839,6 +11226,7 @@
    "dm": "Scott Bussard",
    "city": "West Palm Beach",
    "phone": "(561) 717-0474",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10871,6 +11259,7 @@
    "dm": "David Sampson",
    "city": "West Palm Beach",
    "phone": "(727) 505-2616",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10903,6 +11292,7 @@
    "dm": "Roman Vulpe",
    "city": "Pensacola",
    "phone": "(850) 254-0865",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10935,6 +11325,7 @@
    "dm": "Douglas Keim",
    "city": "Umatilla",
    "phone": "(352) 322-8926",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10967,6 +11358,7 @@
    "dm": "Margie Cleerdin",
    "city": "Saint Augustine",
    "phone": "(561) 293-3731",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10999,6 +11391,7 @@
    "dm": "Cecil Walker",
    "city": "Longwood",
    "phone": "(407) 421-0702",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11031,6 +11424,7 @@
    "dm": "Jimmy Hayes",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11063,6 +11457,7 @@
    "dm": "Robert Montes",
    "city": "Fort Lauderdale",
    "phone": "(954) 763-3005",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11077,6 +11472,7 @@
    "dm": "Irina Jarova",
    "city": "Miami",
    "phone": "(646) 694-8580",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11109,6 +11505,7 @@
    "dm": "Michael Hammer",
    "city": "Clearwater",
    "phone": "(727) 404-4775",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11141,6 +11538,7 @@
    "dm": "Igor Martret",
    "city": "Miami",
    "phone": "(786) 209-1689",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11173,6 +11571,7 @@
    "dm": "Drazen Dulic",
    "city": "Jacksonville",
    "phone": "(904) 594-3034",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11205,6 +11604,7 @@
    "dm": "Adam Sene",
    "city": "Not listed",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11237,6 +11637,7 @@
    "dm": "Justin Reviczky",
    "city": "Orlando",
    "phone": "(407) 744-9122",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11269,6 +11670,7 @@
    "dm": "Monte Leona",
    "city": "Boynton Beach",
    "phone": "(561) 777-0462",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11301,6 +11703,7 @@
    "dm": "Russ Hazelcorn",
    "city": "Fort Lauderdale",
    "phone": "(800) 387-5250",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11333,6 +11736,7 @@
    "dm": "Meridith Anzulis",
    "city": "Jacksonville",
    "phone": "(800) 336-3839",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11365,6 +11769,7 @@
    "dm": "David Osterweil",
    "city": "Tampa",
    "phone": "(321) 274-1625",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11397,6 +11802,7 @@
    "dm": "Rick Lott",
    "city": "Plant City",
    "phone": "(407) 581-0660",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11429,6 +11835,7 @@
    "dm": "Mike Gaume",
    "city": "Cape Coral",
    "phone": "(239) 409-0426",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11461,6 +11868,7 @@
    "dm": "Burak Yolga",
    "city": "Miami Beach",
    "phone": "(305) 942-7597",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11493,6 +11901,7 @@
    "dm": "Ana Yumiseva",
    "city": "Fort Lauderdale",
    "phone": "(305) 567-2492",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11525,6 +11934,7 @@
    "dm": "Michael Falato",
    "city": "Clermont",
    "phone": "(512) 639-3375",
+   "checked": "2026-11-23",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11557,6 +11967,7 @@
    "dm": "David Lenter",
    "city": "Boca Raton",
    "phone": "(800) 685-7618",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11589,6 +12000,7 @@
    "dm": "Aaron Seemann",
    "city": "Miami",
    "phone": "(888) 439-7370",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11621,6 +12033,7 @@
    "dm": "Jeremy Bower",
    "city": "Melbourne",
    "phone": "(321) 345-6875",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11653,6 +12066,7 @@
    "dm": "Michael Hill",
    "city": "Mount Dora",
    "phone": "(352) 729-9210",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11685,6 +12099,7 @@
    "dm": "Brandon Villneauve",
    "city": "Naples",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11717,6 +12132,7 @@
    "dm": "Susie Busch-Transou",
    "city": "Tallahassee",
    "phone": "(904) 267-7685",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11749,6 +12165,7 @@
    "dm": "Kevin Jarvis",
    "city": "Miami Beach",
    "phone": "(646) 585-1212",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11781,6 +12198,7 @@
    "dm": "Michael Laufer",
    "city": "Fort Lauderdale",
    "phone": "(201) 605-6714",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11795,6 +12213,7 @@
    "dm": "Domenico D'Addio",
    "city": "Miami",
    "phone": "(561) 427-3166",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11827,6 +12246,7 @@
    "dm": "Brandon Wendt",
    "city": "Clermont",
    "phone": "(218) 333-8800",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11859,6 +12279,7 @@
    "dm": "Paula Limena",
    "city": "Delray Beach",
    "phone": "(786) 332-1306",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11891,6 +12312,7 @@
    "dm": "Michele I",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11923,6 +12345,7 @@
    "dm": "Nick Thilen",
    "city": "Fort Lauderdale",
    "phone": "(786) 271-1550",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11955,6 +12378,7 @@
    "dm": "Paul Weiner",
    "city": "Naples",
    "phone": "(239) 244-8885",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11987,6 +12411,7 @@
    "dm": "David Quiroga",
    "city": "Tampa",
    "phone": "(954) 737-0417",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12019,6 +12444,7 @@
    "dm": "Robert Orr",
    "city": "Eustis",
    "phone": "(352) 243-7099",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12051,6 +12477,7 @@
    "dm": "Niroo Kamdar",
    "city": "Clermont",
    "phone": "(407) 833-0434",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12083,6 +12510,7 @@
    "dm": "Percy Desme",
    "city": "Miami",
    "phone": "(305) 633-1946",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12115,6 +12543,7 @@
    "dm": "Jean Callahan",
    "city": "Miami",
    "phone": "(305) 728-5115",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12147,6 +12576,7 @@
    "dm": "Oz Akgun",
    "city": "Miami",
    "phone": "(305) 878-1720",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12179,6 +12609,7 @@
    "dm": "Bisser Georgiev",
    "city": "Clermont",
    "phone": "(407) 814-4907",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12211,6 +12642,7 @@
    "dm": "Gemma Wilson",
    "city": "Naples",
    "phone": "(239) 592-1400",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12243,6 +12675,7 @@
    "dm": "Christy Vogel",
    "city": "Saint Petersburg",
    "phone": "(888) 417-9444",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12275,6 +12708,7 @@
    "dm": "Michael Alfaro",
    "city": "Miami",
    "phone": "(305) 878-5601",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12307,6 +12741,7 @@
    "dm": "Casey Luff",
    "city": "Not listed",
    "phone": "(727) 460-0133",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12339,6 +12774,7 @@
    "dm": "David Gantshar",
    "city": "Stuart",
    "phone": "(845) 290-1900",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12371,6 +12807,7 @@
    "dm": "RJ Diaz",
    "city": "Sarasota",
    "phone": "(941) 677-2219",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12403,6 +12840,7 @@
    "dm": "Mike Bladorn",
    "city": "Port Charlotte",
    "phone": "(941) 627-0014",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12435,6 +12873,7 @@
    "dm": "Newman",
    "city": "Tampa",
    "phone": "(877) 456-4216",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12467,6 +12906,7 @@
    "dm": "Chip Osborne",
    "city": "Saint Augustine",
    "phone": "(310) 216-6350",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12499,6 +12939,7 @@
    "dm": "Jens Ingenohl",
    "city": "Clermont",
    "phone": "(888) 368-8739",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12531,6 +12972,7 @@
    "dm": "George Dargham",
    "city": "Fort Lauderdale",
    "phone": "(305) 889-3364",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12563,6 +13005,7 @@
    "dm": "Jordan Vichot",
    "city": "Hollywood",
    "phone": "(844) 723-7284",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12595,6 +13038,7 @@
    "dm": "Burgess Perry",
    "city": "Not listed",
    "phone": "(813) 520-6096",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12627,6 +13071,7 @@
    "dm": "Robert Hammond",
    "city": "Boca Raton",
    "phone": "(561) 953-0700",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12659,6 +13104,7 @@
    "dm": "Michael Lokey",
    "city": "West Palm Beach",
    "phone": "(727) 382-4093",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12691,6 +13137,7 @@
    "dm": "Derek Tomei",
    "city": "The Villages",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -12723,6 +13170,7 @@
    "dm": "Luc Dargence",
    "city": "Miami",
    "phone": "(305) 662-5070",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12755,6 +13203,7 @@
    "dm": "Rob Peskind",
    "city": "Boca Raton",
    "phone": "(561) 826-7328",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12787,6 +13236,7 @@
    "dm": "Kurt Scott",
    "city": "Homosassa Springs",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -12819,6 +13269,7 @@
    "dm": "Evan Grossman",
    "city": "Jupiter",
    "phone": "(855) 474-9684",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12851,6 +13302,7 @@
    "dm": "Jim Pyne",
    "city": "Not listed",
    "phone": "(216) 333-5444",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12883,6 +13335,7 @@
    "dm": "Robert Edwards",
    "city": "Bradenton",
    "phone": "(941) 744-2500",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12915,6 +13368,7 @@
    "dm": "Stacey Mooney",
    "city": "Bradenton",
    "phone": "(512) 230-4532",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12947,6 +13401,7 @@
    "dm": "Keyur Gohel",
    "city": "Orlando",
    "phone": "(352) 219-3091",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12979,6 +13434,7 @@
    "dm": "Sabrina Hart",
    "city": "Coral Springs",
    "phone": "(954) 317-9747",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13011,6 +13467,7 @@
    "dm": "Leo Tonkin",
    "city": "Boca Raton",
    "phone": "(855) 588-7258",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13043,6 +13500,7 @@
    "dm": "Andy Stallone",
    "city": "Boca Raton",
    "phone": "(561) 350-6397",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13075,6 +13533,7 @@
    "dm": "Mike Linder",
    "city": "Pompano Beach",
    "phone": "(888) 917-1020",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13107,6 +13566,7 @@
    "dm": "Kristine Scotto",
    "city": "Fort Lauderdale",
    "phone": "(954) 314-0940",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13139,6 +13599,7 @@
    "dm": "Anton Yerkeyev",
    "city": "Pompano Beach",
    "phone": "(833) 333-8556",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13171,6 +13632,7 @@
    "dm": "Thiago Macedo",
    "city": "Orlando",
    "phone": "(321) 234-9000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13203,6 +13665,7 @@
    "dm": "Michelle Solano",
    "city": "Sanford",
    "phone": "(662) 765-2486",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13235,6 +13698,7 @@
    "dm": "Ameen Nassiri",
    "city": "Fort Lauderdale",
    "phone": "(212) 268-2908",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13267,6 +13731,7 @@
    "dm": "Rafael Cazorla",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -13299,6 +13764,7 @@
    "dm": "Mark Mantione",
    "city": "Fort Lauderdale",
    "phone": "(305) 203-4299",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13331,6 +13797,7 @@
    "dm": "Malloy Tinhomme",
    "city": "Jacksonville",
    "phone": "(904) 882-6707",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13363,6 +13830,7 @@
    "dm": "Zachary Stein",
    "city": "Miami Beach",
    "phone": "(833) 786-2533",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13395,6 +13863,7 @@
    "dm": "Bill Konstand",
    "city": "Windermere",
    "phone": "(407) 398-6629",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13427,6 +13896,7 @@
    "dm": "Jay Berkowitz",
    "city": "Boca Raton",
    "phone": "(561) 620-9121",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13459,6 +13929,7 @@
    "dm": "Maria Gutierrez",
    "city": "Miami",
    "phone": "(305) 363-2112",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13491,6 +13962,7 @@
    "dm": "Sally Bales",
    "city": "Jacksonville",
    "phone": "(904) 398-9080",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13523,6 +13995,7 @@
    "dm": "April Berube",
    "city": "Palm Beach",
    "phone": "(561) 713-2663",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13555,6 +14028,7 @@
    "dm": "Mark Hyde",
    "city": "Winter Garden",
    "phone": "(407) 842-0818",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13588,6 +14062,7 @@
    "dm": "Tracy Donovan",
    "city": "Not listed",
    "phone": "(727) 596-0408",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13620,6 +14095,7 @@
    "dm": "Kevin Morris",
    "city": "Largo",
    "phone": "(727) 504-0633",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13652,6 +14128,7 @@
    "dm": "Nick Small",
    "city": "Fort Lauderdale",
    "phone": "(954) 210-7481",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13684,6 +14161,7 @@
    "dm": "Matt McLean",
    "city": "Clermont",
    "phone": "(352) 394-8737",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13716,6 +14194,7 @@
    "dm": "Kasey Bistritz",
    "city": "Hollywood",
    "phone": "(866) 352-8180",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13748,6 +14227,7 @@
    "dm": "Josh Elledge",
    "city": "Orlando",
    "phone": "(321) 209-5999",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13780,6 +14260,7 @@
    "dm": "Greg Gehl",
    "city": "Fort Lauderdale",
    "phone": "(905) 667-2310",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13812,6 +14293,7 @@
    "dm": "Jay Letendre",
    "city": "Bradenton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -13844,6 +14326,7 @@
    "dm": "Michael Wehrell",
    "city": "Tampa",
    "phone": "(800) 699-5867",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13876,6 +14359,7 @@
    "dm": "Camilo Beltran",
    "city": "Boca Raton",
    "phone": "(561) 288-8558",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13913,6 +14397,7 @@
    "dm": "Paulo Folster",
    "city": "Clermont",
    "phone": "(610) 543-4573",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13945,6 +14430,7 @@
    "dm": "Melode Smelko",
    "city": "Tallahassee",
    "phone": "(800) 443-6939",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13977,6 +14463,7 @@
    "dm": "Clay Carroll",
    "city": "Cocoa",
    "phone": "(888) 814-3508",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14009,6 +14496,7 @@
    "dm": "Anna Zuckerman",
    "city": "Boca Raton",
    "phone": "(855) 617-8999",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14041,6 +14529,7 @@
    "dm": "David Fudge",
    "city": "Miami",
    "phone": "(833) 442-7567",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14073,6 +14562,7 @@
    "dm": "Andy Zhao",
    "city": "Delray Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14105,6 +14595,7 @@
    "dm": "Leslie Munsell",
    "city": "Miami Beach",
    "phone": "(877) 884-9222",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14137,6 +14628,7 @@
    "dm": "Lia Mariotto",
    "city": "Miami",
    "phone": "(305) 379-2801",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14169,6 +14661,7 @@
    "dm": "Jon Ferrando",
    "city": "Fort Lauderdale",
    "phone": "(260) 244-3414",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14201,6 +14694,7 @@
    "dm": "Rafael Baretta",
    "city": "Fort Lauderdale",
    "phone": "(954) 906-5155",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14233,6 +14727,7 @@
    "dm": "Andrei Newman",
    "city": "Miami",
    "phone": "(786) 952-7690",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14265,6 +14760,7 @@
    "dm": "Geoff Palmer",
    "city": "Pompano Beach",
    "phone": "(855) 293-5772",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14297,6 +14793,7 @@
    "dm": "Homero Salce",
    "city": "Ormond Beach",
    "phone": "(386) 260-0692",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14329,6 +14826,7 @@
    "dm": "Gary Dambach",
    "city": "Saint Petersburg",
    "phone": "(727) 548-1816",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14361,6 +14859,7 @@
    "dm": "Jim Wetzel",
    "city": "Tampa",
    "phone": "(877) 382-3790",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14393,6 +14892,7 @@
    "dm": "Saleem Musallam",
    "city": "Tampa",
    "phone": "(813) 210-1000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14425,6 +14925,7 @@
    "dm": "Maria Garces",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14457,6 +14958,7 @@
    "dm": "Lillian Zhao",
    "city": "Miami Beach",
    "phone": "(917) 420-3936",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14489,6 +14991,7 @@
    "dm": "Chris Hodges",
    "city": "Delray Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14521,6 +15024,7 @@
    "dm": "Walter Gonzalez",
    "city": "Miami",
    "phone": "(305) 406-9760",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14553,6 +15057,7 @@
    "dm": "Jon Lane",
    "city": "Lakeland",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14585,6 +15090,7 @@
    "dm": "Katerina Larden",
    "city": "Sarasota",
    "phone": "(720) 401-3357",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14617,6 +15123,7 @@
    "dm": "George Cagna",
    "city": "Miami",
    "phone": "(516) 246-4000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14649,6 +15156,7 @@
    "dm": "Duncan Ross",
    "city": "Miami",
    "phone": "(305) 454-7836",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14681,6 +15189,7 @@
    "dm": "Yve-Car Momperousse",
    "city": "Fort Lauderdale",
    "phone": "(786) 453-8287",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14712,6 +15221,7 @@
    "dm": "Gilad Savion",
    "city": "Miami",
    "phone": "(305) 627-3680",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14744,6 +15254,7 @@
    "dm": "Parker Jackson",
    "city": "Delray Beach",
    "phone": "(561) 465-9568",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14776,6 +15287,7 @@
    "dm": "Salman Lakhani",
    "city": "West Palm Beach",
    "phone": "(800) 919-7739",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14808,6 +15320,7 @@
    "dm": "Jason Richter",
    "city": "Orlando",
    "phone": "(855) 584-5433",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14840,6 +15353,7 @@
    "dm": "Carlos Salazar",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14872,6 +15386,7 @@
    "dm": "Michael Saiger",
    "city": "Miami",
    "phone": "(914) 906-9629",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14904,6 +15419,7 @@
    "dm": "Raoul Thomas",
    "city": "Tampa",
    "phone": "(813) 400-3408",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14936,6 +15452,7 @@
    "dm": "Julien Plouffe",
    "city": "Miami",
    "phone": "(888) 707-9083",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14968,6 +15485,7 @@
    "dm": "Christine Quinn",
    "city": "Not listed",
    "phone": "(863) 698-7968",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15000,6 +15518,7 @@
    "dm": "Alan Hamlet",
    "city": "Gainesville",
    "phone": "(352) 204-9066",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15032,6 +15551,7 @@
    "dm": "Chris Clark",
    "city": "Miami",
    "phone": "(800) 819-2993",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15064,6 +15584,7 @@
    "dm": "Nicholas Papanicolaou",
    "city": "West Palm Beach",
    "phone": "(917) 740-4893",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15096,6 +15617,7 @@
    "dm": "Jorge Herrera",
    "city": "Miami",
    "phone": "(850) 224-4516",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15128,6 +15650,7 @@
    "dm": "Jessica Krupa",
    "city": "West Palm Beach",
    "phone": "(732) 644-0059",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15160,6 +15683,7 @@
    "dm": "Perry Dotcom",
    "city": "Fort Lauderdale",
    "phone": "(920) 543-5055",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15192,6 +15716,7 @@
    "dm": "Tanya Abreu",
    "city": "Lake Worth",
    "phone": "(561) 358-5230",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15224,6 +15749,7 @@
    "dm": "Ozan Baran",
    "city": "Miami",
    "phone": "(305) 827-0001",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15256,6 +15782,7 @@
    "dm": "John McCrory",
    "city": "Fort Lauderdale",
    "phone": "(954) 361-4665",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15288,6 +15815,7 @@
    "dm": "Ryan Bishop",
    "city": "Miami",
    "phone": "(754) 231-3542",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15320,6 +15848,7 @@
    "dm": "Joe Simonds",
    "city": "Winter Haven",
    "phone": "(855) 888-6494",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15352,6 +15881,7 @@
    "dm": "Carmen Aovida",
    "city": "Boca Raton",
    "phone": "(561) 237-4247",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15384,6 +15914,7 @@
    "dm": "Mehdi Lotfi",
    "city": "Fort Lauderdale",
    "phone": "(305) 903-8292",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15416,6 +15947,7 @@
    "dm": "Luke Lockart",
    "city": "Fort Lauderdale",
    "phone": "(954) 404-0186",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15448,6 +15980,7 @@
    "dm": "Brandon Naids",
    "city": "Orlando",
    "phone": "(407) 440-1356",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15480,6 +16013,7 @@
    "dm": "Luis Luciani",
    "city": "Fort Lauderdale",
    "phone": "(786) 646-0609",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15512,6 +16046,7 @@
    "dm": "Chris Ferguson",
    "city": "North Miami Beach",
    "phone": "(855) 244-8880",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15544,6 +16079,7 @@
    "dm": "Terry Newmyer",
    "city": "Maitland",
    "phone": "(844) 759-5462",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15576,6 +16112,7 @@
    "dm": "Erica Groussman",
    "city": "Miami Beach",
    "phone": "(303) 835-7400",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15608,6 +16145,7 @@
    "dm": "Richard Davidson",
    "city": "Boca Raton",
    "phone": "(561) 866-6250",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15640,6 +16178,7 @@
    "dm": "Juan Fajardo",
    "city": "Hollywood",
    "phone": "(305) 772-3806",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15672,6 +16211,7 @@
    "dm": "Steven Allen",
    "city": "Clearwater",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15704,6 +16244,7 @@
    "dm": "Iyad Muhanna",
    "city": "Clermont",
    "phone": "(855) 294-0940",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15736,6 +16277,7 @@
    "dm": "Alexandra Fuente",
    "city": "Miami",
    "phone": "(786) 554-8516",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15768,6 +16310,7 @@
    "dm": "Vince Wingerter",
    "city": "Melbourne",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15800,6 +16343,7 @@
    "dm": "Chris Anderson",
    "city": "Miami",
    "phone": "(215) 907-8566",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15832,6 +16376,7 @@
    "dm": "Alex Suarez",
    "city": "Boca Raton",
    "phone": "(561) 305-6096",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15864,6 +16409,7 @@
    "dm": "Marcus Conrad",
    "city": "Tampa",
    "phone": "(813) 540-6644",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15896,6 +16442,7 @@
    "dm": "Gordon Folkes",
    "city": "Sarasota",
    "phone": "(407) 451-9464",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15928,6 +16475,7 @@
    "dm": "Ethan Shapiro",
    "city": "Miami",
    "phone": "(305) 523-9495",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15960,6 +16508,7 @@
    "dm": "Kenasha Paul",
    "city": "Miami",
    "phone": "(786) 460-0505",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15992,6 +16541,7 @@
    "dm": "Awais Afzal",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16024,6 +16574,7 @@
    "dm": "Rick Craven",
    "city": "Fort Myers",
    "phone": "(904) 545-8311",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16056,6 +16607,7 @@
    "dm": "Luc Bohunicky",
    "city": "West Palm Beach",
    "phone": "(833) 922-2900",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16088,6 +16640,7 @@
    "dm": "Stephen Beach",
    "city": "Saint Petersburg",
    "phone": "(813) 551-0086",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16120,6 +16673,7 @@
    "dm": "Leo Cotter",
    "city": "Fort Lauderdale",
    "phone": "(305) 456-6169",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16152,6 +16706,7 @@
    "dm": "Mitch Cummins",
    "city": "Miami",
    "phone": "(855) 777-7433",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16184,6 +16739,7 @@
    "dm": "Osvaldo Dalama",
    "city": "Hollywood",
    "phone": "(954) 671-5500",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16216,6 +16772,7 @@
    "dm": "David Allen",
    "city": "Orlando",
    "phone": "(317) 439-5000",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16248,6 +16805,7 @@
    "dm": "Robert Windschauer",
    "city": "Clearwater",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16280,6 +16838,7 @@
    "dm": "Bob Magnan",
    "city": "",
    "phone": "(727) 822-2048",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16312,6 +16871,7 @@
    "dm": "Sean Harrington",
    "city": "Stuart",
    "phone": "(872) 870-1302",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16344,6 +16904,7 @@
    "dm": "Adam Schoenbaum",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16376,6 +16937,7 @@
    "dm": "Sam Ryan",
    "city": "Gainesville",
    "phone": "(352) 234-6556",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16408,6 +16970,7 @@
    "dm": "Ryan Harris",
    "city": "West Palm Beach",
    "phone": "(561) 421-8484",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16440,6 +17003,7 @@
    "dm": "Hernando Caicedo",
    "city": "Miami",
    "phone": "(786) 254-7274",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16472,6 +17036,7 @@
    "dm": "Andres Larin",
    "city": "Miami",
    "phone": "(610) 844-2423",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16504,6 +17069,7 @@
    "dm": "Michael Kara",
    "city": "Winter Park",
    "phone": "(407) 663-5533",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16536,6 +17102,7 @@
    "dm": "Violette Ayala",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16568,6 +17135,7 @@
    "dm": "Anna Buss",
    "city": "Fort Lauderdale",
    "phone": "(855) 837-7220",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16600,6 +17168,7 @@
    "dm": "Michael Assraf",
    "city": "Miami Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16632,6 +17201,7 @@
    "dm": "Chanchal Kataria",
    "city": "Saint Petersburg",
    "phone": "(716) 306-1993",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16664,6 +17234,7 @@
    "dm": "Gabe Greenberg",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16696,6 +17267,7 @@
    "dm": "Kevin Collins",
    "city": "Tampa",
    "phone": "(844) 980-4013",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16728,6 +17300,7 @@
    "dm": "Rick Connolly",
    "city": "Fort Lauderdale",
    "phone": "(954) 947-1390",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16760,6 +17333,7 @@
    "dm": "Christian Wanliss",
    "city": "Clermont",
    "phone": "(407) 801-1689",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16800,6 +17374,7 @@
    "dm": "Scott Herron",
    "city": "Fort Lauderdale",
    "phone": "(800) 800-4295",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16832,6 +17407,7 @@
    "dm": "Rachel Grossman",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16864,6 +17440,7 @@
    "dm": "Brent Hoover",
    "city": "Pompano Beach",
    "phone": "(800) 548-1548",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16896,6 +17473,7 @@
    "dm": "Tammy Parduba",
    "city": "Stuart",
    "phone": "(772) 223-5151",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16928,6 +17506,7 @@
    "dm": "Pete Falcone",
    "city": "North Palm Beach",
    "phone": "(561) 469-7112",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16960,6 +17539,7 @@
    "dm": "Ani Leon",
    "city": "Key Biscayne",
    "phone": "(305) 399-6783",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16992,6 +17572,7 @@
    "dm": "Rob Houglum",
    "city": "Miami Beach",
    "phone": "(561) 933-8641",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17024,6 +17605,7 @@
    "dm": "Leo Popik",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17056,6 +17638,7 @@
    "dm": "Felix Rodriguez",
    "city": "Miami",
    "phone": "(650) 665-6626",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17088,6 +17671,7 @@
    "dm": "Antonio Gioia",
    "city": "Miami",
    "phone": "(305) 662-4978",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17120,6 +17704,7 @@
    "dm": "Victor Manzanos",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17152,6 +17737,7 @@
    "dm": "David Hoshko",
    "city": "Fort Lauderdale",
    "phone": "(954) 600-3634",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17184,6 +17770,7 @@
    "dm": "Ilan Weinstein",
    "city": "Miami",
    "phone": "(305) 479-2679",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17216,6 +17803,7 @@
    "dm": "David Pollock",
    "city": "North Port",
    "phone": "(248) 705-1735",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17248,6 +17836,7 @@
    "dm": "Maureen Jesus",
    "city": "Saint Johns",
    "phone": "(201) 344-9200",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17280,6 +17869,7 @@
    "dm": "Yosef Roston",
    "city": "Hollywood",
    "phone": "(214) 257-8829",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17312,6 +17902,7 @@
    "dm": "Kent Pedersen",
    "city": "Fort Lauderdale",
    "phone": "(954) 349-2525",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17344,6 +17935,7 @@
    "dm": "William Russell",
    "city": "Tampa",
    "phone": "(251) 454-3200",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17376,6 +17968,7 @@
    "dm": "Chad White",
    "city": "Tallahassee",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17408,6 +18001,7 @@
    "dm": "Ahmad Akar",
    "city": "Clearwater",
    "phone": "(833) 250-9945",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17440,6 +18034,7 @@
    "dm": "Wesley Greener",
    "city": "Naples",
    "phone": "(202) 352-6955",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17472,6 +18067,7 @@
    "dm": "Sean Tomarelli",
    "city": "Daytona Beach",
    "phone": "(386) 795-2054",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17504,6 +18100,7 @@
    "dm": "Brandon Daugherty",
    "city": "Patrick Air Force Base",
    "phone": "(321) 422-2107",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17536,6 +18133,7 @@
    "dm": "Jacob Bowman",
    "city": "Tampa",
    "phone": "(850) 284-0005",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17568,6 +18166,7 @@
    "dm": "Leo Roux",
    "city": "Fort Lauderdale",
    "phone": "(888) 315-8579",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17600,6 +18199,7 @@
    "dm": "Alex Oliveira",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17632,6 +18232,7 @@
    "dm": "Manny Zuccarelli",
    "city": "Boca Raton",
    "phone": "(720) 770-2001",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17664,6 +18265,7 @@
    "dm": "Rakesh Mistry",
    "city": "Miami",
    "phone": "(305) 831-1165",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17696,6 +18298,7 @@
    "dm": "Carlos Rivero",
    "city": "Miami",
    "phone": "(305) 517-1266",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17728,6 +18331,7 @@
    "dm": "Jake Guso",
    "city": "Miami",
    "phone": "(305) 413-0294",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17760,6 +18364,7 @@
    "dm": "Brandon Higgins",
    "city": "Gainesville",
    "phone": "(352) 222-4943",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17792,6 +18397,7 @@
    "dm": "Lyndon Brentnall",
    "city": "West Palm Beach",
    "phone": "(561) 372-1329",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17824,6 +18430,7 @@
    "dm": "Jordan Hester",
    "city": "Bradenton",
    "phone": "(941) 417-0674",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17856,6 +18463,7 @@
    "dm": "Curtis Mattingly",
    "city": "Tampa",
    "phone": "(813) 350-6590",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17888,6 +18496,7 @@
    "dm": "Adalbert Arakelov",
    "city": "Clermont",
    "phone": "(407) 440-4047",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17920,6 +18529,7 @@
    "dm": "Eduardo Hauser",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17952,6 +18562,7 @@
    "dm": "Giorgio Caniggia",
    "city": "Miami",
    "phone": "(786) 646-6690",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -17984,6 +18595,7 @@
    "dm": "Daniel Pollak",
    "city": "Pompano Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18016,6 +18628,7 @@
    "dm": "Ludvin Hasbun",
    "city": "Miami",
    "phone": "(317) 383-2654",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18048,6 +18661,7 @@
    "dm": "Greg Besner",
    "city": "Delray Beach",
    "phone": "(973) 617-1050",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18080,6 +18694,7 @@
    "dm": "Matt McGee",
    "city": "Orlando",
    "phone": "(407) 442-0302",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18112,6 +18727,7 @@
    "dm": "Sean Lyden",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18144,6 +18760,7 @@
    "dm": "Alain Rosado",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18176,6 +18793,7 @@
    "dm": "Kadircan Atalay",
    "city": "Miami Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18208,6 +18826,7 @@
    "dm": "Laci Expert",
    "city": "Hudson",
    "phone": "(901) 605-0775",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18240,6 +18859,7 @@
    "dm": "Erika Cavero",
    "city": "Apollo Beach",
    "phone": "(813) 999-0059",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18272,6 +18892,7 @@
    "dm": "William Pavon",
    "city": "Clermont",
    "phone": "(407) 664-1287",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18304,6 +18925,7 @@
    "dm": "Andries Villiers",
    "city": "Fort Lauderdale",
    "phone": "(954) 737-6777",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18336,6 +18958,7 @@
    "dm": "Craig Schneider",
    "city": "Fort Lauderdale",
    "phone": "(768) 267-9876",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18368,6 +18991,7 @@
    "dm": "Julio Gomez",
    "city": "Miami",
    "phone": "(305) 283-6614",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18400,6 +19024,7 @@
    "dm": "Tim Shields",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18432,6 +19057,7 @@
    "dm": "Miguel Cairo",
    "city": "Fort Lauderdale",
    "phone": "(561) 771-4140",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18464,6 +19090,7 @@
    "dm": "Russell Black",
    "city": "Bradenton",
    "phone": "(941) 744-1400",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18496,6 +19123,7 @@
    "dm": "Maxim Makarenko",
    "city": "Miami",
    "phone": "(877) 779-1870",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18528,6 +19156,7 @@
    "dm": "Daniel Garcia",
    "city": "Fort Lauderdale",
    "phone": "(305) 400-8101",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18560,6 +19189,7 @@
    "dm": "Patrick Israel",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18592,6 +19222,7 @@
    "dm": "Javier Parraga",
    "city": "Fort Lauderdale",
    "phone": "(305) 677-3330",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18624,6 +19255,7 @@
    "dm": "Sharon Ballgae",
    "city": "Fort Myers",
    "phone": "(904) 264-0097",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18656,6 +19288,7 @@
    "dm": "Joy Gendusa",
    "city": "Clearwater",
    "phone": "(727) 441-4704",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18688,6 +19321,7 @@
    "dm": "Jeremy Litwack",
    "city": "Orlando",
    "phone": "(407) 599-9991",
+   "checked": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -18720,6 +19354,7 @@
    "dm": "Angelica Connor",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18752,6 +19387,7 @@
    "dm": "Rob Mercurio",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18784,6 +19420,7 @@
    "dm": "Guillermo Fernandez",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18816,6 +19453,7 @@
    "dm": "Eduardo Gomez",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18848,6 +19486,7 @@
    "dm": "Michael Ortega",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18880,6 +19519,7 @@
    "dm": "Juan Segarra",
    "city": "Gainesville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18912,6 +19552,7 @@
    "dm": "Don Neff",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18944,6 +19585,7 @@
    "dm": "Jim Rufrano",
    "city": "Altamonte Springs",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18976,6 +19618,7 @@
    "dm": "James Pyle",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19008,6 +19651,7 @@
    "dm": "Michael Loudis",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19040,6 +19684,7 @@
    "dm": "Frank Belgiovine",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19072,6 +19717,7 @@
    "dm": "Alan Ruth",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19104,6 +19750,7 @@
    "dm": "Rabih Boueri",
    "city": "Delray Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19136,6 +19783,7 @@
    "dm": "Kevin Cruz",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19168,6 +19816,7 @@
    "dm": "Per Folkesson",
    "city": "Delray Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19200,6 +19849,7 @@
    "dm": "Rick Ingram",
    "city": "Jacksonville Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19214,6 +19864,7 @@
    "dm": "Carlos Durante",
    "city": "Jupiter",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19246,6 +19897,7 @@
    "dm": "Jorge Devoto",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19278,6 +19930,7 @@
    "dm": "Matt Lawrence",
    "city": "Jacksonville",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19310,6 +19963,7 @@
    "dm": "Nurzod Nurali",
    "city": "Fort Myers",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19342,6 +19996,7 @@
    "dm": "Jose Roche",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19374,6 +20029,7 @@
    "dm": "Alexander Castro",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19406,6 +20062,7 @@
    "dm": "Modesto Gil",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19438,6 +20095,7 @@
    "dm": "Roberto Vazquez",
    "city": "Cutler Bay",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19470,6 +20128,7 @@
    "dm": "Jerry Sunkin",
    "city": "Maitland",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19502,6 +20161,7 @@
    "dm": "Ryan Barber",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19534,6 +20194,7 @@
    "dm": "Josu Gaubeka",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19566,6 +20227,7 @@
    "dm": "Mark Scalora",
    "city": "Winter Springs",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19598,6 +20260,7 @@
    "dm": "Christian Beyerlein",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19630,6 +20293,7 @@
    "dm": "Jerry Edwards",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19662,6 +20326,7 @@
    "dm": "Jeff Walker",
    "city": "Miami Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19694,6 +20359,7 @@
    "dm": "Jeff Cousin",
    "city": "Largo",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19726,6 +20392,7 @@
    "dm": "Maria Robinson",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19758,6 +20425,7 @@
    "dm": "Thomas Wensjoe",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19790,6 +20458,7 @@
    "dm": "Ghassan Abboud",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19822,6 +20491,7 @@
    "dm": "Nathaniel Barbera",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19854,6 +20524,7 @@
    "dm": "Yovany Lopez",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19886,6 +20557,7 @@
    "dm": "David Wilpon",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19900,6 +20572,7 @@
    "dm": "Bob Trivedi",
    "city": "Naples",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19932,6 +20605,7 @@
    "dm": "Eric Gavara",
    "city": "Hollywood",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19964,6 +20638,7 @@
    "dm": "Ray Bowen",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19996,6 +20671,7 @@
    "dm": "Shayan Ali",
    "city": "Melbourne",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20028,6 +20704,7 @@
    "dm": "Chris Boyd",
    "city": "Ocala",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20060,6 +20737,7 @@
    "dm": "Niel Bloomfield",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20092,6 +20770,7 @@
    "dm": "Brad Mosall",
    "city": "Florida",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20124,6 +20803,7 @@
    "dm": "Fenton Baijnath",
    "city": "Fort Pierce",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20156,6 +20836,7 @@
    "dm": "John Russell",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20188,6 +20869,7 @@
    "dm": "Saul Mishkin",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20220,6 +20902,7 @@
    "dm": "Shawn Kaddoura",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20252,6 +20935,7 @@
    "dm": "Philip Alessi",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20284,6 +20968,7 @@
    "dm": "Marc Essenfeld",
    "city": "Delray Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20316,6 +21001,7 @@
    "dm": "Celestino Ruiz",
    "city": "West Palm Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20348,6 +21034,7 @@
    "dm": "Nicole Doucet",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20380,6 +21067,7 @@
    "dm": "Aaron Menitoff",
    "city": "West Palm Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20412,6 +21100,7 @@
    "dm": "Ricardo Videtta",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20444,6 +21133,7 @@
    "dm": "Jason Cohen",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20476,6 +21166,7 @@
    "dm": "Brandon Rosenberg",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20508,6 +21199,7 @@
    "dm": "Aundre Sterling",
    "city": "Florida",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20540,6 +21232,7 @@
    "dm": "Antonio Ellek",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20572,6 +21265,7 @@
    "dm": "Mya Zoracki",
    "city": "Longboat Key",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20604,6 +21298,7 @@
    "dm": "Melodie Van Der Baan",
    "city": "West Palm Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20636,6 +21331,7 @@
    "dm": "Abe Ng",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20668,6 +21364,7 @@
    "dm": "Sean Quinn",
    "city": "Sarasota",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20700,6 +21397,7 @@
    "dm": "Ike Peerbhai",
    "city": "Palm City",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20732,6 +21430,7 @@
    "dm": "Bernie Dancel",
    "city": "Boynton Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20764,6 +21463,7 @@
    "dm": "Jason Van Esso",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20796,6 +21496,7 @@
    "dm": "Erik Rubio",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20828,6 +21529,7 @@
    "dm": "Roman Tsunder",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20860,6 +21562,7 @@
    "dm": "Phil Castro",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20892,6 +21595,7 @@
    "dm": "John Penney",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20924,6 +21628,7 @@
    "dm": "Larry Meador",
    "city": "Lake Mary",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20956,6 +21661,7 @@
    "dm": "Jennifer Marshall",
    "city": "Tampa",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -20988,6 +21694,7 @@
    "dm": "Christian Boswell",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21020,6 +21727,7 @@
    "dm": "Jorge Prado",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21052,6 +21760,7 @@
    "dm": "John Underwood",
    "city": "Miami",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21084,6 +21793,7 @@
    "dm": "David Kreiger",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21116,6 +21826,7 @@
    "dm": "Aidan Snee",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21148,6 +21859,7 @@
    "dm": "Rafferty Pendery",
    "city": "Clearwater",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21180,6 +21892,7 @@
    "dm": "Dan Smith",
    "city": "Fort Lauderdale",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21212,6 +21925,7 @@
    "dm": "Scott Samuels",
    "city": "Boca Raton",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21244,6 +21958,7 @@
    "dm": "Sam Falbo",
    "city": "Saint Petersburg",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21276,6 +21991,7 @@
    "dm": "Ray Drapkin",
    "city": "Delray Beach",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21308,6 +22024,7 @@
    "dm": "Richard Stein",
    "city": "Port Saint Lucie",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -21340,6 +22057,7 @@
    "dm": "Bobby Huggins",
    "city": "Orlando",
    "phone": "",
+   "checked": "",
    "tier": "B",
    "status": "Unverified"
   },
