@@ -1,17 +1,20 @@
 {
- "item": "HOT Leads engine, steps 4 and 5 of 9 (15 Dec 2026): the Scoreboard and reply, stop and bounce capture",
+ "item": "HOT Leads engine, step 6 of 9 (15 Dec 2026): consistency",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "c6bc8c0",
+ "base": "c9876af",
  "date": "2026-12-15",
- "purpose": "The Chair, 15 Dec 2026: scoreboard.html counts the whole program on every load — rows worked, touches, first emails, follow-ups, replies, reply rate, automatic replies, stops, bounces and suppressed, by market, industry, touch and week, plus the twenty-target pilot; hours read Blind until timed. capture.html matches pasted Outlook messages (or an Outlook CSV export) to their rows, classifies reply, stop, bounce and automatic reply, sets stages in this browser, and writes a capture file with no address or message text (stop and bounce addresses as SHA-256). ledger.py capture records each outcome on its ledger and adds hashes to suppression-hashed.json; a captured reply stops the sequence and sets the row Reached on the ledger, Today and the market page.",
+ "purpose": "The Chair, 15 Dec 2026: the market index dated to the count it now carries (15 Dec 2026, every figure re-checked by STOP 7) and linked to Today, the Scoreboard and Capture; every market and expansion page carries the program bar (one engine section); the complete-suite cover and footer images point at files the repository holds (the assets/ folder never existed); the three September roll-ups (Pipeline Cockpit, Master Rollup, Master Call Sheet) carry a banner saying they are September snapshots and where today's work lives; Today's Acquire lane opens the contact finder on each company (2,555 of 3,352 rows with their website domain).",
  "files": [
-  "capture.html",
+  "complete-suite.html",
   "delivery-manifest.json",
-  "hl-console.js",
   "hl-engine.js",
-  "hl-ops.js",
+  "index.html",
+  "ledger-index.json",
   "ledger.py",
-  "scoreboard.html"
+  "master-call-sheet.html",
+  "master-rollup.html",
+  "pipeline-cockpit.html",
+  "today.html"
  ]
 }

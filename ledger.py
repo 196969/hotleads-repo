@@ -277,8 +277,13 @@ def index_doc(root='.'):
                 c['started'] += bool(led.get(k, {}).get('touches'))
                 if not he:
                     dm = re.search(r'<strong>(.*?)</strong>', r.get('Decision maker', ''), re.S)
+                    site = ''
+                    for u in re.findall(r'href="(https?://[^"]+)"', r.get('Links', '')):
+                        host = re.sub(r'^www\.', '', u.split('/')[2].lower())
+                        if not re.search(r'(^|\.)(bing|linkedin|facebook|google|instagram|x|twitter|youtube|yelp|bbb|mapquest|apollo)\.', host + '.'):
+                            site = host; break
                     out['acquire'].append({'m': m, 'page': page + '.html', 'key': k, 'company': company(r.get('Company', '')), 'tier': cl(r.get('Tier', '')),
-                                           'dm': cl(dm.group(1)) if dm else '', 'phone': hp, 'city': cl(r.get('City', ''))})
+                                           'dm': cl(dm.group(1)) if dm else '', 'phone': hp, 'city': cl(r.get('City', '')), 'site': site})
         out['markets'].append(c)
     rank = {m: i for i, m in enumerate(priority(root))}
     out['acquire'].sort(key=lambda x: (x['tier'], not x['dm'], rank[x['m']], int(x['key']) if x['key'].isdigit() else 0))

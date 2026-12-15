@@ -420,3 +420,14 @@ try{
  window.addEventListener('hashchange',go);if(document.readyState==='complete')go();else window.addEventListener('load',go);})();
 }catch(__e){try{console.error("HOT Leads engine, section row-link:",__e)}catch(_){}}
 /*@@ end row-link @@*/
+/*@@ section program-bar @@*/
+try{
+/* 15 Dec 2026: the program bar — every market page reaches Today (every market, one queue), the Scoreboard, Capture and the Market
+   index in one click, so no market is worked from its own page alone. */
+(function(){if(document.getElementById('hl-program-bar')||!document.getElementById('tb'))return;var b=document.createElement('div');b.id='hl-program-bar';
+ b.style.cssText='display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding:7px 12px;margin:0 0 8px;background:#18599A;border-radius:8px;font:13px/1.3 -apple-system,Segoe UI,Roboto,Calibri,Arial,sans-serif;color:#fff';
+ var L=[['today.html','Today — every market, one queue'],['scoreboard.html','Scoreboard'],['capture.html','Capture replies, stops and bounces'],['index.html','Market index']];
+ b.innerHTML='<b>HOT Leads</b>'+L.map(function(x){return '<a href="'+x[0]+'" style="color:#fff">'+x[1]+'</a>'}).join('');
+ var h=document.querySelector('h1');var host=h&&h.parentNode?h.parentNode:document.body;host.insertBefore(b,h||host.firstChild);})();
+}catch(__e){try{console.error("HOT Leads engine, section program-bar:",__e)}catch(_){}}
+/*@@ end program-bar @@*/
