@@ -431,3 +431,7 @@ try{
  var h=document.querySelector('h1');var host=h&&h.parentNode?h.parentNode:document.body;host.insertBefore(b,h||host.firstChild);})();
 }catch(__e){try{console.error("HOT Leads engine, section program-bar:",__e)}catch(_){}}
 /*@@ end program-bar @@*/
+/*@@ section cloud @@*/
+try{(function(){/* Item 613: shared stages. Loads hl-sync.js, which stays silent until a member of the firm signs in. */if(!document.querySelector('#tb')||document.getElementById('hlSyncJs'))return;var s=document.createElement('script');s.id='hlSyncJs';s.src='hl-sync.js?v=20261215c';s.defer=true;document.head.appendChild(s);})();
+}catch(__e){try{console.error("HOT Leads engine, section cloud:",__e)}catch(_){}}
+/*@@ end cloud @@*/
