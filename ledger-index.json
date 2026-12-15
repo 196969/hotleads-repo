@@ -67,10 +67,10 @@
     "south-carolina-expansion-outreach.json"
    ],
    "verifiedAB": 180,
-   "email": 1,
+   "email": 5,
    "phone": 17,
-   "phoneOnly": 16,
-   "neither": 163,
+   "phoneOnly": 13,
+   "neither": 162,
    "started": 0
   },
   {
@@ -646,28 +646,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina-expansion.html",
-   "key": "17",
-   "company": "Detyens Shipyards, Inc.",
-   "tier": "A",
-   "dm": "Loy Stewart Jr., President",
-   "phone": true,
-   "city": "North Charleston",
-   "site": "detyens.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina-expansion.html",
-   "key": "19",
-   "company": "Charleston Steel & Metal Co.",
-   "tier": "A",
-   "dm": "Jonathan Steinberg, President",
-   "phone": true,
-   "city": "North Charleston",
-   "site": "charlestonsteelandmetal.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina-expansion.html",
    "key": "20",
    "company": "Sunland Logistics Solutions",
    "tier": "A",
@@ -686,17 +664,6 @@
    "phone": true,
    "city": "Gaffney",
    "site": "jgr-inc.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina-expansion.html",
-   "key": "53",
-   "company": "Sullivan Services",
-   "tier": "A",
-   "dm": "Thomas Moran",
-   "phone": true,
-   "city": "Mount Pleasant",
-   "site": "sullivanserv.com"
   },
   {
    "m": "north-carolina",
@@ -4096,17 +4063,6 @@
    "phone": false,
    "city": "Mount Pleasant",
    "site": "mtpleasantseafood.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "42",
-   "company": "Hartness",
-   "tier": "B",
-   "dm": "Hartness family",
-   "phone": false,
-   "city": "Greenville",
-   "site": "hartness.com"
   },
   {
    "m": "south-carolina",
