@@ -67,10 +67,10 @@
     "south-carolina-expansion-outreach.json"
    ],
    "verifiedAB": 180,
-   "email": 5,
+   "email": 28,
    "phone": 17,
-   "phoneOnly": 13,
-   "neither": 162,
+   "phoneOnly": 11,
+   "neither": 141,
    "started": 0
   },
   {
@@ -3967,28 +3967,6 @@
   },
   {
    "m": "south-carolina",
-   "page": "south-carolina-expansion.html",
-   "key": "14",
-   "company": "Sea Fox Boat Company",
-   "tier": "B",
-   "dm": "Frederick H. 'Freddy' Renken, President/Owner",
-   "phone": true,
-   "city": "Moncks Corner",
-   "site": "seafoxboats.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina-expansion.html",
-   "key": "15",
-   "company": "Sea Hunt Boat Mfg. Co.",
-   "tier": "B",
-   "dm": "Victor O. 'Bubba' Roof Jr., Owner/Key Principal",
-   "phone": true,
-   "city": "Columbia",
-   "site": "seahuntboats.com"
-  },
-  {
-   "m": "south-carolina",
    "page": "south-carolina.html",
    "key": "19",
    "company": "Westbrook Brewing",
@@ -3997,17 +3975,6 @@
    "phone": false,
    "city": "Mount Pleasant",
    "site": "westbrookbrewing.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "29",
-   "company": "Adluh Flour (Allen Bros. Milling)",
-   "tier": "B",
-   "dm": "Allen family",
-   "phone": false,
-   "city": "Columbia",
-   "site": "adluh.com"
   },
   {
    "m": "south-carolina",
@@ -4052,17 +4019,6 @@
    "phone": false,
    "city": "Charleston",
    "site": "crosbysseafood.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "40",
-   "company": "Mount Pleasant Seafood",
-   "tier": "B",
-   "dm": "Magwood family",
-   "phone": false,
-   "city": "Mount Pleasant",
-   "site": "mtpleasantseafood.com"
   },
   {
    "m": "south-carolina",
@@ -4276,17 +4232,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "116",
-   "company": "Tarvin Seafood",
-   "tier": "B",
-   "dm": "Tarvin family",
-   "phone": false,
-   "city": "Mount Pleasant",
-   "site": "misspaulashrimp.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "118",
    "company": "Backman Seafood",
    "tier": "B",
@@ -4364,17 +4309,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "127",
-   "company": "Bush-N-Vine Farm",
-   "tier": "B",
-   "dm": "Hall family",
-   "phone": false,
-   "city": "York",
-   "site": "bushnvinefarm.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "128",
    "company": "Springs Farm",
    "tier": "B",
@@ -4382,17 +4316,6 @@
    "phone": false,
    "city": "Fort Mill",
    "site": "springsfarm.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "129",
-   "company": "Black's Peaches",
-   "tier": "B",
-   "dm": "Black family",
-   "phone": false,
-   "city": "York",
-   "site": "blackspeaches.com"
   },
   {
    "m": "south-carolina",
@@ -4452,17 +4375,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "148",
-   "company": "Limehouse Produce",
-   "tier": "B",
-   "dm": "Limehouse family",
-   "phone": false,
-   "city": "North Charleston",
-   "site": "limehouseproduce.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "149",
    "company": "Senn Brothers Produce",
    "tier": "B",
@@ -4485,28 +4397,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "168",
-   "company": "JM Cope Construction",
-   "tier": "B",
-   "dm": "Cope family",
-   "phone": false,
-   "city": "Rock Hill",
-   "site": "jmcope.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "171",
-   "company": "Guy Roofing",
-   "tier": "B",
-   "dm": "Guy family",
-   "phone": false,
-   "city": "Spartanburg",
-   "site": "guyroofing.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "172",
    "company": "Gregory Pest Solutions",
    "tier": "B",
@@ -4514,17 +4404,6 @@
    "phone": false,
    "city": "Greenville",
    "site": "smarterpestcontrol.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "174",
-   "company": "Terminix Service Inc. (SC)",
-   "tier": "B",
-   "dm": "Knox family",
-   "phone": false,
-   "city": "Columbia",
-   "site": "trustterminix.com"
   },
   {
    "m": "south-carolina",
@@ -26672,17 +26551,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "31",
-   "company": "Marsh Hen Mill (Geechie Boy)",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Edisto Island",
-   "site": "marshhenmill.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "32",
    "company": "Carolina Plantation Rice",
    "tier": "B",
@@ -26749,17 +26617,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "45",
-   "company": "Palmetto Synthetics",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Kingstree",
-   "site": "palmsyn.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "46",
    "company": "Defender Services",
    "tier": "B",
@@ -26793,17 +26650,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "49",
-   "company": "Roebuck Buildings",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Roebuck",
-   "site": "roebuckbuildings.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "52",
    "company": "Trehel Corporation",
    "tier": "B",
@@ -26811,17 +26657,6 @@
    "phone": false,
    "city": "Clemson",
    "site": "trehel.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "53",
-   "company": "Cely Construction",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Greenville",
-   "site": "celyconstruction.com"
   },
   {
    "m": "south-carolina",
@@ -27024,17 +26859,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "81",
-   "company": "Brown's Court Bakery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Charleston",
-   "site": "brownscourt.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "82",
    "company": "Dukes Bread",
    "tier": "B",
@@ -27097,17 +26921,6 @@
    "phone": false,
    "city": "Bowman",
    "site": "lowcountrycreamery.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "90",
-   "company": "Split Creek Farm",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Anderson",
-   "site": "splitcreek.com"
   },
   {
    "m": "south-carolina",
@@ -27200,39 +27013,6 @@
   {
    "m": "south-carolina",
    "page": "south-carolina.html",
-   "key": "132",
-   "company": "La Belle Amie Vineyard",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Little River",
-   "site": "labelleamie.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "133",
-   "company": "Deep Water Vineyard",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Wadmalaw Island",
-   "site": "deepwatervineyard.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "134",
-   "company": "Hyman Farms Vineyard",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Conway-area",
-   "site": "hymanvineyards.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
    "key": "138",
    "company": "Carolina Pride Foods",
    "tier": "B",
@@ -27240,28 +27020,6 @@
    "phone": false,
    "city": "Greenwood",
    "site": "carolinapride.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "140",
-   "company": "Eagle Aviation",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "West Columbia",
-   "site": "eagle-aviation.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "141",
-   "company": "Sparrow & Kennedy Tractor",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Florence",
-   "site": "sparrowkennedy.com"
   },
   {
    "m": "south-carolina",
@@ -27405,17 +27163,6 @@
    "phone": false,
    "city": "Easley",
    "site": "ortecinc.com"
-  },
-  {
-   "m": "south-carolina",
-   "page": "south-carolina.html",
-   "key": "165",
-   "company": "Carolina CoverTech",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "North Augusta",
-   "site": "carolinacovertech.com"
   },
   {
    "m": "south-carolina",

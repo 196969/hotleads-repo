@@ -1,10 +1,10 @@
 {
- "item": "Addresses 15 Dec (SC)",
+ "item": "Addresses 15 Dec (SC Reoon)",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "253f27d",
+ "base": "7bddc15",
  "date": "2026-12-15",
- "purpose": "4 South Carolina addresses entered after Emailable check",
+ "purpose": "23 South Carolina addresses entered after Reoon check",
  "files": [
   "delivery-manifest.json",
   "index.html",
