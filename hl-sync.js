@@ -5,7 +5,8 @@
    stale write is refused by the database. Stage sharing carries only the company, its stage and the page it sits on. The one exception
    is the hand-off: on a row at Proposal or Won, a signed-in member can press "Hand to Dash CRM" twice (press, then confirm), and only
    then does that row's company, city, state, decision maker, phone and email go to the firm's own Dash Growth record (hl_handoff), which
-   the growth_to_crm link turns into a Dash CRM company and contact. Nothing is sent to anyone. */
+   the growth_to_crm link turns into a Dash CRM company and contact. Nothing is sent to anyone.
+   Item 617: while signed in, the minutes a touch took are recorded (composer open to send; a call from dial to return). */
 (function () {
   var API = 'https://dash-api-steel.vercel.app', SB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.js';
   var slug = (location.pathname.split('/').pop() || '').replace('.html', ''); if (!/^[a-z0-9-]+$/.test(slug)) return;
@@ -103,6 +104,39 @@
       }
     };
   }
+  function timing() {   // Item 617 · minutes per touch, so Velocity and return per hour stop reading Blind (dash-api 027 hl_touch_time)
+    // Composer: from the moment the email composer opens on a row to the press of an Outlook or Copy button.
+    // Call: from pressing a row's phone number to coming back to this page; the call is logged as touch 5 (the cadence's call).
+    // A time whose touch is not yet in the firm record is kept in this browser and tried again on later visits (14 days).
+    var TK = 'dr-time-' + slug;
+    function pend() { try { return JSON.parse(ls(TK) || '[]') || []; } catch (e) { return []; } }
+    function keep(list) { ls(TK, JSON.stringify(list.filter(function (x) { return Date.now() - x.at < 14 * 864e5; }).slice(-500))); }
+    function keyOf(row) { var c = row && row.querySelector('td'); return c ? c.textContent.replace(/\s+/g, ' ').trim() : ''; }
+    function rowFor(co) { var hit = null; Array.prototype.forEach.call(document.querySelectorAll('#tb tr'), function (r) { var st = r.querySelector('td:nth-child(2) strong'); if (!hit && st && st.textContent.trim() === co) hit = r; }); return hit; }
+    function flush() {
+      var list = pend(); if (!list.length) return;
+      Promise.all(list.map(function (x) {
+        var go = x.call ? client.rpc('hl_touch_log', { c: firm, pg: PAGE, k: x.k, n: 5, channel: 'call' }).then(function (r) { if (r.error) throw r.error; x.call = false; }) : Promise.resolve();
+        return go.then(function () { return client.rpc('hl_touch_time', { c: firm, pg: PAGE, k: x.k, n: null, secs: x.secs }); })
+          .then(function (r) { return r.error || r.data !== true ? x : null; }, function () { return x; });
+      })).then(function (left) { keep(left.filter(Boolean)); });
+    }
+    function record(k, secs, call) { if (!k || !(secs >= 1)) return; var list = pend(); list.push({ k: k, secs: Math.min(Math.round(secs), 4 * 3600), call: !!call, at: Date.now() }); keep(list); flush(); }
+    new MutationObserver(function (ms) {
+      ms.forEach(function (m) { Array.prototype.forEach.call(m.addedNodes, function (n) {
+        if (!n.classList || !n.classList.contains('dr-ov')) return;
+        var h = n.querySelector('h3'), co = h ? h.textContent.replace(/^Email\s+/, '').trim() : '', k = keyOf(rowFor(co)), t0 = Date.now(), done = false;
+        n.addEventListener('click', function (e) { var id = e.target && e.target.id; if (done || ['drGR', 'drOW', 'drR', 'drG'].indexOf(id) < 0 || e.defaultPrevented) return; done = true; record(k, (Date.now() - t0) / 1000, false); });
+      }); });
+    }).observe(document.body, { childList: true });
+    var dial = null;
+    document.addEventListener('click', function (e) { var a = e.target && e.target.closest && e.target.closest('#tb a[href^="tel:"]'); if (a) dial = { k: keyOf(a.closest('tr')), t0: Date.now() }; }, true);
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState !== 'visible' || !dial) return; var d = dial; dial = null; var secs = (Date.now() - d.t0) / 1000;
+      if (secs >= 10) record(d.k, secs, true);   // under ten seconds the call did not happen
+    });
+    flush();
+  }
   fetch(API + '/api/public-config').then(function (r) { return r.json(); }).then(function (cfg) {
     if (!cfg || !cfg.accounts || !cfg.accounts.enabled) return;
     return load(SB).then(function () {
@@ -113,7 +147,7 @@
       return client.rpc('dash_my_products').then(function (p) {
         var g = (p.data || []).filter(function (x) { return x.product === 'growth'; })[0];
         if (!g) { badge('Stages: no Dash Growth on this account', s.user.email); return; }
-        firm = g.company; watch(); handoffs(); track();
+        firm = g.company; watch(); handoffs(); track(); timing();
         return pull().then(function (n) { badge('Stages: shared · ' + s.user.email, n ? n + ' stage(s) read from other devices; reload to see them' : 'In step with the firm record'); });
       });
     });

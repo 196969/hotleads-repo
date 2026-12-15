@@ -8,7 +8,7 @@
   'use strict';
   var CAD = [0, 7, 14, 21, 28, 35];
   var LABEL = ['First approach', 'A second angle', 'The one-page proof', 'A short, direct ask', 'The call, from the published number', 'Close the loop'];
-  var STOP = ['Reached', 'Meeting', 'Proposal', 'Won', 'Lost', 'Parked'];
+  var STOP = ['Reached', 'Meeting', 'Proposal', 'Won', 'Client', 'Lost', 'Parked'];
   function today() { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
   function addD(d, n) { var x = new Date(d + 'T12:00:00Z'); if (isNaN(x)) return ''; x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
   function days(a, b) { return Math.round((new Date(b + 'T12:00:00Z') - new Date(a + 'T12:00:00Z')) / 864e5); }
@@ -83,7 +83,7 @@
   var STATE = { 'florida': 'FL', 'georgia': 'GA', 'south-carolina': 'SC', 'north-carolina': 'NC', 'tennessee': 'TN', 'virginia': 'VA', 'wisconsin': 'WI', 'iowa': 'IA', 'illinois': 'IL', 'new-jersey': 'NJ', 'indiana': 'IN',
     'kentucky': 'KY', 'utah': 'UT', 'missouri': 'MO', 'minnesota': 'MN', 'oregon': 'OR', 'new-york': 'NY', 'michigan': 'MI', 'california': 'CA', 'ohio': 'OH', 'washington': 'WA', 'las-vegas': 'NV', 'colorado': 'CO', 'arizona': 'AZ', 'pennsylvania': 'PA', 'texas': 'TX' };
   function dashStatus(r) {
-    var s = r.m.stage; if (s === 'Proposal' || s === 'Won') return 'Handed to Dash CRM'; if (s === 'Meeting') return 'Meeting'; if (s === 'Lost' || s === 'Parked') return 'Not now';
+    var s = r.m.stage; if (s === 'Proposal' || s === 'Won' || s === 'Client') return 'Handed to Dash CRM'; if (s === 'Meeting') return 'Meeting'; if (s === 'Lost' || s === 'Parked') return 'Not now';
     if (r.m.seq) return 'Contacted'; return 'Target';
   }
   function dashIntent(r) { var s = r.m.stage; if (s === 'Meeting' || s === 'Proposal' || s === 'Won') return 'Asked for a call'; if (s === 'Reached') return 'Replied'; return 'None'; }

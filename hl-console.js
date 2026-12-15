@@ -227,7 +227,7 @@ try{
 (function(){try{
 var page=location.pathname.split('/').pop().replace('.html','')||'florida';var KEY='dr-pipe-'+page;var BASE=page.replace(/-expansion$/,'');
 var CAD=[[0,'First approach','email'],[7,'A second angle','email'],[14,'The one-page proof','email'],[21,'A short, direct ask','email'],[28,'The call, from the published number','call'],[35,'Close the loop','email']];
-var STOP=['Reached','Meeting','Proposal','Won','Lost','Parked'];
+var STOP=['Reached','Meeting','Proposal','Won','Client','Lost','Parked'];
 var NOSTATE={chicago:1,illinois:1,'las-vegas':1};
 var RL={'https://196969.github.io/hotleads-repo/who-we-are-what-we-do.html':'Who we are, what we do','https://dashriteadvisory.com/services.html':'Services and pricing','https://dashriteadvisory.com/quote.html':'Request a scoped number','https://dashriteadvisory.com/DashRite-Business-Health-Assessment.pdf':'The 60-second Business Health Assessment'};
 RL['https://dashriteadvisory.com/state-'+BASE+'.html']='How we work in your state';RL['https://196969.github.io/hotleads-repo/poster2-'+BASE+'.html']='Who we are in your state, on one page';
