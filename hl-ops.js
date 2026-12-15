@@ -23,6 +23,7 @@
     var m = { first: first, seq: seq, last: last, stage: '', why: '', note: '', localSeq: 0 };
     if (rec.terminal) { m.stage = 'Parked'; m.why = rec.terminal.state + (rec.terminal.reason ? ': ' + rec.terminal.reason : ''); }
     else if (seq) m.stage = 'Attempted';
+    if (rec.stage && !rec.terminal) m.stage = rec.stage;   /* a captured reply: Reached */
     if (loc) {
       var ls = (loc.seq && loc.seq < 99) ? loc.seq : 0; m.localSeq = ls;
       var lf = loc.first || loc.touched || '';

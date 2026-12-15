@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DashRite HOT Leads — Capture replies, stops and bounces</title>
+<style>
+:root{--bg:#161826;--panel:#1d2033;--line:#2c3049;--ink:#e9e9ed;--mut:#9397ab;--acc:#e0a45c;--bad:#ff5a6e;--ok:#5ec97a;--navy:#18599A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,Segoe UI,Roboto,Calibri,Arial,sans-serif}
+header{background:var(--navy);padding:18px 28px}header h1{margin:0;font-size:24px;font-weight:600}header .sub{opacity:.85;font-size:13px;margin-top:4px}
+nav.top{display:flex;gap:16px;font-size:13px;margin-top:8px}nav.top a{color:#fff}
+main{max-width:1180px;margin:0 auto;padding:18px 28px 40px}textarea{width:100%;min-height:220px;background:#11182b;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font:13px/1.4 Consolas,monospace}
+button{background:#232843;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 12px;font:inherit;cursor:pointer;margin-right:6px}button.p{background:var(--acc);color:#1b1b1b;border-color:var(--acc);font-weight:600}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0;color:#c9cde0;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}th{text-align:left;padding:7px;border-bottom:1px solid var(--line);color:var(--mut);font-size:11px;text-transform:uppercase}td{padding:7px;border-bottom:1px solid #23263a;vertical-align:top}
+select{background:#11182b;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px}.stop{color:var(--bad);font-weight:700}.bounce{color:#ffb4a8;font-weight:700}.reply{color:var(--ok);font-weight:700}.auto{color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .tag{color:var(--acc);font-weight:700;font-size:13px}
+</style></head><body>
+<header><h1>Capture replies, stops and bounces</h1><div class="sub" id="sub">Reading the outreach ledgers so each message can be matched to its row…</div>
+<nav class="top"><a href="today.html">Today</a><a href="scoreboard.html">Scoreboard</a><a href="index.html">Market index</a></nav></header>
+<main>
+<div class="note"><b>How to use it.</b> In Outlook on the web, open each reply, out-of-office, “Undeliverable” notice or STOP, and copy the whole message (sender line, subject and text) into the box; separate messages with a line of three dashes (<code>---</code>). An Outlook desktop CSV export (columns From: (Address), Subject, Body, Received) can be loaded instead. Everything is read <b>in this browser only</b>: nothing you paste leaves this computer, and no address or message text is ever published.</div>
+<textarea id="tx" placeholder="From: Jane Owner &lt;jane@company.com&gt;&#10;Subject: RE: A quick note from DashRite Advisory&#10;Thanks — can we talk Thursday?&#10;---&#10;From: postmaster@company.com&#10;Subject: Undeliverable: A quick note&#10;Delivery has failed to these recipients: old@company.com"></textarea>
+<p><button class="p" id="go">Match to rows</button><label><button id="bf">Load an Outlook CSV export</button><input type="file" id="fi" accept=".csv,text/csv" style="display:none"></label></p>
+<div id="out"></div>
+<div id="act" style="display:none" class="note"><b>Apply.</b>
+<button class="p" id="ap">Set the stages in this browser</button> replies become Reached and stops Parked on their market pages in this browser, so Today and the Scoreboard count them now.
+<br><br><button id="dl">Download the capture file</button> for the ledger: <code>python3 ledger.py capture &lt;file&gt;</code> records each outcome on its row’s ledger, adds every stop and bounce to the hashed suppression list (hashes only), and the gate re-checks. The file carries page, row, outcome and date — no address and no message text.</div>
+</main>
+<footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
+<script src="hl-ops.js?v=20261215a"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var D=null,BY_ADDR={},BY_DOM={},RES=[];
+var EM=/[\w.+'-]+@[\w-]+(?:\.[\w-]+)+/g;
+function classify(m){var s=(m.subject||'').toLowerCase(),b=(m.body||'').toLowerCase(),f=(m.from||'').toLowerCase();
+ if(/mailer-daemon|postmaster|microsoftexchange|mail delivery/.test(f)||/^(undeliverable|undelivered|delivery (status notification|has failed)|returned mail|mail delivery failed)/.test(s))return 'bounce';
+ var head=b.split(/\n\s*(?:from:|on .{0,80}wrote:|-----original)/)[0];
+ if(/^\s*(stop|unsubscribe|remove me|please remove)\b/.test(head)||/\b(do not (contact|email)|take me off|remove (me|us) from)\b/.test(head))return 'stop';
+ if(/^(automatic reply|auto(matic)?[- ]?reply|out of (the )?office|auto:)/.test(s)||/\b(out of (the )?office|i am away|i'm away|on vacation|limited access to email)\b/.test(head))return 'auto';
+ return 'reply';}
+function parsePaste(t){return t.split(/\n\s*-{3,}\s*\n/).map(function(x){var from=(x.match(/^\s*from:\s*(.+)$/im)||[])[1]||'',subj=(x.match(/^\s*subject:\s*(.+)$/im)||[])[1]||'',date=(x.match(/^\s*(?:sent|date|received):\s*(.+)$/im)||[])[1]||'';
+ var body=x.replace(/^\s*(from|to|cc|subject|sent|date|received):.*$/gim,'').trim();return {from:from,subject:subj,body:body,date:date}}).filter(function(m){return m.from||m.body});}
+function parseCsv(t){var out=[],row=[],cur='',q=false;t=t.replace(/^﻿/,'');for(var i=0;i<t.length;i++){var ch=t[i];if(q){if(ch==='"'&&t[i+1]==='"'){cur+='"';i++}else if(ch==='"')q=false;else cur+=ch}else if(ch==='"')q=true;else if(ch===','){row.push(cur);cur=''}else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&t[i+1]==='\n')i++;row.push(cur);out.push(row);row=[];cur=''}else cur+=ch}if(cur||row.length){row.push(cur);out.push(row)}
+ var h=out[0].map(function(x){return x.trim().toLowerCase()});function ix(a){for(var i=0;i<a.length;i++){var k=h.indexOf(a[i]);if(k>-1)return k}return -1}
+ var F=ix(['from: (address)','from address','from','sender']),S=ix(['subject']),B=ix(['body','message']),R=ix(['received','date','sent']);
+ return out.slice(1).map(function(r){return {from:r[F]||'',subject:r[S]||'',body:r[B]||'',date:r[R]||''}});}
+function isoDate(s){var d=new Date(s);return isNaN(d)?HLOps.today():new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+function match(m,kind){var cands=[];if(kind==='bounce'){(m.body.match(EM)||[]).forEach(function(a){a=a.toLowerCase();if(!/postmaster|mailer-daemon|microsoft|outlook\.com|dashriteadvisory/.test(a))cands.push(a)})}else{(m.from.match(EM)||[]).forEach(function(a){cands.push(a.toLowerCase())})}
+ for(var i=0;i<cands.length;i++){var a=cands[i];if(BY_ADDR[a])return {addr:a,rows:BY_ADDR[a],how:'address'};var d=a.split('@')[1];if(BY_DOM[d]&&BY_DOM[d].length===1)return {addr:a,rows:BY_DOM[d],how:'domain'};}
+ return {addr:cands[0]||'',rows:[],how:''};}
+function run(msgs){RES=msgs.map(function(m){var k=classify(m),x=match(m,k);return {m:m,kind:k,addr:x.addr,rows:x.rows,how:x.how,date:isoDate(m.date)}});
+ var lab={reply:'Reply — a person answered',stop:'STOP — never write again',bounce:'Bounce — non-delivery',auto:'Automatic reply — not a reply'};
+ $('out').innerHTML='<table><thead><tr><th>Outcome</th><th>Address</th><th>Matched row</th><th>Subject</th><th>Date</th></tr></thead><tbody>'+RES.map(function(r,i){
+  var sel='<select data-i="'+i+'">'+['reply','stop','bounce','auto'].map(function(k){return '<option value="'+k+'"'+(k===r.kind?' selected':'')+'>'+lab[k]+'</option>'}).join('')+'</select>';
+  var row=r.rows.length?r.rows.map(function(x){return '<a target="_blank" href="'+HLOps.rowLink(x)+'">'+esc(x.company)+'</a> <span class="auto">'+esc(x.name)+' · '+esc(x.page)+' #'+esc(x.key)+(r.how==='domain'?' · matched by domain':'')+'</span>'}).join('<br>'):'<span class="bounce">no row carries this address</span>';
+  return '<tr><td>'+sel+'</td><td>'+esc(r.addr)+'</td><td>'+row+'</td><td>'+esc(r.m.subject)+'</td><td>'+esc(r.date)+'</td></tr>'}).join('')+'</tbody></table>';
+ [].forEach.call(document.querySelectorAll('select[data-i]'),function(s){s.onchange=function(){RES[+s.getAttribute('data-i')].kind=s.value}});
+ $('act').style.display=RES.some(function(r){return r.rows.length})?'':'none';}
+HLOps.load().then(function(d){D=d;d.rows.forEach(function(r){(r.rec.touches||[]).forEach(function(t){if(t.address){var a=t.address.toLowerCase();(BY_ADDR[a]=BY_ADDR[a]||[]);if(BY_ADDR[a].indexOf(r)<0)BY_ADDR[a].push(r);var dm=a.split('@')[1];(BY_DOM[dm]=BY_DOM[dm]||[]);if(BY_DOM[dm].indexOf(r)<0)BY_DOM[dm].push(r)}})});
+ $('sub').textContent='Ready · '+Object.keys(BY_ADDR).length.toLocaleString()+' addresses on '+d.rows.length.toLocaleString()+' rows, read from '+(d.pages.length-d.unread.length)+' of '+d.pages.length+' ledgers'+(d.unread.length?' · NOT READ: '+d.unread.map(function(p){return p.ledger}).join(', '):'');})
+ .catch(function(e){$('sub').textContent='The ledgers could not be read ('+(e.message||e)+') — nothing can be matched until they read.'});
+$('go').onclick=function(){if(!D)return;run(parsePaste($('tx').value))};
+$('bf').onclick=function(){$('fi').click()};$('fi').onchange=function(){var f=$('fi').files[0];if(!f||!D)return;var r=new FileReader();r.onload=function(){run(parseCsv(String(r.result)))};r.readAsText(f)};
+$('ap').onclick=function(){var n=0;RES.forEach(function(r){if(r.kind!=='reply'&&r.kind!=='stop')return;r.rows.forEach(function(x){var K='dr-pipe-'+x.page,S;try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}var d=S[x.company]||{};
+  d.stage=r.kind==='reply'?'Reached':'Parked';d.note=(r.kind==='reply'?'reply received ':'STOP received ')+r.date+(d.note?' · '+d.note:'');d.at=new Date().toISOString();S[x.company]=d;try{localStorage.setItem(K,JSON.stringify(S));n++}catch(e){}})});
+ alert(n+' row stage(s) set in this browser. Open Today or the Scoreboard to see them counted.')};
+$('dl').onclick=function(){var items=[];RES.forEach(function(r){r.rows.forEach(function(x){items.push({page:x.page+'.html',key:x.key,company:x.company,code:r.kind==='auto'?'auto-reply':r.kind==='bounce'?'bounced':r.kind,date:r.date,matched:r.how,
+   hash:(r.kind==='stop'||r.kind==='bounce')&&r.addr?null:undefined,_addr:(r.kind==='stop'||r.kind==='bounce')?r.addr:undefined})})});
+ /* hashes only: a stop or bounce address is hashed here, in this browser, and the readable address is dropped before the file is written */
+ Promise.all(items.map(function(it){if(!it._addr){delete it._addr;delete it.hash;return it}return crypto.subtle.digest('SHA-256',new TextEncoder().encode(it._addr.toLowerCase().trim())).then(function(b){it.hash=[].map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('');delete it._addr;return it})}))
+ .then(function(items){HLOps.download('hot-leads-capture-'+HLOps.today()+'.json',JSON.stringify({kind:'HOT Leads capture',made:new Date().toISOString(),note:'page, row, outcome and date only; stop and bounce addresses as SHA-256 hashes',items:items},null,1))})};
+})();
+</script>
+</body></html>

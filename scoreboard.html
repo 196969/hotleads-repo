@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DashRite HOT Leads — Scoreboard</title>
+<style>
+:root{--bg:#161826;--panel:#1d2033;--line:#2c3049;--ink:#e9e9ed;--mut:#9397ab;--acc:#e0a45c;--ok:#5ec97a;--bad:#ff5a6e;--navy:#18599A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,Segoe UI,Roboto,Calibri,Arial,sans-serif}
+header{background:var(--navy);padding:18px 28px}header h1{margin:0;font-size:24px;font-weight:600}header .sub{opacity:.85;font-size:13px;margin-top:4px}
+nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:8px}nav.top a{color:#fff;opacity:.9}
+main{max-width:1240px;margin:0 auto;padding:18px 28px 40px}h2{font-size:16px;margin:24px 0 6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:6px 0 10px}.k{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.k b{display:block;font-size:24px}.k span{color:var(--mut);font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);color:var(--mut);font-size:11px;letter-spacing:.05em;text-transform:uppercase}th:first-child,td:first-child{text-align:left}
+td{padding:7px 8px;border-bottom:1px solid #23263a;text-align:right;font-variant-numeric:tabular-nums}tr.tot td{font-weight:700;border-top:1px solid var(--line)}
+.bar{display:inline-block;height:8px;background:var(--acc);border-radius:4px;vertical-align:middle;margin-left:6px}.mut{color:var(--mut)}.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0;color:#c9cde0;font-size:13px}
+.err{color:#ffb4a8}button{background:#232843;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .tag{color:var(--acc);font-weight:700;font-size:13px}
+</style></head><body>
+<header><h1>HOT Leads — Scoreboard</h1><div class="sub" id="sub">Reading the outreach ledgers…</div>
+<nav class="top"><a href="today.html">Today</a><a href="index.html">Market index</a><a href="capture.html">Capture replies and bounces</a></nav></header>
+<main>
+<div class="kpis" id="kpis"></div>
+<div class="note" id="def">Definitions, read on every load: <b>rows worked</b> — rows with at least one touch; <b>replies</b> — rows whose stage on a market page is Reached, Meeting, Proposal or Won (a person answered); an automatic reply is counted separately and is never a reply; <b>reply rate</b> — replies over rows worked; <b>stops</b>, <b>bounces</b>, <b>suppressed</b> — rows closed for that reason in the ledger. A stage set on a market page is in that browser only until it is captured, so replies read from this browser’s log plus the ledger. <b>Hours spent</b> read Blind: no timing has been recorded, so return per hour is not computed; it is measured once the first calls and sends are timed.</div>
+<h2>By market</h2><div id="bym"></div>
+<h2>By industry</h2><div class="mut" style="font-size:12px">The ground line under each company name, grouped as the email composer groups it.</div><div id="byi"></div>
+<h2>By touch</h2><div id="byt"></div>
+<h2>By week of the touch</h2><div id="byw"></div>
+<h2>Pilot: twenty named targets</h2><div id="pil"></div>
+<p><button id="bcsv">Download the by-market table (CSV)</button></p>
+</main>
+<footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
+<script src="hl-ops.js?v=20261215a"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var REPLY=['Reached','Meeting','Proposal','Won'];
+function gclass(g){var t=(g||'').toLowerCase().replace(/&amp;/g,'&');
+ if(/^distribution & wholesale$/.test(t))return 'Distribution';if(/^manufacturing & industrial$/.test(t))return 'Manufacturing';if(/^food & beverage processing$/.test(t))return 'Food and beverage';if(/^construction & specialty trades$/.test(t))return 'Construction';if(/^transportation & logistics$/.test(t))return 'Logistics';if(/^multi-site retail$/.test(t))return 'Multi-site retail';if(/^professional services$/.test(t))return 'Professional services';
+ if(/truck|logist|freight|carrier|3pl|drayage|haul|warehous|cargo|transport/.test(t))return 'Logistics';if(/construct|contractor|paving|civil|electrical|mechanical|roofing|concrete|excavat|homebuild/.test(t))return 'Construction';
+ if(/distribut|wholesal|dealer|import/.test(t))return 'Distribution';if(/brew|winer|distill|bakery|dairy|cheese|meat|food|beverage|candy|chocolate|coffee|produce|seafood|orchard|spirits|poultry|snack|ice cream/.test(t))return 'Food and beverage';
+ if(/mfg|manufactur|fabricat|machin|plastics|steel|castings|molding/.test(t))return 'Manufacturing';if(/retail|grocery|store|restaurant/.test(t))return 'Multi-site retail';return 'Other or unstated';}
+function week(d){var x=new Date(d+'T12:00:00Z');var day=(x.getUTCDay()+6)%7;x.setUTCDate(x.getUTCDate()-day);return x.toISOString().slice(0,10);}
+function blank(){return {rows:0,worked:0,touches:0,t1:0,fu:0,replies:0,auto:0,stops:0,bounced:0,supp:0}}
+function add(a,r){a.rows++;var ts=(r.rec.touches||[]).filter(function(t){return t.date});var n=Math.max(ts.length,r.m.localSeq||0);if(n){a.worked++;a.touches+=n;a.t1+=ts.some(function(t){return t.n===1})||r.m.localSeq>0?1:0;a.fu+=Math.max(0,n-1);}
+ if(REPLY.indexOf(r.m.stage)>-1)a.replies++;if((r.rec.dispositions||[]).some(function(d){return d.code==='auto-reply'}))a.auto++;var tm=r.rec.terminal&&r.rec.terminal.state;if(tm==='stop')a.stops++;if(tm==='bounced')a.bounced++;if(tm==='suppressed')a.supp++;}
+function pct(n,d){return d?(100*n/d).toFixed(1)+'%':'—'}
+function table(rows,first){var max=Math.max.apply(null,rows.map(function(r){return r[1].worked}).concat([1]));var tot=blank();rows.forEach(function(r){for(var k in tot)tot[k]+=r[1][k]});
+ function tr(name,a,cls){return '<tr'+(cls?' class="'+cls+'"':'')+'><td>'+esc(name)+'</td><td>'+a.worked+'<span class="bar" style="width:'+Math.round(60*a.worked/max)+'px"></span></td><td>'+a.touches+'</td><td>'+a.t1+'</td><td>'+a.fu+'</td><td>'+a.replies+'</td><td>'+pct(a.replies,a.worked)+'</td><td>'+a.auto+'</td><td>'+a.stops+'</td><td>'+a.bounced+'</td><td>'+pct(a.bounced,a.worked)+'</td><td>'+a.supp+'</td></tr>'}
+ return '<table><thead><tr><th>'+first+'</th><th>Rows worked</th><th>Touches</th><th>First emails</th><th>Follow-ups</th><th>Replies</th><th>Reply rate</th><th>Automatic replies</th><th>Stops</th><th>Bounces</th><th>Bounce rate</th><th>Suppressed</th></tr></thead><tbody>'+rows.map(function(r){return tr(r[0],r[1])}).join('')+tr('Total',tot,'tot')+'</tbody></table>';}
+var MK=[];
+HLOps.load().then(function(D){
+ var byM={},byI={},byT={},byW={};D.IX.markets.forEach(function(c){byM[c.name]=blank()});
+ D.rows.forEach(function(r){add(byM[r.name]=byM[r.name]||blank(),r);var g=gclass(r.ground);add(byI[g]=byI[g]||blank(),r);
+  (r.rec.touches||[]).forEach(function(t){if(!t.date)return;var k='Touch '+t.n+' · '+HLOps.LABEL[t.n-1];var a=byT[k]=byT[k]||blank();a.touches++;a.worked++;if(t.n===1)a.t1++;else a.fu++;
+   var w=byW[week(t.date)]=byW[week(t.date)]||blank();w.touches++;if(t.n===1)w.t1++;else w.fu++;w.worked++;});});
+ var tot=blank();D.rows.forEach(function(r){add(tot,r)});
+ $('sub').textContent=D.today+' · read from '+(D.pages.length-D.unread.length)+' of '+D.pages.length+' ledgers and this browser’s log · every figure counted on this load'+(D.unread.length?' · NOT READ: '+D.unread.map(function(p){return p.ledger}).join(', '):'');
+ $('kpis').innerHTML=[['Rows worked',tot.worked,'of '+D.IX.markets.reduce(function(s,c){return s+c.verifiedAB},0).toLocaleString()+' Verified A/B'],['Touches',tot.touches,tot.t1+' first emails · '+tot.fu+' follow-ups'],['Replies',tot.replies,'reply rate '+pct(tot.replies,tot.worked)],['Automatic replies',tot.auto,'not counted as replies'],['Stops',tot.stops,'rate '+pct(tot.stops,tot.worked)],['Bounces',tot.bounced,'rate '+pct(tot.bounced,tot.worked)],['Markets started',D.IX.markets.filter(function(c){return c.started>0}).length,'of '+D.IX.markets.length],['Hours spent','Blind','not yet timed']].map(function(k){return '<div class="k"><b>'+(typeof k[1]==='number'?k[1].toLocaleString():esc(k[1]))+'</b>'+esc(k[0])+'<br><span>'+esc(k[2])+'</span></div>'}).join('');
+ MK=Object.keys(byM).map(function(k){return [k,byM[k]]});$('bym').innerHTML=table(MK,'Market');
+ $('byi').innerHTML=table(Object.keys(byI).sort().map(function(k){return [k,byI[k]]}),'Industry');
+ $('byt').innerHTML=table(Object.keys(byT).sort().map(function(k){return [k,byT[k]]}),'Touch').replace(/<th>Rows worked<\/th>/,'<th>Touches made</th>');
+ $('byw').innerHTML=table(Object.keys(byW).sort().map(function(k){return ['Week of '+k,byW[k]]}),'Week').replace(/<th>Rows worked<\/th>/,'<th>Touches made</th>');
+ var P=D.rows.filter(function(r){return r.pilot});var pa=P.filter(function(r){return r.address}).length,ps=P.filter(function(r){return r.m.seq>0}).length,pr=P.filter(function(r){return REPLY.indexOf(r.m.stage)>-1}).length;
+ $('pil').innerHTML='<div class="note">'+P.length+' named targets · '+pa+' with an address · '+ps+' started · '+pr+' replied · reply rate '+pct(pr,ps)+'. The pilot is read against the program’s own reply rate above; it is not compared with any other market’s figure (a market’s rate is its own).</div>';
+}).catch(function(e){$('sub').textContent='The ledgers could not be read ('+(e.message||e)+') — nothing is counted.';$('sub').classList.add('err');});
+$('bcsv').onclick=function(){HLOps.download('hot-leads-scoreboard-by-market-'+HLOps.today()+'.csv',HLOps.csv(MK,[['Market',function(r){return r[0]}],['Rows worked',function(r){return r[1].worked}],['Touches',function(r){return r[1].touches}],['First emails',function(r){return r[1].t1}],['Follow-ups',function(r){return r[1].fu}],['Replies',function(r){return r[1].replies}],['Automatic replies',function(r){return r[1].auto}],['Stops',function(r){return r[1].stops}],['Bounces',function(r){return r[1].bounced}],['Suppressed',function(r){return r[1].supp}]]))};
+})();
+</script>
+</body></html>

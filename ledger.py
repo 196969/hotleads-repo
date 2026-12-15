@@ -10,6 +10,7 @@ Every engine, console, Today and Scoreboard surface reads the ledger; nothing co
 Usage:
   python3 ledger.py build     write all 52 ledgers and ledger-index.json from the rows (zero web reads)
   python3 ledger.py check     exit 1 if any ledger disagrees with its rows (the gate runs this)
+  python3 ledger.py capture <file>   apply a capture file from capture.html, then rebuild
 
 Rules:
   - The newest tracker line on a row is the row's outreach state; a line marked "superseded" is skipped.
@@ -160,7 +161,10 @@ def addd(d, n):
 
 def plan(rec):
     """next touch on the one cadence, from touch 1's date; nothing when stopped, bounced or complete."""
-    rec.pop('next', None); rec.pop('nextTouch', None)
+    rec.pop('next', None); rec.pop('nextTouch', None); rec.pop('stage', None)
+    if any(d.get('code') == 'reply' for d in rec.get('dispositions', [])):
+        rec['stage'] = 'Reached'   # a person answered: the sequence stops and the row is worked by hand (and handed to Dash Growth)
+        return
     if rec.get('terminal') or not rec['touches']:
         return
     first = next((t['date'] for t in rec['touches'] if t['n'] == 1), None)
@@ -205,7 +209,7 @@ def build_page(market, kind, root='.'):
                         rec['earlier'].append(e)
                 else:
                     rec['touches'].append(t)
-            rec['dispositions'] += [d for d in prior.get('dispositions', []) if d.get('by') == 'human' or d.get('user')]
+            rec['dispositions'] += [d for d in prior.get('dispositions', []) if d.get('by') in ('human', 'capture') or d.get('user')]
             if prior.get('terminal') and not rec.get('terminal'):
                 rec['terminal'] = prior['terminal']
             rec['touches'].sort(key=lambda x: (x['n'], x['date']))
@@ -285,8 +289,41 @@ def dump(doc):
     return json.dumps(doc, ensure_ascii=False, indent=1, sort_keys=False) + '\n'
 
 
+def capture(path):
+    """Apply a capture file from capture.html: each item names a page, a row, an outcome (reply, stop, bounced, auto-reply) and a date.
+    The outcome is recorded on the row's ledger (by="capture", kept by every later build); a stop or bounce also enters the hashed
+    suppression list (SHA-256 only; the capture file never carries a readable address). Returns the count applied."""
+    C = json.load(open(path, encoding='utf-8')); n = 0; supp_added = 0
+    S = json.load(open('suppression-hashed.json', encoding='utf-8')); have = {e.get('sha256') for e in S.get('entries', [])}
+    NOTE = {'reply': 'a person replied — sequence stopped; hand the row to Dash Growth', 'stop': 'the contact asked not to be emailed again',
+            'bounced': 'non-delivery', 'auto-reply': 'automatic reply — not a reply from the person and not a STOP'}
+    for it in C.get('items', []):
+        code = it.get('code'); page = it.get('page', '').replace('.html', ''); key = str(it.get('key', ''))
+        if code not in NOTE or not page or not key or not re.match(r'^\d{4}-\d\d-\d\d$', it.get('date', '')):
+            print('capture · skipped (incomplete item):', {k: it.get(k) for k in ('page', 'key', 'code', 'date')}); continue
+        lp = page + '-outreach.json'
+        if not os.path.exists(lp):
+            print('capture · skipped (no ledger for page):', page); continue
+        L = json.load(open(lp, encoding='utf-8')); r = L['rows'].setdefault(key, {'touches': [], 'dispositions': [], 'terminal': None})
+        d = {'code': code, 'date': it['date'], 'by': 'capture', 'note': NOTE[code]}
+        if d not in r.setdefault('dispositions', []):
+            r['dispositions'].append(d); n += 1
+        if code in ('stop', 'bounced'):
+            r['terminal'] = {'state': 'stop' if code == 'stop' else 'bounced', 'reason': NOTE[code], 'date': it['date']}
+            h = it.get('hash')
+            if h and re.match(r'^[0-9a-f]{64}$', h) and h not in have:
+                S['entries'].append({'scope': 'address', 'sha256': h, 'reason': 'Replied STOP' if code == 'stop' else 'Non-delivery', 'added': it['date']}); have.add(h); supp_added += 1
+        open(lp, 'w', encoding='utf-8').write(dump(L))
+    if supp_added:
+        S['updated'] = max([e.get('added', '') for e in S['entries']] + [S.get('updated', '')])
+        open('suppression-hashed.json', 'w', encoding='utf-8').write(json.dumps(S, ensure_ascii=False, indent=1) + '\n')
+    print('capture · %d outcome(s) recorded · %d hash(es) added to the suppression list' % (n, supp_added))
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'capture' and len(sys.argv) > 2:
+        capture(sys.argv[2]); cmd = 'build'
     if cmd not in ('build', 'check'):
         print(__doc__); sys.exit(2)
     bad = []; tot = {'rows': 0, 'touches': 0, 'stops': 0, 'bounced': 0, 'auto': 0}
