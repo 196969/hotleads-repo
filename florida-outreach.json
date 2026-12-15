@@ -4050,15 +4050,20 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "contact": "phone only",
-   "next": "2026-12-20",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-15",
+     "by": "capture",
+     "note": "non-delivery"
+    }
+   ],
+   "terminal": {
+    "state": "bounced",
+    "reason": "non-delivery",
+    "date": "2026-12-15"
    },
+   "contact": "phone only",
    "company": "Natalie’s Orchid Island Juice",
    "ground": "Juice mfg · family",
    "dm": "Marygrace Sexton",
