@@ -1,10 +1,10 @@
 {
- "item": "Shared stages",
+ "item": "Item 613",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "0737ab6",
+ "base": "791a258",
  "date": "2026-12-15",
- "purpose": "hl-sync.js and the engine cloud section",
+ "purpose": "Hand-off to Dash CRM on HOT Leads rows (hl_handoff); cache v=20261215d",
  "files": [
   "arizona-expansion.html",
   "arizona.html",

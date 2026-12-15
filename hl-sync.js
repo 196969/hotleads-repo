@@ -2,8 +2,10 @@
    Until a member of the firm signs in (emailed link, Supabase Auth), it shows one small button and changes nothing: the stages stay in
    this browser exactly as before. Once signed in, the stages set on this page are written to Dash Growth (kind hlrow, migration
    024_hotleads.sql) and the stages set on any other device are read back; row-level security decides who may read or write, and a
-   stale write is refused by the database. No address, note or prospect detail leaves the page: only the company, its stage and the
-   page it sits on. Nothing is sent. */
+   stale write is refused by the database. Stage sharing carries only the company, its stage and the page it sits on. The one exception
+   is the hand-off: on a row at Proposal or Won, a signed-in member can press "Hand to Dash CRM" twice (press, then confirm), and only
+   then does that row's company, city, state, decision maker, phone and email go to the firm's own Dash Growth record (hl_handoff), which
+   the growth_to_crm link turns into a Dash CRM company and contact. Nothing is sent to anyone. */
 (function () {
   var API = 'https://dash-api-steel.vercel.app', SB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.js';
   var slug = (location.pathname.split('/').pop() || '').replace('.html', ''); if (!/^[a-z0-9-]+$/.test(slug)) return;
@@ -49,6 +51,37 @@
       before = now;
     };
   }
+  function cell(row, name) {   // a row's cell under the named column header
+    var table = row.closest('table'), hr = table && table.querySelector('thead tr'); if (!hr) return '';
+    var i = -1; Array.prototype.forEach.call(hr.children, function (c, k) { if (c.textContent.replace(/\s+/g, ' ').trim() === name) i = k; });
+    var c = i >= 0 ? row.children[i] : null; return c ? c.textContent.replace(/\s+/g, ' ').trim() : '';
+  }
+  function clean(v) { return v && !/^(—|-|not published|none)$/i.test(v) ? v : null; }
+  function handoffs() {   // "Hand to Dash CRM" on rows at Proposal or Won: two presses, then hl_handoff
+    var css = document.createElement('style');
+    css.textContent = '.hl-ho{display:block;margin-top:4px;background:transparent;border:1px solid #5ec97a;color:#5ec97a;border-radius:6px;padding:2px 6px;font:11px system-ui;cursor:pointer}.hl-ho[disabled]{opacity:.6;cursor:default}';
+    document.head.appendChild(css);
+    var stName = slug.replace(/-.*$/, '').replace(/^./, function (c) { return c.toUpperCase(); });
+    Array.prototype.forEach.call(document.querySelectorAll('#tb tr'), function (r) {
+      var strong = r.querySelector('td:nth-child(2) strong'), sel = r.querySelector('select.dr-st'); if (!strong || !sel) return;
+      var co = strong.textContent.trim(), b = document.createElement('button'), armed = false; b.type = 'button'; b.className = 'hl-ho';
+      function show() { var s = store()[co] || {}, done = s.stage === 'Handed to Dash CRM' || sel.value === 'Handed to Dash CRM';
+        b.style.display = (done || sel.value === 'Proposal' || sel.value === 'Won') ? 'block' : 'none';
+        b.textContent = done ? 'In Dash CRM' : 'Hand to Dash CRM'; b.disabled = done; armed = false; }
+      b.onclick = function () {
+        if (!armed) { armed = true; b.textContent = 'Confirm: send ' + co + ' to Dash CRM'; setTimeout(function () { if (armed) show(); }, 6000); return; }
+        armed = false; b.disabled = true; b.textContent = 'Handing off…';
+        var dm = clean(cell(r, 'Decision maker')), em = clean(cell(r, 'Email')), ph = clean(cell(r, 'Phone'));
+        client.rpc('hl_handoff', { c: firm, pg: PAGE, k: co, d: { company: co, city: clean(cell(r, 'City')), state: stName,
+          dm: dm, email: em && /@/.test(em) ? em : null, phone: ph, consent: 'business contact, HOT Leads' } }).then(function (res) {
+          if (res.error) { b.disabled = false; b.textContent = 'Hand-off refused'; b.title = res.error.message; return; }
+          var s = store(); s[co] = Object.assign(s[co] || {}, { stage: 'Handed to Dash CRM', cloudAt: new Date().toISOString() });
+          busy = true; ls(KEY, JSON.stringify(s)); busy = false; show();
+        });
+      };
+      sel.addEventListener('change', show); sel.parentNode.appendChild(b); show();
+    });
+  }
   fetch(API + '/api/public-config').then(function (r) { return r.json(); }).then(function (cfg) {
     if (!cfg || !cfg.accounts || !cfg.accounts.enabled) return;
     return load(SB).then(function () {
@@ -59,7 +92,7 @@
       return client.rpc('dash_my_products').then(function (p) {
         var g = (p.data || []).filter(function (x) { return x.product === 'growth'; })[0];
         if (!g) { badge('Stages: no Dash Growth on this account', s.user.email); return; }
-        firm = g.company; watch();
+        firm = g.company; watch(); handoffs();
         return pull().then(function (n) { badge('Stages: shared · ' + s.user.email, n ? n + ' stage(s) read from other devices; reload to see them' : 'In step with the firm record'); });
       });
     });
