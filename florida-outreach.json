@@ -1,7 +1,7 @@
 {
  "market": "florida",
  "page": "florida.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of florida.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of florida.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -59,6 +59,9 @@
    },
    "company": "Invicta Watch Group",
    "ground": "Consumer import/dist · Southeast FL",
+   "dm": "Eyal Lalo",
+   "city": "Hollywood",
+   "phone": "(954) 921-2444",
    "tier": "A",
    "status": "Verified"
   },
@@ -98,6 +101,9 @@
    },
    "company": "Badia Spices",
    "ground": "Food import/mfg · Southeast FL",
+   "dm": "Joseph “Pepe” Badia",
+   "city": "Doral",
+   "phone": "(305) 629-8000",
    "tier": "A",
    "status": "Verified"
   },
@@ -127,6 +133,9 @@
    },
    "company": "Quirch Foods",
    "ground": "Food distribution · Southeast FL",
+   "dm": "Frank Grande",
+   "city": "Coral Gables",
+   "phone": "(800) 458-5252",
    "tier": "A",
    "status": "Verified"
   },
@@ -166,6 +175,9 @@
    },
    "company": "Cheney Brothers",
    "ground": "Food distribution · Southeast FL",
+   "dm": "Byron Russell",
+   "city": "Riviera Beach",
+   "phone": "(800) 432-1341",
    "tier": "A",
    "status": "Unverified"
   },
@@ -195,6 +207,9 @@
    },
    "company": "Gold Coast Beverage",
    "ground": "Beverage distribution · Southeast FL",
+   "dm": "Frank Schwiep",
+   "city": "Doral",
+   "phone": "(305) 591-9800",
    "tier": "A",
    "status": "Unverified"
   },
@@ -234,6 +249,9 @@
    },
    "company": "Eagle Brands Sales",
    "ground": "Beverage distribution · Southeast FL",
+   "dm": "Susan B. McCollum",
+   "city": "Miami",
+   "phone": "305-599-2337",
    "tier": "A",
    "status": "Verified"
   },
@@ -278,6 +296,9 @@
    },
    "company": "Martinez Distributors",
    "ground": "Food distribution · Southeast FL",
+   "dm": "Fabian J. Martinez",
+   "city": "Doral",
+   "phone": "(305) 882-8282",
    "tier": "A",
    "status": "Verified"
   },
@@ -302,6 +323,9 @@
    },
    "company": "PJ Distributors",
    "ground": "General import/dist · Southeast FL",
+   "dm": "Edilberto “Eddie” Jiron Jr.",
+   "city": "Miami",
+   "phone": "(305) 455-7508",
    "tier": "A",
    "status": "Verified"
   },
@@ -341,6 +365,9 @@
    },
    "company": "Riverdale Farms",
    "ground": "Floral import/dist · Southeast FL",
+   "dm": "Luis H. Balcazar",
+   "city": "Doral",
+   "phone": "(305) 592-5760",
    "tier": "A",
    "status": "Verified"
   },
@@ -365,6 +392,9 @@
    },
    "company": "Sunshine Bouquet",
    "ground": "Floral import/dist · Southeast FL",
+   "dm": "John D. Simko",
+   "city": "Miami",
+   "phone": "(732) 274-2900",
    "tier": "A",
    "status": "Verified"
   },
@@ -376,6 +406,9 @@
    "contact": "phone only",
    "company": "Turbana Corp",
    "ground": "Produce import · Southeast FL",
+   "dm": "Juan D. Alarcón",
+   "city": "Coral Gables",
+   "phone": "(305) 445-1542",
    "tier": "A",
    "status": "Verified"
   },
@@ -415,6 +448,9 @@
    },
    "company": "Fresh Del Monte Produce",
    "ground": "Produce import · Southeast FL",
+   "dm": "Danny Dumas",
+   "city": "Coral Gables",
+   "phone": "(305) 520-8668",
    "tier": "A",
    "status": "Verified"
   },
@@ -426,6 +462,9 @@
    "contact": "phone only",
    "company": "Chiquita Brands (US HQ)",
    "ground": "Produce import · Southeast FL",
+   "dm": "Carlos López Flores",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -437,6 +476,9 @@
    "contact": "phone only",
    "company": "Bacardi USA",
    "ground": "Spirits import/dist · Southeast FL",
+   "dm": "Tony Latham",
+   "city": "Coral Gables",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -476,6 +518,9 @@
    },
    "company": "Southern Glazer's Wine & Spirits",
    "ground": "Beverage distribution · Southeast FL",
+   "dm": "Wayne E. Chaplin",
+   "city": "Miramar",
+   "phone": "(866) 375-9555",
    "tier": "A",
    "status": "Verified"
   },
@@ -515,6 +560,9 @@
    },
    "company": "National Beverage (LaCroix)",
    "ground": "Beverage mfg · Southeast FL",
+   "dm": "Nick A. Caporella",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 581-0922",
    "tier": "A",
    "status": "Verified"
   },
@@ -526,6 +574,9 @@
    "contact": "phone only",
    "company": "Celsius Holdings",
    "ground": "Beverage brand/dist · Southeast FL",
+   "dm": "John Fieldly",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -570,6 +621,9 @@
    },
    "company": "Watsco",
    "ground": "HVAC distribution · Southeast FL",
+   "dm": "Albert H. Nahmad",
+   "city": "Miami",
+   "phone": "(305) 714-4100",
    "tier": "A",
    "status": "Verified"
   },
@@ -609,6 +663,9 @@
    },
    "company": "Refricenter",
    "ground": "HVAC parts dist · Southeast FL",
+   "dm": "Jose Hernandez",
+   "city": "Miami",
+   "phone": "(305) 477-8880",
    "tier": "A",
    "status": "Verified"
   },
@@ -648,6 +705,9 @@
    },
    "company": "TruckMax",
    "ground": "Commercial truck/parts · Southeast FL",
+   "dm": "Joseph A. DeMaria",
+   "city": "Miami",
+   "phone": "(866) 441-0513",
    "tier": "A",
    "status": "Verified"
   },
@@ -659,6 +719,9 @@
    "contact": "phone only",
    "company": "Sedano's Supermarkets",
    "ground": "Grocery + distribution · Southeast FL",
+   "dm": "Agustín Herrán",
+   "city": "Doral",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -698,6 +761,9 @@
    },
    "company": "Presidente Supermarkets",
    "ground": "Grocery + distribution · Southeast FL",
+   "dm": "Omar Rodriguez",
+   "city": "Hialeah",
+   "phone": "305-231-9944",
    "tier": "A",
    "status": "Verified"
   },
@@ -722,6 +788,9 @@
    },
    "company": "City Furniture",
    "ground": "Furniture retail/dist · Southeast FL",
+   "dm": "Andrew Koenig",
+   "city": "Tamarac",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -733,6 +802,9 @@
    "contact": "phone only",
    "company": "BrandsMart USA",
    "ground": "Electronics retail/dist · Southeast FL",
+   "dm": "Michael Perlman",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 797-4000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -782,6 +854,9 @@
    ],
    "company": "Perry Ellis International",
    "ground": "Apparel import/dist · Southeast FL",
+   "dm": "Oscar Feldenkreis",
+   "city": "Miami",
+   "phone": "(305) 592-2830",
    "tier": "A",
    "status": "Verified"
   },
@@ -806,6 +881,9 @@
    },
    "company": "JM Family Enterprises",
    "ground": "Auto distribution · Southeast FL",
+   "dm": "Dan Chait",
+   "city": "Deerfield Beach",
+   "phone": "(954) 429-2000",
    "tier": "A",
    "status": "Verified"
   },
@@ -817,6 +895,9 @@
    "contact": "phone only",
    "company": "World Kinect",
    "ground": "Fuel/energy dist · Southeast FL",
+   "dm": "Ira M. Birns",
+   "city": "Miami",
+   "phone": "(305) 428-8000",
    "tier": "A",
    "status": "Verified"
   },
@@ -861,6 +942,9 @@
    },
    "company": "HEICO",
    "ground": "Aerospace parts mfg · Southeast FL",
+   "dm": "Eric A. & Victor H. Mendelson",
+   "city": "Hollywood",
+   "phone": "(954) 987-4000",
    "tier": "A",
    "status": "Verified"
   },
@@ -900,6 +984,9 @@
    },
    "company": "Sintavia",
    "ground": "Additive mfg · Southeast FL",
+   "dm": "",
+   "city": "Hollywood",
+   "phone": "(954) 858-6920",
    "tier": "A",
    "status": "Verified"
   },
@@ -911,6 +998,9 @@
    "contact": "phone only",
    "company": "VSE Aviation",
    "ground": "Aviation aftermarket · Southeast FL",
+   "dm": "John Cuomo",
+   "city": "Miramar",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -922,6 +1012,9 @@
    "contact": "phone only",
    "company": "Cordis",
    "ground": "Medical device mfg · Southeast FL",
+   "dm": "Shar Matin",
+   "city": "Miami Lakes",
+   "phone": "(800) 327-7714",
    "tier": "A",
    "status": "Unverified"
   },
@@ -933,6 +1026,9 @@
    "contact": "phone only",
    "company": "Noven Pharmaceuticals",
    "ground": "Pharma mfg · Southeast FL",
+   "dm": "Dr. Naruhito Higo",
+   "city": "Miami",
+   "phone": "(305) 253-5099",
    "tier": "A",
    "status": "Unverified"
   },
@@ -972,6 +1068,9 @@
    },
    "company": "Eco Window Systems",
    "ground": "Building products · Southeast FL",
+   "dm": "Frank Mata",
+   "city": "Medley",
+   "phone": "(305) 885-5299",
    "tier": "A",
    "status": "Verified"
   },
@@ -1011,6 +1110,9 @@
    },
    "company": "Cigarette Racing Team",
    "ground": "Marine mfg · Southeast FL",
+   "dm": "Alexander “Alex” Ruiz",
+   "city": "Opa-locka",
+   "phone": "(305) 931-4564",
    "tier": "A",
    "status": "Verified"
   },
@@ -1050,6 +1152,9 @@
    },
    "company": "WTDC Logistics",
    "ground": "Trade logistics/FTZ · Southeast FL",
+   "dm": "Sean P. Gazitua",
+   "city": "Miami",
+   "phone": "(305) 594-2195",
    "tier": "A",
    "status": "Verified"
   },
@@ -1089,6 +1194,9 @@
    },
    "company": "SkyPostal",
    "ground": "Cross-border parcel · Southeast FL",
+   "dm": "A.J. Hernandez",
+   "city": "Miami",
+   "phone": "(305) 599-1812",
    "tier": "A",
    "status": "Verified"
   },
@@ -1128,6 +1236,9 @@
    },
    "company": "Fulfillment Hub USA",
    "ground": "3PL/fulfillment · Southeast FL",
+   "dm": "Abel Horvath",
+   "city": "Doral",
+   "phone": "(786) 622-1102",
    "tier": "A",
    "status": "Verified"
   },
@@ -1139,6 +1250,9 @@
    "contact": "phone only",
    "company": "TBC Corporation",
    "ground": "Tire distribution · Southeast FL",
+   "dm": "",
+   "city": "Palm Beach Gardens",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1150,6 +1264,9 @@
    "contact": "phone only",
    "company": "Oxbow Carbon",
    "ground": "Commodities · Southeast FL",
+   "dm": "William I. (Bill) Koch",
+   "city": "West Palm Beach",
+   "phone": "(561) 697-4300",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1180,6 +1297,9 @@
    },
    "company": "Florida Crystals",
    "ground": "Sugar mfg/dist · Southeast FL",
+   "dm": "J. Pepe Fanjul",
+   "city": "West Palm Beach",
+   "phone": "(561) 366-5100",
    "tier": "A",
    "status": "Verified"
   },
@@ -1210,6 +1330,9 @@
    },
    "company": "Vigo Importing",
    "ground": "Food import/mfg · Tampa Bay",
+   "dm": "Vigo family",
+   "city": "Tampa",
+   "phone": "813-884-3491",
    "tier": "A",
    "status": "Verified"
   },
@@ -1249,6 +1372,9 @@
    },
    "company": "Pepin Distributing",
    "ground": "Beverage distribution · Tampa Bay",
+   "dm": "Tom Pepin",
+   "city": "Tampa",
+   "phone": "813-628-4400",
    "tier": "A",
    "status": "Verified"
   },
@@ -1279,6 +1405,9 @@
    },
    "company": "Great Bay Distributors",
    "ground": "Beverage distribution · Tampa Bay",
+   "dm": "Knight family",
+   "city": "St. Petersburg",
+   "phone": "727-576-1900",
    "tier": "A",
    "status": "Verified"
   },
@@ -1303,6 +1432,9 @@
    },
    "company": "J.J. Taylor Distributing FL",
    "ground": "Beverage distribution · Tampa Bay",
+   "dm": "John J. Taylor III",
+   "city": "Tampa",
+   "phone": "(561) 354-2900",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1314,6 +1446,9 @@
    "contact": "phone only",
    "company": "Coca-Cola Beverages Florida",
    "ground": "Beverage bottler/dist · Tampa Bay",
+   "dm": "Troy Taylor",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1325,6 +1460,9 @@
    "contact": "phone only",
    "company": "Trademark Metals Recycling",
    "ground": "Metals/recycling · Tampa Bay",
+   "dm": "",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1336,6 +1474,9 @@
    "contact": "phone only",
    "company": "Masonite International",
    "ground": "Building products mfg · Tampa Bay",
+   "dm": "Chris Ball",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1360,6 +1501,9 @@
    },
    "company": "Rooms To Go",
    "ground": "Furniture retail/dist · Tampa Bay",
+   "dm": "Jeffrey Seaman",
+   "city": "Seffner",
+   "phone": "(888) 709-5380",
    "tier": "A",
    "status": "Verified"
   },
@@ -1371,6 +1515,9 @@
    "contact": "phone only",
    "company": "Jabil",
    "ground": "Electronics mfg · Tampa Bay",
+   "dm": "Mike Dastoor",
+   "city": "St. Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1382,6 +1529,9 @@
    "contact": "phone only",
    "company": "TD Synnex",
    "ground": "Tech distribution · Tampa Bay",
+   "dm": "Patrick Zammit",
+   "city": "Largo",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1421,6 +1571,9 @@
    },
    "company": "Helios Technologies (Sun Hydraulics)",
    "ground": "Industrial mfg · Tampa Bay",
+   "dm": "Sean Bagan",
+   "city": "Sarasota",
+   "phone": "(941) 362-1333",
    "tier": "A",
    "status": "Verified"
   },
@@ -1432,6 +1585,9 @@
    "contact": "phone only",
    "company": "Boar's Head Provisions",
    "ground": "Food mfg/dist · Tampa Bay",
+   "dm": "Carlos Giraldo",
+   "city": "Sarasota",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1443,6 +1599,9 @@
    "contact": "phone only",
    "company": "Tropicana Brands",
    "ground": "Beverage mfg · Tampa Bay",
+   "dm": "",
+   "city": "Bradenton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1482,6 +1641,9 @@
    },
    "company": "Bealls Inc.",
    "ground": "Retail + DC · Tampa Bay",
+   "dm": "Matt Beall",
+   "city": "Bradenton",
+   "phone": "(800) 683-8039",
    "tier": "A",
    "status": "Verified"
   },
@@ -1521,6 +1683,9 @@
    },
    "company": "Tervis",
    "ground": "Drinkware mfg · Tampa Bay",
+   "dm": "Hosana Fieber",
+   "city": "North Venice",
+   "phone": "(941) 441-3100",
    "tier": "A",
    "status": "Verified"
   },
@@ -1532,6 +1697,9 @@
    "contact": "phone only",
    "company": "PGT Innovations",
    "ground": "Building products mfg · Tampa Bay",
+   "dm": "Acquired — decision layer at MITER Brands",
+   "city": "Venice",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1571,6 +1739,9 @@
    },
    "company": "Teakdecking Systems",
    "ground": "Marine components · Tampa Bay",
+   "dm": "Richard J. Strauss",
+   "city": "Sarasota",
+   "phone": "(941) 756-0600",
    "tier": "A",
    "status": "Verified"
   },
@@ -1595,6 +1766,9 @@
    },
    "company": "Saddle Creek Logistics",
    "ground": "3PL/warehousing · Tampa Bay",
+   "dm": "Grady Martin",
+   "city": "Lakeland",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1634,6 +1808,9 @@
    },
    "company": "Barney's Pumps",
    "ground": "Pump dist/mfg · Tampa Bay",
+   "dm": "Robbie Pearce",
+   "city": "Lakeland",
+   "phone": "(863) 665-8500",
    "tier": "A",
    "status": "Verified"
   },
@@ -1645,6 +1822,9 @@
    "contact": "phone only",
    "company": "Florida's Natural Growers",
    "ground": "Juice co-op mfg · Tampa Bay",
+   "dm": "Chris Groom",
+   "city": "Lake Wales",
+   "phone": "(863) 676-1411",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1684,6 +1864,9 @@
    },
    "company": "Correct Craft (Nautique)",
    "ground": "Marine mfg · Orlando/Central",
+   "dm": "Zach Hutcheson",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1723,6 +1906,9 @@
    },
    "company": "Regal Boats",
    "ground": "Marine mfg · Orlando/Central",
+   "dm": "Duane Kuck / Tim Kuck",
+   "city": "Orlando",
+   "phone": "407-851-4360",
    "tier": "A",
    "status": "Verified"
   },
@@ -1762,6 +1948,9 @@
    },
    "company": "Florida Paints",
    "ground": "Coatings mfg/dist · Orlando/Central",
+   "dm": "Rick Strube",
+   "city": "Orlando",
+   "phone": "(407) 293-4175",
    "tier": "A",
    "status": "Verified"
   },
@@ -1786,6 +1975,9 @@
    },
    "company": "ABC Fine Wine & Spirits",
    "ground": "Beverage retail/dist · Orlando/Central",
+   "dm": "Charles E. Bailes III",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1810,6 +2002,9 @@
    },
    "company": "Duda Farm Fresh Foods",
    "ground": "Produce grower/dist · Orlando/Central",
+   "dm": "Mark Bassetti",
+   "city": "Oviedo",
+   "phone": "(407) 365-2111",
    "tier": "A",
    "status": "Unverified"
   },
@@ -1821,6 +2016,9 @@
    "contact": "phone only",
    "company": "ClosetMaid",
    "ground": "Building products mfg · Orlando/Central",
+   "dm": "",
+   "city": "Ocala",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1845,6 +2043,9 @@
    },
    "company": "Cone Distributors",
    "ground": "Beverage distribution · Orlando/Central",
+   "dm": "Douglas P. Cone Jr.",
+   "city": "Ocala",
+   "phone": "(352) 732-4111",
    "tier": "A",
    "status": "Verified"
   },
@@ -1856,6 +2057,9 @@
    "contact": "phone only",
    "company": "Exactech",
    "ground": "Medical device mfg · Orlando/Central",
+   "dm": "Aurelio Sahagun",
+   "city": "Gainesville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1895,6 +2099,9 @@
    },
    "company": "Monterey Boats",
    "ground": "Marine mfg · Orlando/Central",
+   "dm": "Sanders family",
+   "city": "Williston",
+   "phone": "352-528-2628",
    "tier": "A",
    "status": "Verified"
   },
@@ -1932,6 +2139,9 @@
    },
    "company": "Beaver Street Fisheries",
    "ground": "Seafood import/dist · Northeast FL",
+   "dm": "Hank Frisch",
+   "city": "Jacksonville",
+   "phone": "904-354-8912",
    "tier": "A",
    "status": "Verified"
   },
@@ -1971,6 +2181,9 @@
    },
    "company": "Ring Power (CAT)",
    "ground": "Equipment dist · Northeast FL",
+   "dm": "David Alban",
+   "city": "St. Augustine",
+   "phone": "(904) 737-7730",
    "tier": "A",
    "status": "Verified"
   },
@@ -2010,6 +2223,9 @@
    },
    "company": "Rulon International",
    "ground": "Architectural mfg · Northeast FL",
+   "dm": "Caleb Diffell",
+   "city": "St. Augustine",
+   "phone": "(800) 227-8566",
    "tier": "A",
    "status": "Verified"
   },
@@ -2041,6 +2257,9 @@
    },
    "company": "Safariland",
    "ground": "Protective gear mfg · Northeast FL",
+   "dm": "Warren B. Kanders",
+   "city": "Jacksonville",
+   "phone": "(904) 741-5400",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2052,6 +2271,9 @@
    "contact": "phone only",
    "company": "Southeastern Grocers",
    "ground": "Grocery + DC · Northeast FL",
+   "dm": "Anthony Hucker",
+   "city": "Jacksonville",
+   "phone": "(904) 783-5000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2063,6 +2285,9 @@
    "contact": "phone only",
    "company": "Fanatics (Jax ops)",
    "ground": "Licensed goods/fulfillment · Northeast FL",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2102,6 +2327,9 @@
    },
    "company": "Reid Transportation Group",
    "ground": "Freight forwarding · Northeast FL",
+   "dm": "Junior Anthony Reid",
+   "city": "Jacksonville",
+   "phone": "(904) 270-9387",
    "tier": "A",
    "status": "Verified"
   },
@@ -2113,6 +2341,9 @@
    "contact": "phone only",
    "company": "Boston Whaler",
    "ground": "Marine mfg · Space Coast",
+   "dm": "Brad Zoelle",
+   "city": "Edgewater",
+   "phone": "(386) 428-0057",
    "tier": "A",
    "status": "Verified"
   },
@@ -2142,6 +2373,9 @@
    "contact": "phone only",
    "company": "Everglades Boats",
    "ground": "Marine mfg · Space Coast",
+   "dm": "Ben Chancey",
+   "city": "Edgewater",
+   "phone": "(386) 409-2202",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2181,6 +2415,9 @@
    },
    "company": "El Dorado Furniture",
    "ground": "Furniture retail/dist · family-owned",
+   "dm": "Luis E. Capó",
+   "city": "Miami Gardens",
+   "phone": "(305) 624-9700",
    "tier": "A",
    "status": "Verified"
   },
@@ -2220,6 +2457,9 @@
    },
    "company": "Duty Free Americas",
    "ground": "Travel retail · family-owned",
+   "dm": "",
+   "city": "Hollywood",
+   "phone": "954-575-9200",
    "tier": "A",
    "status": "Verified"
   },
@@ -2249,6 +2489,9 @@
    },
    "company": "Sunshine Gasoline Distributors",
    "ground": "Fuel distribution · family-owned",
+   "dm": "Maximo Alvarez",
+   "city": "Doral",
+   "phone": "305-599-1300",
    "tier": "A",
    "status": "Verified"
   },
@@ -2260,6 +2503,9 @@
    "contact": "phone only",
    "company": "Goya Foods of Florida",
    "ground": "Food import/mfg · division",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2299,6 +2545,9 @@
    },
    "company": "Miami Beef Company",
    "ground": "Food mfg · family-owned",
+   "dm": "Michael Young",
+   "city": "Hialeah",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2338,6 +2587,9 @@
    },
    "company": "Antillean Marine",
    "ground": "Caribbean shipping · family-owned",
+   "dm": "Sara Babun",
+   "city": "Miami",
+   "phone": "(305) 633-6361",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2377,6 +2629,9 @@
    },
    "company": "Amerijet International",
    "ground": "Air cargo",
+   "dm": "Joe Mozzali",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2416,6 +2671,9 @@
    },
    "company": "Brown Jordan",
    "ground": "Outdoor furniture mfg",
+   "dm": "David Ulmer",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2455,6 +2713,9 @@
    },
    "company": "Ocean Bio-Chem (Star brite)",
    "ground": "Marine consumer mfg",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2494,6 +2755,9 @@
    },
    "company": "Sheltair Aviation",
    "ground": "FBO / aviation real estate · family",
+   "dm": "Jerry Holland",
+   "city": "Fort Lauderdale",
+   "phone": "954-351-9900",
    "tier": "A",
    "status": "Verified"
   },
@@ -2505,6 +2769,9 @@
    "contact": "phone only",
    "company": "Kellstrom Aerospace",
    "ground": "Aviation distribution",
+   "dm": "",
+   "city": "Miramar",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2516,6 +2783,9 @@
    "contact": "phone only",
    "company": "Ed Morse Automotive Group",
    "ground": "Auto retail · family",
+   "dm": "Teddy Morse",
+   "city": "Delray Beach",
+   "phone": "(813) 565-0095",
    "tier": "A",
    "status": "Verified"
   },
@@ -2555,6 +2825,9 @@
    },
    "company": "Rick Case Automotive Group",
    "ground": "Auto retail · family",
+   "dm": "Rita Case",
+   "city": "Sunrise",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2584,6 +2857,9 @@
    "contact": "phone only",
    "company": "Braman Motorcars",
    "ground": "Auto retail · family",
+   "dm": "Norman Braman",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2623,6 +2899,9 @@
    },
    "company": "Modernizing Medicine (ModMed)",
    "ground": "Health software · founder-led",
+   "dm": "Dan Cane",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2653,6 +2932,9 @@
    },
    "company": "Brown Distributing",
    "ground": "Beer distribution · family",
+   "dm": "Brown family",
+   "city": "West Palm Beach",
+   "phone": "561-863-1300",
    "tier": "A",
    "status": "Verified"
   },
@@ -2677,6 +2959,9 @@
    },
    "company": "US Sugar",
    "ground": "Agriculture / mfg",
+   "dm": "Kenneth W. McDuffie",
+   "city": "Clewiston",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2716,6 +3001,9 @@
    },
    "company": "Lipman Family Farms",
    "ground": "Produce grower/dist · family",
+   "dm": "Elyse Lipman",
+   "city": "Immokalee",
+   "phone": "(239) 657-4421",
    "tier": "A",
    "status": "Verified"
   },
@@ -2755,6 +3043,9 @@
    },
    "company": "Arthrex",
    "ground": "Medical device mfg · founder-owned",
+   "dm": "Reinhold D. Schmieding",
+   "city": "Naples",
+   "phone": "(239) 643-5553",
    "tier": "A",
    "status": "Verified"
   },
@@ -2784,6 +3075,9 @@
    "contact": "phone only",
    "company": "Suncoast Beverage Sales",
    "ground": "Beer distribution",
+   "dm": "",
+   "city": "Fort Myers",
+   "phone": "(239) 334-3520",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2795,6 +3089,9 @@
    "contact": "phone only",
    "company": "Shaw Development",
    "ground": "Fluid systems mfg · family",
+   "dm": "Keith Luomala",
+   "city": "Bonita Springs",
+   "phone": "(239) 919-5616",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2834,6 +3131,9 @@
    },
    "company": "Alico Inc.",
    "ground": "Citrus / agriculture · public",
+   "dm": "John Kiernan",
+   "city": "Fort Myers",
+   "phone": "(239) 226-2000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2873,6 +3173,9 @@
    },
    "company": "Detwiler’s Farm Market",
    "ground": "Grocery retail · family",
+   "dm": "Sam Detwiler",
+   "city": "Sarasota",
+   "phone": "(941) 378-2727",
    "tier": "A",
    "status": "Verified"
   },
@@ -2897,6 +3200,9 @@
    },
    "company": "Intertape Polymer Group",
    "ground": "Packaging mfg",
+   "dm": "Peter Durette",
+   "city": "Sarasota",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2908,6 +3214,9 @@
    "contact": "phone only",
    "company": "Apyx Medical",
    "ground": "Medical device mfg · public",
+   "dm": "Charles D. Goodwin II",
+   "city": "Clearwater",
+   "phone": "(727) 384-2323",
    "tier": "A",
    "status": "Unverified"
   },
@@ -2947,6 +3256,9 @@
    },
    "company": "Plasma-Therm",
    "ground": "Semiconductor equipment mfg",
+   "dm": "Abdul Lateef",
+   "city": "St. Petersburg",
+   "phone": "(727) 577-4999",
    "tier": "A",
    "status": "Verified"
   },
@@ -2986,6 +3298,9 @@
    },
    "company": "Superior Group of Companies",
    "ground": "Uniform mfg/dist · public",
+   "dm": "Michael L. Benstock",
+   "city": "Seminole",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3015,6 +3330,9 @@
    },
    "company": "FrankCrum",
    "ground": "PEO / HR services · family",
+   "dm": "Frank W. Crum Jr.",
+   "city": "Clearwater",
+   "phone": "(727) 799-1243",
    "tier": "A",
    "status": "Verified"
   },
@@ -3039,6 +3357,9 @@
    },
    "company": "Amscot Financial",
    "ground": "Consumer finance · family",
+   "dm": "Ian MacKechnie",
+   "city": "Tampa",
+   "phone": "(800) 801-4444",
    "tier": "A",
    "status": "Verified"
   },
@@ -3084,6 +3405,9 @@
    ],
    "company": "BlueGrace Logistics",
    "ground": "3PL · founder-led",
+   "dm": "Bobby Harris",
+   "city": "Riverview",
+   "phone": "(800) 697-4477",
    "tier": "A",
    "status": "Verified"
   },
@@ -3108,6 +3432,9 @@
    },
    "company": "Morgan Auto Group",
    "ground": "Auto retail · family",
+   "dm": "Brett A. Morgan",
+   "city": "Tampa",
+   "phone": "(813) 872-5700",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -3119,6 +3446,9 @@
    "contact": "phone only",
    "company": "Checkers & Rally’s",
    "ground": "QSR franchisor",
+   "dm": "Frances Allen",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3158,6 +3488,9 @@
    },
    "company": "Wish Farms",
    "ground": "Berry grower/dist · family",
+   "dm": "James Peterson",
+   "city": "Plant City",
+   "phone": "(813) 752-5111",
    "tier": "A",
    "status": "Verified"
   },
@@ -3169,6 +3502,9 @@
    "contact": "phone only",
    "company": "Florida Beer Company",
    "ground": "Brewing",
+   "dm": "",
+   "city": "Cape Canaveral",
+   "phone": "(321) 728-4114",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3193,6 +3529,9 @@
    },
    "company": "Wayne Densch Inc.",
    "ground": "Beer distribution",
+   "dm": "",
+   "city": "Sanford",
+   "phone": "(407) 323-5600",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3232,6 +3571,9 @@
    },
    "company": "S.R. Perrott",
    "ground": "Beer distribution · family",
+   "dm": "Michele P. Connors",
+   "city": "Ormond Beach",
+   "phone": "(386) 672-2275",
    "tier": "A",
    "status": "Verified"
   },
@@ -3256,6 +3598,9 @@
    },
    "company": "Massey Services",
    "ground": "Pest / landscape services · family",
+   "dm": "Tony Massey",
+   "city": "Orlando",
+   "phone": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3285,6 +3630,9 @@
    },
    "company": "Mears Transportation",
    "ground": "Ground transport · family",
+   "dm": "Charles ‘Chuck’ Carns",
+   "city": "Orlando",
+   "phone": "(407) 422-4561",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3324,6 +3672,9 @@
    },
    "company": "Rosen Hotels & Resorts",
    "ground": "Hospitality · family",
+   "dm": "Frank Santos",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3363,6 +3714,9 @@
    },
    "company": "Westgate Resorts",
    "ground": "Hospitality · family",
+   "dm": "Jim Gissy",
+   "city": "Orlando",
+   "phone": "(800) 925-9999",
    "tier": "A",
    "status": "Verified"
   },
@@ -3393,6 +3747,9 @@
    },
    "company": "Cavalier Distributing Florida",
    "ground": "Craft beverage dist",
+   "dm": "George Fisher",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3432,6 +3789,9 @@
    },
    "company": "Sonny’s BBQ",
    "ground": "Restaurant franchisor",
+   "dm": "Bob Yarmuth",
+   "city": "Maitland",
+   "phone": "(407) 660-8888",
    "tier": "A",
    "status": "Verified"
   },
@@ -3461,6 +3821,9 @@
    },
    "company": "4R Restaurant Group (4 Rivers)",
    "ground": "Restaurants · founder",
+   "dm": "Monique Waldrop",
+   "city": "Winter Park",
+   "phone": "(844) 474-8377",
    "tier": "A",
    "status": "Verified"
   },
@@ -3500,6 +3863,9 @@
    },
    "company": "Piper Aircraft",
    "ground": "GA aircraft mfg",
+   "dm": "John Calcagno",
+   "city": "Vero Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3539,6 +3905,9 @@
    },
    "company": "IMG Citrus",
    "ground": "Citrus grower/packer · family",
+   "dm": "Timothee Sallin, Melanie Ressler & Chloe Gentry",
+   "city": "Vero Beach",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -3569,6 +3938,9 @@
    },
    "company": "Natalie’s Orchid Island Juice",
    "ground": "Juice mfg · family",
+   "dm": "Marygrace Sexton",
+   "city": "Fort Pierce",
+   "phone": "(772) 465-1122",
    "tier": "A",
    "status": "Verified"
   },
@@ -3580,6 +3952,9 @@
    "contact": "phone only",
    "company": "Pursuit Boats",
    "ground": "Boat mfg · Malibu division",
+   "dm": "",
+   "city": "Fort Pierce",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3591,6 +3966,9 @@
    "contact": "phone only",
    "company": "Twin Vee PowerCats",
    "ground": "Boat mfg · public micro-cap",
+   "dm": "Joseph Visconti",
+   "city": "Fort Pierce",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3602,6 +3980,9 @@
    "contact": "phone only",
    "company": "Satcom Direct",
    "ground": "Aviation connectivity",
+   "dm": "",
+   "city": "Melbourne",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3641,6 +4022,9 @@
    },
    "company": "Vac-Con",
    "ground": "Industrial truck mfg",
+   "dm": "Todd Masley",
+   "city": "Green Cove Springs",
+   "phone": "(904) 493-4969",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3680,6 +4064,9 @@
    },
    "company": "Sally Dark Rides",
    "ground": "Themed attractions mfg · family",
+   "dm": "John Wood",
+   "city": "Jacksonville",
+   "phone": "(904) 355-7100",
    "tier": "A",
    "status": "Verified"
   },
@@ -3690,6 +4077,9 @@
    "terminal": null,
    "company": "Bubba Foods",
    "ground": "Food mfg · family",
+   "dm": "William “Billy” Morris",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -3729,6 +4119,9 @@
    },
    "company": "American Coolair",
    "ground": "Fan mfg · family",
+   "dm": "Harry Graves",
+   "city": "Jacksonville",
+   "phone": "(904) 389-3646",
    "tier": "A",
    "status": "Verified"
   },
@@ -3740,6 +4133,9 @@
    "contact": "phone only",
    "company": "Miller Electric Company",
    "ground": "Electrical contractor · family",
+   "dm": "Henry Brown",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3764,6 +4160,9 @@
    },
    "company": "W.W. Gay Mechanical",
    "ground": "Mechanical contractor · family",
+   "dm": "Paul Jones",
+   "city": "Jacksonville",
+   "phone": "(904) 388-2696",
    "tier": "A",
    "status": "Verified"
   },
@@ -3788,6 +4187,9 @@
    },
    "company": "Gate Petroleum",
    "ground": "Fuel / c-store · family",
+   "dm": "John Peyton",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3812,6 +4214,9 @@
    },
    "company": "Swisher",
    "ground": "Consumer products mfg · private",
+   "dm": "Neil Kiely",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3823,6 +4228,9 @@
    "contact": "phone only",
    "company": "Mac Papers + Packaging",
    "ground": "Paper / packaging dist",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3834,6 +4242,9 @@
    "contact": "phone only",
    "company": "Patriot Transportation",
    "ground": "Tank-truck carrier",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3863,6 +4274,9 @@
    },
    "company": "ICI Homes",
    "ground": "Homebuilder · family",
+   "dm": "Mori Hosseini",
+   "city": "Daytona Beach",
+   "phone": "(386) 788-0820",
    "tier": "A",
    "status": "Verified"
   },
@@ -3902,6 +4316,9 @@
    },
    "company": "Trailer Bridge",
    "ground": "Marine logistics",
+   "dm": "Mitch Luciano",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3913,6 +4330,9 @@
    "contact": "phone only",
    "company": "TOTE Maritime",
    "ground": "Marine logistics · Saltchuk family",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3937,6 +4357,9 @@
    },
    "company": "Innisfree Hotels",
    "ground": "Hospitality · family",
+   "dm": "Ted Ent",
+   "city": "Pensacola",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3967,6 +4390,9 @@
    },
    "company": "Studer Family of Companies",
    "ground": "Mixed holdings · family",
+   "dm": "",
+   "city": "Pensacola",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3997,6 +4423,9 @@
    },
    "company": "Milam’s Markets",
    "ground": "Grocery · family",
+   "dm": "Max Milam",
+   "city": "Miami",
+   "phone": "(305) 945-1890",
    "tier": "A",
    "status": "Verified"
   },
@@ -4020,6 +4449,9 @@
    },
    "company": "Doris Italian Market",
    "ground": "Grocery · family",
+   "dm": "John Alfano",
+   "city": "Sunrise",
+   "phone": "(954) 749-1919",
    "tier": "A",
    "status": "Verified"
   },
@@ -4031,6 +4463,9 @@
    "contact": "phone only",
    "company": "Fresco y Más",
    "ground": "Grocery",
+   "dm": "",
+   "city": "Hialeah",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4042,6 +4477,9 @@
    "contact": "phone only",
    "company": "Magaya",
    "ground": "Logistics software",
+   "dm": "Gary Nemmers",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4072,6 +4510,9 @@
    },
    "company": "IBC Airways",
    "ground": "Regional air cargo",
+   "dm": "Joe Costigan",
+   "city": "Miami",
+   "phone": "(954) 834-1700",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4083,6 +4524,9 @@
    "contact": "phone only",
    "company": "Cutrale Citrus Juices USA",
    "ground": "Citrus processing · family",
+   "dm": "",
+   "city": "Auburndale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4122,6 +4566,9 @@
    },
    "company": "Kelly Tractor Co.",
    "ground": "Equipment dealing (Caterpillar) · South Florida",
+   "dm": "Chris Kelly",
+   "city": "Miami",
+   "phone": "(305) 592-5360",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4151,6 +4598,9 @@
    },
    "company": "Hernon Manufacturing, Inc.",
    "ground": "Manufacturing & Industrial · Seminole County",
+   "dm": "Harry Arnon",
+   "city": "Sanford",
+   "phone": "(407) 322-4000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4181,6 +4631,9 @@
    },
    "company": "Shore Manufacturing, LLC",
    "ground": "Manufacturing & Industrial · Duval County",
+   "dm": "William Vogel",
+   "city": "Jacksonville",
+   "phone": "(732) 894-9810",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4211,6 +4664,9 @@
    },
    "company": "Manny’s Seafood",
    "ground": "Distribution & Wholesale · Broward County",
+   "dm": "Raquel Licata",
+   "city": "Sunrise",
+   "phone": "(954) 472-4008",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4241,6 +4697,9 @@
    },
    "company": "Sea Breeze Food Service",
    "ground": "Distribution & Wholesale · Duval County",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "(904) 356-9905",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4270,6 +4729,9 @@
    },
    "company": "Atlantic Logistics, Inc.",
    "ground": "Transportation & Logistics · Duval County",
+   "dm": "Robert (Rob) Hooper Jr.",
+   "city": "Jacksonville",
+   "phone": "(904) 886-1101",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4300,6 +4762,9 @@
    },
    "company": "Tampa Brass & Aluminum",
    "ground": "Manufacturing & Industrial · Hillsborough County",
+   "dm": "Aubrey Greene",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4330,6 +4795,9 @@
    },
    "company": "Polypack, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Emmanuel Cerf and Olivier Cerf",
+   "city": "Pinellas Park",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4354,6 +4822,9 @@
    },
    "company": "Peninsular Electric Distributors, Inc.",
    "ground": "Distribution & Wholesale · Palm Beach County",
+   "dm": "John Larmoyeux",
+   "city": "West Palm Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4378,6 +4849,9 @@
    },
    "company": "Parliment Building Products, Inc.",
    "ground": "Distribution & Wholesale · Duval County",
+   "dm": "Chuck Parliment",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4408,6 +4882,9 @@
    },
    "company": "Cox’s Wholesale Seafood, LLC",
    "ground": "Food & Beverage Processing · Hillsborough County",
+   "dm": "David Cordy",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4438,6 +4915,9 @@
    },
    "company": "Raffield Fisheries, Inc.",
    "ground": "Food & Beverage Processing · Gulf County",
+   "dm": "Eugene Raffield",
+   "city": "Port St. Joe",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4462,6 +4942,9 @@
    },
    "company": "C&D Printing and Packaging",
    "ground": "Manufacturing & Industrial · Miami-Dade County",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4492,6 +4975,9 @@
    },
    "company": "Garrido Printing Equipment (Garrido USA)",
    "ground": "Distribution & Wholesale · Miami-Dade County",
+   "dm": "Nicolas Garrido",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4529,6 +5015,9 @@
    },
    "company": "Southern Gear & Machine, Inc.",
    "ground": "Manufacturing & Industrial · Miami-Dade County",
+   "dm": "Allan Arch",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4553,6 +5042,9 @@
    },
    "company": "Lukas Nursery & Butterfly Encounter",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Seminole County",
+   "dm": "Cecelia Lukas Waldrop",
+   "city": "Oviedo",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4577,6 +5069,9 @@
    },
    "company": "RoMac Building Supply",
    "ground": "Construction & Specialty Trades / Distribution & Wholesale · Lake County",
+   "dm": "Dan Robuck III",
+   "city": "Leesburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4601,6 +5096,9 @@
    },
    "company": "Phoenix Products",
    "ground": "Manufacturing & Industrial · Duval County",
+   "dm": "Cliff Mills",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4612,6 +5110,9 @@
    "contact": "phone only",
    "company": "E-ONE",
    "ground": "Manufacturing & Industrial · Marion County",
+   "dm": "Gary Feldmann",
+   "city": "Ocala",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4623,6 +5124,9 @@
    "contact": "phone only",
    "company": "Satys (Dassault MRO paint facility)",
    "ground": "Transportation & Logistics / Manufacturing & Industrial · Brevard County",
+   "dm": "",
+   "city": "Melbourne",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4634,6 +5138,9 @@
    "contact": "phone only",
    "company": "World Electric Supply (formerly Electric Supply of Tampa)",
    "ground": "Distribution & Wholesale · Hillsborough County",
+   "dm": "Tammy Livers",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4645,6 +5152,9 @@
    "contact": "phone only",
    "company": "Pet Supermarket",
    "ground": "Pet retail/dist · Southeast FL",
+   "dm": "",
+   "city": "Sunrise",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4656,6 +5166,9 @@
    "contact": "phone only",
    "company": "AutoNation",
    "ground": "Auto retail · Southeast FL",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4667,6 +5180,9 @@
    "contact": "phone only",
    "company": "Chewy",
    "ground": "E-commerce/fulfillment · Southeast FL",
+   "dm": "Sumit Singh",
+   "city": "Plantation",
+   "phone": "(800) 672-4399",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4678,6 +5194,9 @@
    "contact": "phone only",
    "company": "Ryder System",
    "ground": "Logistics/fleet · Southeast FL",
+   "dm": "Robert E. Sanchez",
+   "city": "Miami",
+   "phone": "(305) 500-3726",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4689,6 +5208,9 @@
    "contact": "phone only",
    "company": "AerSale",
    "ground": "Aviation parts/dist · Southeast FL",
+   "dm": "Nicolas Finazzo",
+   "city": "Coral Gables",
+   "phone": "(305) 764-3200",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4700,6 +5222,9 @@
    "contact": "phone only",
    "company": "CGI Windows & Doors",
    "ground": "Building products · Southeast FL",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4724,6 +5249,9 @@
    },
    "company": "Nautical Ventures Group",
    "ground": "Marine retail/dist · Southeast FL",
+   "dm": "Alexandre Mongeon",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 926-5250",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4735,6 +5263,9 @@
    "contact": "phone only",
    "company": "Seaboard Marine",
    "ground": "Ocean carrier · Southeast FL",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4746,6 +5277,9 @@
    "contact": "phone only",
    "company": "King Ocean Services",
    "ground": "Ocean carrier · Southeast FL",
+   "dm": "",
+   "city": "Doral",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4757,6 +5291,9 @@
    "contact": "phone only",
    "company": "McNichols Co.",
    "ground": "Metals distribution · Tampa Bay",
+   "dm": "Scott McNichols",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4768,6 +5305,9 @@
    "contact": "phone only",
    "company": "Tampa Bay Steel",
    "ground": "Steel service center · Tampa Bay",
+   "dm": "Mark Stewart",
+   "city": "Tampa",
+   "phone": "(813) 626-4108",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4779,6 +5319,9 @@
    "contact": "phone only",
    "company": "Chris-Craft Boats",
    "ground": "Marine mfg · Tampa Bay",
+   "dm": "DOWNGRADED",
+   "city": "Sarasota",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4790,6 +5333,9 @@
    "contact": "phone only",
    "company": "Yellowfin Yachts",
    "ground": "Marine mfg · Tampa Bay",
+   "dm": "Wylie Nagler",
+   "city": "Sarasota",
+   "phone": "(941) 753-7828",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4801,6 +5347,9 @@
    "contact": "phone only",
    "company": "Publix (Distribution)",
    "ground": "Grocery distribution · Tampa Bay",
+   "dm": "Kevin Murphy",
+   "city": "Lakeland",
+   "phone": "(863) 688-1188",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4812,6 +5361,9 @@
    "contact": "phone only",
    "company": "Signature Brands",
    "ground": "Food mfg · Orlando/Central",
+   "dm": "Joe Ens",
+   "city": "Ocala",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4823,6 +5375,9 @@
    "contact": "phone only",
    "company": "Bridgestone HosePower",
    "ground": "Industrial dist · Northeast FL",
+   "dm": "Tom Henry",
+   "city": "Orange Park",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4834,6 +5389,9 @@
    "contact": "phone only",
    "company": "Landstar System",
    "ground": "Logistics network · Northeast FL",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4845,6 +5403,9 @@
    "contact": "phone only",
    "company": "Crowley Maritime",
    "ground": "Shipping/logistics · Northeast FL",
+   "dm": "Thomas B. Crowley Jr.",
+   "city": "Jacksonville",
+   "phone": "(800) 276-9539",
    "tier": "A",
    "status": "Unverified"
   },
@@ -4856,6 +5417,9 @@
    "contact": "phone only",
    "company": "Seacor Holdings",
    "ground": "Marine transport · PE-owned",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4880,6 +5444,9 @@
    },
    "company": "Titan America",
    "ground": "Cement / building materials",
+   "dm": "",
+   "city": "Deerfield Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4891,6 +5458,9 @@
    "contact": "phone only",
    "company": "Spirit Airlines",
    "ground": "Airline · public",
+   "dm": "",
+   "city": "Dania Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4902,6 +5472,9 @@
    "contact": "phone only",
    "company": "ADT",
    "ground": "Security · public",
+   "dm": "",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4913,6 +5486,9 @@
    "contact": "phone only",
    "company": "Office Depot (ODP)",
    "ground": "Office retail · public",
+   "dm": "",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4924,6 +5500,9 @@
    "contact": "phone only",
    "company": "Garden of Life",
    "ground": "Supplements mfg · Nestlé division",
+   "dm": "",
+   "city": "Palm Beach Gardens",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4935,6 +5514,9 @@
    "contact": "phone only",
    "company": "Scotlynn Group",
    "ground": "Produce logistics · founder-led",
+   "dm": "Scott Biddle",
+   "city": "Fort Myers",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4946,6 +5528,9 @@
    "contact": "phone only",
    "company": "Storm Smart",
    "ground": "Hurricane protection mfg · founder",
+   "dm": "Scot Burris",
+   "city": "Fort Myers",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4957,6 +5542,9 @@
    "contact": "phone only",
    "company": "Herc Rentals",
    "ground": "Equipment rental · public",
+   "dm": "",
+   "city": "Bonita Springs",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4968,6 +5556,9 @@
    "contact": "phone only",
    "company": "Chico’s FAS",
    "ground": "Apparel retail",
+   "dm": "",
+   "city": "Fort Myers",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4979,6 +5570,9 @@
    "contact": "phone only",
    "company": "Bloomin’ Brands",
    "ground": "Restaurants · public",
+   "dm": "",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -4990,6 +5584,9 @@
    "contact": "phone only",
    "company": "Mosaic Company",
    "ground": "Fertilizer mfg · public",
+   "dm": "",
+   "city": "Tampa (Lithia)",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5001,6 +5598,9 @@
    "contact": "phone only",
    "company": "Cigar City Brewing",
    "ground": "Craft brewing",
+   "dm": "",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5012,6 +5612,9 @@
    "contact": "phone only",
    "company": "Red Lobster",
    "ground": "Restaurants",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5023,6 +5626,9 @@
    "contact": "phone only",
    "company": "Darden Restaurants",
    "ground": "Restaurants · public",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5034,6 +5640,9 @@
    "contact": "phone only",
    "company": "Siemens Energy Orlando",
    "ground": "Energy equipment · division",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5045,6 +5654,9 @@
    "contact": "phone only",
    "company": "Mitsubishi Power Americas",
    "ground": "Energy equipment · division",
+   "dm": "",
+   "city": "Lake Mary",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5056,6 +5668,9 @@
    "contact": "phone only",
    "company": "Maverick Boat Group",
    "ground": "Boat mfg · founder-led",
+   "dm": "Christopher Gratz",
+   "city": "Fort Pierce",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5067,6 +5682,9 @@
    "contact": "phone only",
    "company": "L3Harris",
    "ground": "Defense · public",
+   "dm": "",
+   "city": "Melbourne",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5078,6 +5696,9 @@
    "contact": "phone only",
    "company": "Acosta Group",
    "ground": "Sales & marketing agency · PE",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5089,6 +5710,9 @@
    "contact": "phone only",
    "company": "Florida East Coast Railway",
    "ground": "Rail · Grupo México-owned",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5100,6 +5724,9 @@
    "contact": "phone only",
    "company": "Dun & Bradstreet",
    "ground": "Data · public",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5111,6 +5738,9 @@
    "contact": "phone only",
    "company": "Availity",
    "ground": "Health-tech · PE",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5122,6 +5752,9 @@
    "contact": "phone only",
    "company": "Firehouse Subs",
    "ground": "Restaurant franchisor",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5133,6 +5766,9 @@
    "contact": "phone only",
    "company": "Fidelity National Financial",
    "ground": "Title insurance · public",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5144,6 +5780,9 @@
    "contact": "phone only",
    "company": "Regency Centers",
    "ground": "REIT · public",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5155,6 +5794,9 @@
    "contact": "phone only",
    "company": "Rayonier",
    "ground": "Timber REIT",
+   "dm": "",
+   "city": "Yulee (Wildlight)",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5166,6 +5808,9 @@
    "contact": "phone only",
    "company": "St. Joe Company",
    "ground": "Real estate / hospitality · public",
+   "dm": "",
+   "city": "Panama City Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5196,6 +5841,9 @@
    },
    "company": "Coastal Construction Group",
    "ground": "Construction · family",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5207,6 +5855,9 @@
    "contact": "phone only",
    "company": "W.S. Badcock (furniture)",
    "ground": "Furniture distribution · Tampa Bay",
+   "dm": "",
+   "city": "Mulberry",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5218,6 +5869,9 @@
    "contact": "phone only",
    "company": "Tupperware Brands",
    "ground": "Consumer products mfg · Orlando/Central",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5229,6 +5883,9 @@
    "contact": "phone only",
    "company": "Lazydays RV",
    "ground": "RV retail · public",
+   "dm": "",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5259,6 +5916,9 @@
    },
    "company": "J.T.D. Enterprises, Inc.",
    "ground": "Manufacturing & Industrial · Hillsborough County",
+   "dm": "",
+   "city": "Lutz",
+   "phone": "(813) 991-7111",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5288,6 +5948,9 @@
    },
    "company": "DCE Productions",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Hillsborough County",
+   "dm": "",
+   "city": "Tampa",
+   "phone": "(813) 606-4141",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5299,6 +5962,9 @@
    "contact": "phone only",
    "company": "Dyplast Products, LLC",
    "ground": "Manufacturing & Industrial · Miami-Dade County",
+   "dm": "",
+   "city": "Miami",
+   "phone": "(305) 921-0100",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5323,6 +5989,9 @@
    },
    "company": "Bambiz",
    "ground": "Brand, Marketing & Design · St. Johns County",
+   "dm": "Justin Hoskins",
+   "city": "St. Johns County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5353,6 +6022,9 @@
    },
    "company": "BryCoat, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Michael Smith",
+   "city": "Oldsmar",
+   "phone": "(727) 490-1000",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5382,6 +6054,9 @@
    },
    "company": "Pangolin Laser Systems",
    "ground": "Manufacturing & Industrial · Seminole County",
+   "dm": "Justin Perry",
+   "city": "Sanford",
+   "phone": "(407) 299-2088",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5411,6 +6086,9 @@
    },
    "company": "FBR Aviation, Inc.",
    "ground": "Distribution & Wholesale · Broward County",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 493-9160",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5435,6 +6113,9 @@
    },
    "company": "Artemis Plastics, LLC",
    "ground": "Manufacturing & Industrial · Marion County",
+   "dm": "Gary Mishkin",
+   "city": "Ocala",
+   "phone": "(352) 732-3244",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5459,6 +6140,9 @@
    },
    "company": "Raider Outboards, Inc.",
    "ground": "Manufacturing & Industrial · Brevard County",
+   "dm": "George Woodruff",
+   "city": "Titusville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5470,6 +6154,9 @@
    "contact": "phone only",
    "company": "Cratos Equipment",
    "ground": "Distribution & Wholesale · Broward County",
+   "dm": "",
+   "city": "Pompano Beach",
+   "phone": "(954) 978-3410",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5500,6 +6187,9 @@
    },
    "company": "Germfree Laboratories LLC",
    "ground": "Manufacturing & Industrial · Volusia County",
+   "dm": "",
+   "city": "Ormond Beach",
+   "phone": "(386) 265-4300",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5511,6 +6201,9 @@
    "contact": "phone only",
    "company": "Multicom, Inc.",
    "ground": "Distribution & Wholesale · Seminole County",
+   "dm": "Sherman Miller",
+   "city": "Longwood",
+   "phone": "(407) 331-7779",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5540,6 +6233,9 @@
    },
    "company": "FlightPath Golf LLC",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Orange County",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "(407) 676-5530",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5564,6 +6260,9 @@
    },
    "company": "Veethree Electronics & Marine LLC",
    "ground": "Manufacturing & Industrial · Manatee County",
+   "dm": "Vishal Lalani",
+   "city": "Bradenton",
+   "phone": "(941) 538-7775",
    "tier": "A",
    "status": "Unverified"
   },
@@ -5594,6 +6293,9 @@
    },
    "company": "Sentry View Systems, Inc.",
    "ground": "Manufacturing & Industrial · Brevard County",
+   "dm": "Kirk Hall",
+   "city": "Melbourne",
+   "phone": "(321) 777-4222",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5624,6 +6326,9 @@
    },
    "company": "Trilogy Laboratories, LLC",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "",
+   "city": "Fort Myers",
+   "phone": "(239) 939-5454",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5653,6 +6358,9 @@
    },
    "company": "Empire Aviation USA, Inc.",
    "ground": "Transportation & Logistics · Palm Beach County",
+   "dm": "Mark Reyes",
+   "city": "West Palm Beach",
+   "phone": "(561) 932-9140",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5677,6 +6385,9 @@
    },
    "company": "LABTECH Environments",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "Harrison Kendall and Jonathan Kendall",
+   "city": "Lee County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5707,6 +6418,9 @@
    },
    "company": "Frankndesign LLC",
    "ground": "Brand, Marketing & Design · Orange County",
+   "dm": "",
+   "city": "Orange County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5731,6 +6445,9 @@
    },
    "company": "Cornerstone Fabrication, LLC",
    "ground": "Manufacturing & Industrial · Volusia County",
+   "dm": "Dan Hedger",
+   "city": "Volusia County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5755,6 +6472,9 @@
    },
    "company": "Electronic Locksmith, Inc.",
    "ground": "Construction & Specialty Trades · Orange County",
+   "dm": "Kenneth Croston",
+   "city": "Orange County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5784,6 +6504,9 @@
    "contact": "phone only",
    "company": "Powerful Foods, LLC",
    "ground": "Food & Beverage Processing · Miami-Dade County",
+   "dm": "Carlos Ramirez",
+   "city": "Miami-Dade County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5808,6 +6531,9 @@
    },
    "company": "Entech Innovative Engineering",
    "ground": "Manufacturing & Industrial · Brevard County",
+   "dm": "John Marhoefer",
+   "city": "Brevard County",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5819,6 +6545,9 @@
    "contact": "phone only",
    "company": "ACR Electronics",
    "ground": "Manufacturing & Industrial · Broward County",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5843,6 +6572,9 @@
    },
    "company": "Architectural Metal Flashings, LLC",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "Jeffrey Bonk",
+   "city": "Cape Coral",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5873,6 +6605,9 @@
    },
    "company": "Pro-Tools",
    "ground": "Manufacturing & Industrial · Hillsborough County",
+   "dm": "Cindy Mullen",
+   "city": "Temple Terrace",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5884,6 +6619,9 @@
    "contact": "phone only",
    "company": "Seaway Plastics Engineering",
    "ground": "Manufacturing & Industrial · Pasco County",
+   "dm": "",
+   "city": "New Port Richey",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5908,6 +6646,9 @@
    },
    "company": "National Molding, LLC",
    "ground": "Manufacturing & Industrial · Miami-Dade County",
+   "dm": "",
+   "city": "Miami Lakes",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5932,6 +6673,9 @@
    },
    "company": "Cavaform International, LLC",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5943,6 +6687,9 @@
    "contact": "phone only",
    "company": "Expert Shutter Services, Inc.",
    "ground": "Construction & Specialty Trades · St. Lucie County",
+   "dm": "",
+   "city": "Port Saint Lucie",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5954,6 +6701,9 @@
    "contact": "phone only",
    "company": "American Elite Molding",
    "ground": "Manufacturing & Industrial · Okaloosa County",
+   "dm": "",
+   "city": "Crestview",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5965,6 +6715,9 @@
    "contact": "phone only",
    "company": "RND Automation",
    "ground": "Manufacturing & Industrial · Manatee County",
+   "dm": "",
+   "city": "Lakewood Ranch",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -5976,6 +6729,9 @@
    "contact": "phone only",
    "company": "McCormick Stevenson Corporation",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "",
+   "city": "Clearwater",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6000,6 +6756,9 @@
    },
    "company": "Apellix",
    "ground": "Manufacturing & Industrial · Duval County",
+   "dm": "Robert Dahlstrom",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6024,6 +6783,9 @@
    },
    "company": "AnuVision Technologies, Inc.",
    "ground": "Construction & Specialty Trades · Duval County",
+   "dm": "Summer Vyne",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6054,6 +6816,9 @@
    },
    "company": "Alpha Foundations",
    "ground": "",
+   "dm": "Nick Blasco, General Manager (Src: page · 2026-10-31)",
+   "city": "",
+   "phone": "(877) 322-3446",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6084,6 +6849,9 @@
    },
    "company": "American Fasteners",
    "ground": "",
+   "dm": "Manuel Benitez, Founder (Src: page · read 2026-10-31)",
+   "city": "",
+   "phone": "(305) 885-1717",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6095,6 +6863,9 @@
    "contact": "phone only",
    "company": "Health Network One",
    "ground": "",
+   "dm": "Heyward Donigan, CEO (Src: page · read 2026-10-31)",
+   "city": "",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6124,6 +6895,9 @@
    },
    "company": "FreightCenter",
    "ground": "",
+   "dm": "Matthew Brosious, President (Src: page · read 2026-10-31)",
+   "city": "",
+   "phone": "(800) 716-7608",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6148,6 +6922,9 @@
    },
    "company": "STS Aviation Group",
    "ground": "",
+   "dm": "Mark Smith, President (Src: article · read 2026-10-31)",
+   "city": "",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6177,6 +6954,9 @@
    },
    "company": "Advanced Machine and Tool, Inc.",
    "ground": "Manufacturing & Industrial · St. Lucie County",
+   "dm": "Lloyd D. Riley",
+   "city": "Fort Pierce",
+   "phone": "(772) 465-6546",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6206,6 +6986,9 @@
    },
    "company": "Air Van, Inc.",
    "ground": "Transportation & Logistics · Duval County",
+   "dm": "Ike Sherlock",
+   "city": "Jacksonville",
+   "phone": "(904) 741-4930",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6236,6 +7019,9 @@
    },
    "company": "All Clean Services",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · St. Johns County",
+   "dm": "Kevin Keegan",
+   "city": "Ponte Vedra Beach",
+   "phone": "(855) 280-5565",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6265,6 +7051,9 @@
    },
    "company": "Amerikooler LLC",
    "ground": "Manufacturing & Industrial · Miami-Dade County",
+   "dm": "Gian Carlo Alonso",
+   "city": "Hialeah",
+   "phone": "(305) 884-8384",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6294,6 +7083,9 @@
    },
    "company": "Apollo Sunguard Systems, Inc.",
    "ground": "Manufacturing & Industrial · Sarasota County",
+   "dm": "Kevin Connelly",
+   "city": "Sarasota",
+   "phone": "(941) 925-3000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6323,6 +7115,9 @@
    },
    "company": "Blue Wind Technology LLC",
    "ground": "Manufacturing & Industrial · Escambia County",
+   "dm": "Jean Fabio Zolet",
+   "city": "Pensacola",
+   "phone": "(850) 332-6126",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6352,6 +7147,9 @@
    },
    "company": "Burgess Civil, LLC",
    "ground": "Construction & Specialty Trades · Hillsborough County",
+   "dm": "Ben Burgess",
+   "city": "Tampa",
+   "phone": "(813) 906-1350",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6381,6 +7179,9 @@
    },
    "company": "Bush Brothers Provision Co.",
    "ground": "Distribution & Wholesale · Palm Beach County",
+   "dm": "Harry Bush",
+   "city": "Royal Palm Beach",
+   "phone": "(561) 832-6666",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6411,6 +7212,9 @@
    },
    "company": "Century Metals & Supplies, Inc.",
    "ground": "Distribution & Wholesale · Miami-Dade County",
+   "dm": "Misael Rosario",
+   "city": "Miami Gardens",
+   "phone": "(305) 474-3994",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6440,6 +7244,9 @@
    },
    "company": "Coldest",
    "ground": "Distribution & Wholesale · Lee County",
+   "dm": "David Stark",
+   "city": "Fort Myers",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6469,6 +7276,9 @@
    },
    "company": "Concealment Express LLC",
    "ground": "Manufacturing & Industrial · Duval County",
+   "dm": "Pablo Conde",
+   "city": "Jacksonville",
+   "phone": "(888) 904-2722",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6498,6 +7308,9 @@
    },
    "company": "Custom Manufacturing & Engineering, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Dr. Nancy Crews",
+   "city": "Pinellas Park",
+   "phone": "(727) 547-9799",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6527,6 +7340,9 @@
    },
    "company": "D & D Welding & Fabrication, LLC",
    "ground": "Manufacturing & Industrial · Broward County",
+   "dm": "Daniel E. Massa",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 791-3385",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6557,6 +7373,9 @@
    },
    "company": "DAK Resources, Inc.",
    "ground": "Executive & Career Transition · Duval County",
+   "dm": "David C. Moorefield",
+   "city": "Jacksonville",
+   "phone": "(904) 371-1962",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6586,6 +7405,9 @@
    },
    "company": "Davis Industrial",
    "ground": "Distribution & Wholesale · Hillsborough County",
+   "dm": "Stephenie Davis",
+   "city": "Tampa",
+   "phone": "(813) 247-3620",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6615,6 +7437,9 @@
    },
    "company": "DirectMail2.0, LLC",
    "ground": "Brand, Marketing & Design · Pinellas County",
+   "dm": "Joy Gendusa",
+   "city": "Clearwater",
+   "phone": "(800) 956-4129",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6644,6 +7469,9 @@
    },
    "company": "Drake Ready Mix, Inc.",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "Terry A. Drake",
+   "city": "Fort Myers",
+   "phone": "(239) 590-9199",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6673,6 +7501,9 @@
    },
    "company": "Dredging & Marine Consultants, LLC",
    "ground": "Construction & Specialty Trades · Volusia County",
+   "dm": "Shailesh Patel",
+   "city": "Port Orange",
+   "phone": "(386) 304-6505",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6702,6 +7533,9 @@
    },
    "company": "Emerson and Friends",
    "ground": "Distribution & Wholesale · Pinellas County",
+   "dm": "Nicole Northway",
+   "city": "Clearwater",
+   "phone": "(727) 238-3222",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6731,6 +7565,9 @@
    },
    "company": "ER Precision Optical Corp.",
    "ground": "Manufacturing & Industrial · Orange County",
+   "dm": "Mark Hess",
+   "city": "Orlando",
+   "phone": "(407) 292-5395",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6760,6 +7597,9 @@
    },
    "company": "Express Freight, Inc.",
    "ground": "Transportation & Logistics · Orange County",
+   "dm": "Trey Bowmar",
+   "city": "Orlando",
+   "phone": "(855) 933-9773",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6789,6 +7629,9 @@
    },
    "company": "Flame Boss",
    "ground": "Manufacturing & Industrial · Orange County",
+   "dm": "Michael Collins",
+   "city": "Orlando",
+   "phone": "(321) 401-6060",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6818,6 +7661,9 @@
    },
    "company": "Fuse Specialty Appliances LLC",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Broward County",
+   "dm": "Michael Robertson",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 900-2448",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6847,6 +7693,9 @@
    },
    "company": "FutureCow",
    "ground": "Manufacturing & Industrial · Seminole County",
+   "dm": "Kevin Dole",
+   "city": "Sanford",
+   "phone": "(407) 571-2060",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6876,6 +7725,9 @@
    },
    "company": "Girard Equipment, Inc.",
    "ground": "Manufacturing & Industrial · Indian River County",
+   "dm": "Timothy Girard",
+   "city": "Vero Beach",
+   "phone": "(800) 526-4330",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6905,6 +7757,9 @@
    },
    "company": "G.S. Gelato & Desserts, Inc.",
    "ground": "Food & Beverage Processing · Okaloosa County",
+   "dm": "Guido Tremolini",
+   "city": "Fort Walton Beach",
+   "phone": "(850) 243-5455",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6934,6 +7789,9 @@
    },
    "company": "Haddy, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Jay Rogers",
+   "city": "St. Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -6964,6 +7822,9 @@
    },
    "company": "Hydro-Dyne Engineering, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Jay R. Conroy",
+   "city": "Clearwater",
+   "phone": "(813) 818-0777",
    "tier": "A",
    "status": "Unverified"
   },
@@ -6993,6 +7854,9 @@
    },
    "company": "Infinity Industrial Controls, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Lynette Barry",
+   "city": "Clearwater",
+   "phone": "(727) 216-6416",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7022,6 +7886,9 @@
    },
    "company": "Ingenious Culinary Concepts",
    "ground": "Brand, Marketing & Design · Orange County",
+   "dm": "Kern Halls",
+   "city": "Ocoee",
+   "phone": "(888) 994-3476",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7033,6 +7900,9 @@
    "contact": "phone only",
    "company": "Intellisteel Group, LLC",
    "ground": "Construction & Specialty Trades · Lake County",
+   "dm": "Stanley Adwell",
+   "city": "Leesburg",
+   "phone": "(352) 406-4284",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7062,6 +7932,9 @@
    },
    "company": "Kabinets By Kinsey, Inc.",
    "ground": "Manufacturing & Industrial · Hillsborough County",
+   "dm": "Charles Kinsey",
+   "city": "Tampa",
+   "phone": "(813) 222-0460",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7091,6 +7964,9 @@
    },
    "company": "Keel Farms",
    "ground": "Food & Beverage Processing · Hillsborough County",
+   "dm": "Clay Keel",
+   "city": "Plant City",
+   "phone": "(813) 752-9100",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7120,6 +7996,9 @@
    },
    "company": "Levil Technology Corp.",
    "ground": "Manufacturing & Industrial · Seminole County",
+   "dm": "Ruben D. Leon",
+   "city": "Oviedo",
+   "phone": "(407) 542-3971",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7150,6 +8029,9 @@
    },
    "company": "Littoral Marine, LLC",
    "ground": "Manufacturing & Industrial · Sumter County",
+   "dm": "Nick Engels",
+   "city": "Wildwood",
+   "phone": "(352) 400-4222",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7179,6 +8061,9 @@
    },
    "company": "Mother Kombucha, LLC",
    "ground": "Food & Beverage Processing · Pinellas County",
+   "dm": "Tonya Donati",
+   "city": "Saint Petersburg",
+   "phone": "(727) 767-0408",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7208,6 +8093,9 @@
    },
    "company": "Otter PR",
    "ground": "Brand, Marketing & Design · Pinellas County",
+   "dm": "Scott Bartnick",
+   "city": "St. Petersburg",
+   "phone": "(800) 648-6854",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7237,6 +8125,9 @@
    },
    "company": "Palletized",
    "ground": "Transportation & Logistics · Miami-Dade County",
+   "dm": "Maximiliano Trujillo",
+   "city": "Doral",
+   "phone": "(833) 744-7480",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7266,6 +8157,9 @@
    },
    "company": "Power Bolt and Tool",
    "ground": "Distribution & Wholesale · Lee County",
+   "dm": "Tony King and Jeff Swink",
+   "city": "Fort Myers",
+   "phone": "(888) 514-5151",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7295,6 +8189,9 @@
    },
    "company": "Priority Marketing",
    "ground": "Brand, Marketing & Design · Lee County",
+   "dm": "Teri Hansen",
+   "city": "Fort Myers",
+   "phone": "(239) 267-2638",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7324,6 +8221,9 @@
    },
    "company": "Quality Enterprises USA, Inc.",
    "ground": "Construction & Specialty Trades · Collier County",
+   "dm": "Howard Murrell Jr.",
+   "city": "Naples",
+   "phone": "(239) 435-7200",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7353,6 +8253,9 @@
    },
    "company": "Remnant Construction LLC",
    "ground": "Construction & Specialty Trades · St. Lucie County",
+   "dm": "Brandon Nobile",
+   "city": "Fort Pierce",
+   "phone": "(772) 577-5850",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7382,6 +8285,9 @@
    },
    "company": "Scenthound",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Palm Beach County",
+   "dm": "Tim Vogel",
+   "city": "Jupiter",
+   "phone": "(561) 203-2489",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7411,6 +8317,9 @@
    },
    "company": "Signature Athletics, Inc.",
    "ground": "Distribution & Wholesale · Hillsborough County",
+   "dm": "Dan Soviero",
+   "city": "Tampa",
+   "phone": "(813) 544-6695",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7440,6 +8349,9 @@
    },
    "company": "Source 1 Solutions, Inc.",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Pinellas County",
+   "dm": "Robert Hessel",
+   "city": "Clearwater",
+   "phone": "(727) 538-4114",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7469,6 +8381,9 @@
    },
    "company": "Total Nutrition Technology LLC",
    "ground": "Manufacturing & Industrial · Lake County",
+   "dm": "Lourdes McAgy",
+   "city": "Leesburg",
+   "phone": "(352) 435-0050",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7498,6 +8413,9 @@
    },
    "company": "U.S. Submergent Technologies, LLC",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Sarasota County",
+   "dm": "Denver J. Stutler Jr.",
+   "city": "Sarasota",
+   "phone": "(407) 809-5556",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7527,6 +8445,9 @@
    },
    "company": "VerdeGo Aero, Inc.",
    "ground": "Manufacturing & Industrial · Volusia County",
+   "dm": "Eric Bartsch",
+   "city": "Daytona Beach",
+   "phone": "(386) 248-9190",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7556,6 +8477,9 @@
    },
    "company": "Veterans Metal LLC",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Andrew Kossowski",
+   "city": "Largo",
+   "phone": "(727) 572-9470",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7585,6 +8509,9 @@
    },
    "company": "Weedoo Greenboat, Inc.",
    "ground": "Manufacturing & Industrial · Martin County",
+   "dm": "Tara Lordi",
+   "city": "Stuart",
+   "phone": "(561) 204-5765",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7614,6 +8541,9 @@
    },
    "company": "Workscapes, Inc.",
    "ground": "Distribution & Wholesale · Hillsborough County",
+   "dm": "Elizabeth A. Dvorak",
+   "city": "Tampa",
+   "phone": "(877) 967-5722",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7643,6 +8573,9 @@
    },
    "company": "Xgenex",
    "ground": "Manufacturing & Industrial · Hillsborough County",
+   "dm": "Jim Byron",
+   "city": "Lutz",
+   "phone": "(813) 920-3224",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7672,6 +8605,9 @@
    },
    "company": "Zulay LLC",
    "ground": "Distribution & Wholesale · Pinellas County",
+   "dm": "Aaron Cordovez",
+   "city": "Clearwater",
+   "phone": "(727) 386-9117",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7683,6 +8619,9 @@
    "contact": "phone only",
    "company": "A & M Manufacturing, Inc.",
    "ground": "Manufacturing & Industrial · Alachua County",
+   "dm": "John Hemken",
+   "city": "Alachua",
+   "phone": "(386) 462-3077",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7713,6 +8652,9 @@
    },
    "company": "Actron Entities Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "John Staszewski",
+   "city": "Clearwater",
+   "phone": "(727) 531-5871",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7743,6 +8685,9 @@
    },
    "company": "Advanced Hurricane Technology, Inc.",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "Jaime E. Zabala",
+   "city": "Fort Myers",
+   "phone": "(239) 260-0020",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7773,6 +8718,9 @@
    },
    "company": "Atlas Signs Holdings, Inc.",
    "ground": "Manufacturing & Industrial · Palm Beach County",
+   "dm": "Jim Adinolfe",
+   "city": "West Palm Beach",
+   "phone": "(561) 863-6659",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7803,6 +8751,9 @@
    },
    "company": "AXI International Corporation",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "Christian Smith",
+   "city": "Fort Myers",
+   "phone": "(239) 690-9589",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7814,6 +8765,9 @@
    "contact": "phone only",
    "company": "BFARR Contracting",
    "ground": "Construction & Specialty Trades · Orange County",
+   "dm": "Brian Farr",
+   "city": "Winter Park",
+   "phone": "(321) 689-3133",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7825,6 +8779,9 @@
    "contact": "phone only",
    "company": "BioDerm, Inc.",
    "ground": "Manufacturing & Industrial · Pinellas County",
+   "dm": "Gaet Tyranski",
+   "city": "Largo",
+   "phone": "(727) 507-7655",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7855,6 +8812,9 @@
    },
    "company": "Blue Chip Maintenance LLC",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Hillsborough County",
+   "dm": "Matthew King",
+   "city": "Tampa",
+   "phone": "(813) 546-4462",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7885,6 +8845,9 @@
    },
    "company": "Brooks Building Solutions",
    "ground": "Construction & Specialty Trades · Duval County",
+   "dm": "Neff Jenkins",
+   "city": "Jacksonville",
+   "phone": "(904) 642-5303",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7915,6 +8878,9 @@
    },
    "company": "Capital Logistics Group, LLC",
    "ground": "Transportation & Logistics · Duval County",
+   "dm": "Michael McQuary",
+   "city": "Jacksonville",
+   "phone": "(904) 404-8787",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7945,6 +8911,9 @@
    },
    "company": "Centerline Steel, LLC",
    "ground": "Manufacturing & Industrial · St. Johns County",
+   "dm": "Tracy Smith",
+   "city": "Saint Augustine",
+   "phone": "(904) 217-4186",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7956,6 +8925,9 @@
    "contact": "phone only",
    "company": "CLN of South Florida, Inc.",
    "ground": "Manufacturing & Industrial · Palm Beach County",
+   "dm": "McKenzie Reed",
+   "city": "Belle Glade",
+   "phone": "(561) 996-5900",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7967,6 +8939,9 @@
    "contact": "phone only",
    "company": "Cruise Car, Inc.",
    "ground": "Manufacturing & Industrial · Manatee County",
+   "dm": "Nathan Kalin",
+   "city": "Sarasota",
+   "phone": "(941) 929-1630",
    "tier": "A",
    "status": "Unverified"
   },
@@ -7997,6 +8972,9 @@
    },
    "company": "Custom Metal Designs, Inc.",
    "ground": "Manufacturing & Industrial · Orange County",
+   "dm": "Steven Grimes",
+   "city": "Oakland",
+   "phone": "(407) 656-7771",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8027,6 +9005,9 @@
    },
    "company": "Data Graphics, Inc.",
    "ground": "Manufacturing & Industrial · Lake County",
+   "dm": "Michael Welter",
+   "city": "Mount Dora",
+   "phone": "(352) 589-1312",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8051,6 +9032,9 @@
    },
    "company": "Doctor Aromas",
    "ground": "Distribution & Wholesale · Miami-Dade County",
+   "dm": "Rolando Epstein",
+   "city": "North Miami",
+   "phone": "(786) 693-8600",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8081,6 +9065,9 @@
    },
    "company": "Dusobox Corporation",
    "ground": "Manufacturing & Industrial · Orange County",
+   "dm": "John L. Kelley",
+   "city": "Orlando",
+   "phone": "(407) 855-5120",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8111,6 +9098,9 @@
    },
    "company": "EarthBalance",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Sarasota County",
+   "dm": "Sarah Laroque",
+   "city": "North Port",
+   "phone": "(941) 426-7878",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8141,6 +9131,9 @@
    },
    "company": "Easy Foods, Inc.",
    "ground": "Food & Beverage Processing · Osceola County",
+   "dm": "William Isaias",
+   "city": "Kissimmee",
+   "phone": "(321) 300-1104",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8171,6 +9164,9 @@
    },
    "company": "ECHO UES, Inc.",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Hillsborough County",
+   "dm": "Jerry Comellas Jr.",
+   "city": "Tampa",
+   "phone": "(888) 778-3246",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8200,6 +9196,9 @@
    },
    "company": "EOLA Power",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Miami-Dade County",
+   "dm": "Eri Lulo",
+   "city": "Miami",
+   "phone": "(800) 399-7414",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8230,6 +9229,9 @@
    },
    "company": "Euro-Wall Systems, LLC",
    "ground": "Manufacturing & Industrial · Sarasota County",
+   "dm": "Toby Bostwick",
+   "city": "North Port",
+   "phone": "(941) 979-5316",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8241,6 +9243,9 @@
    "contact": "phone only",
    "company": "Firehawk Helicopters, Inc.",
    "ground": "Transportation & Logistics · Lake County",
+   "dm": "Chuck Brainerd",
+   "city": "Leesburg",
+   "phone": "(352) 365-9077",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8271,6 +9276,9 @@
    },
    "company": "Fort Walton Machining, Inc.",
    "ground": "Manufacturing & Industrial · Okaloosa County",
+   "dm": "Tim McDonald",
+   "city": "Fort Walton Beach",
+   "phone": "(850) 244-9095",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8301,6 +9309,9 @@
    },
    "company": "Fox Equipment, LLC",
    "ground": "Manufacturing & Industrial · Clay County",
+   "dm": "Eric Fox",
+   "city": "Green Cove Springs",
+   "phone": "(904) 531-3150",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8331,6 +9342,9 @@
    },
    "company": "Golden Boat Lifts",
    "ground": "Manufacturing & Industrial · Lee County",
+   "dm": "Bill Golden",
+   "city": "Fort Myers",
+   "phone": "(239) 337-4141",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8361,6 +9375,9 @@
    },
    "company": "Innovative Technologies By Design, Inc.",
    "ground": "Food & Beverage Processing · Brevard County",
+   "dm": "Jason Mobley",
+   "city": "Melbourne",
+   "phone": "(321) 676-3194",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8391,6 +9408,9 @@
    },
    "company": "Jeff's Bagel Run",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Orange County",
+   "dm": "Jeff Perera",
+   "city": "Orlando",
+   "phone": "(407) 717-8689",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8421,6 +9441,9 @@
    },
    "company": "Kira Labs, Inc.",
    "ground": "Manufacturing & Industrial · Broward County",
+   "dm": "David H. Rosen",
+   "city": "Pompano Beach",
+   "phone": "(954) 978-4549",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8432,6 +9455,9 @@
    "contact": "phone only",
    "company": "Lenkbar, LLC",
    "ground": "Manufacturing & Industrial · Collier County",
+   "dm": "Erik Papenfuss",
+   "city": "Naples",
+   "phone": "(239) 732-5915",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8462,6 +9488,9 @@
    },
    "company": "LT Plumbing, LLC",
    "ground": "Construction & Specialty Trades · Manatee County",
+   "dm": "Alex E. Wehner",
+   "city": "Palmetto",
+   "phone": "(941) 729-1111",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8473,6 +9502,9 @@
    "contact": "phone only",
    "company": "Met-Con, Inc.",
    "ground": "Construction & Specialty Trades · Brevard County",
+   "dm": "Dennis Dammann",
+   "city": "Cocoa",
+   "phone": "(321) 632-4880",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8503,6 +9535,9 @@
    },
    "company": "Motorworks Brewing",
    "ground": "Food & Beverage Processing · Manatee County",
+   "dm": "Denise Tschida",
+   "city": "Bradenton",
+   "phone": "(941) 567-6218",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8533,6 +9568,9 @@
    },
    "company": "Omega Medical Imaging, LLC",
    "ground": "Manufacturing & Industrial · Seminole County",
+   "dm": "Brian Fleming",
+   "city": "Sanford",
+   "phone": "(407) 323-9400",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8563,6 +9601,9 @@
    },
    "company": "Packaging Alternatives Corporation",
    "ground": "Distribution & Wholesale · Marion County",
+   "dm": "Jim Byrne",
+   "city": "Ocala",
+   "phone": "(352) 867-5050",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8593,6 +9634,9 @@
    },
    "company": "PPi Technologies Group",
    "ground": "Manufacturing & Industrial · Sarasota County",
+   "dm": "Stuart C. Murray",
+   "city": "Sarasota",
+   "phone": "(866) 768-2477",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8623,6 +9667,9 @@
    },
    "company": "Q-PAC",
    "ground": "Manufacturing & Industrial · St. Johns County",
+   "dm": "Matt Kent",
+   "city": "Elkton",
+   "phone": "(904) 863-5300",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8653,6 +9700,9 @@
    },
    "company": "Sarasota Medical Products, Inc.",
    "ground": "Manufacturing & Industrial · Sarasota County",
+   "dm": "Walter Leise III",
+   "city": "Sarasota",
+   "phone": "(941) 377-1451",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8683,6 +9733,9 @@
    },
    "company": "SemiPack Services, Inc.",
    "ground": "Manufacturing & Industrial · Brevard County",
+   "dm": "Mary Bloyd",
+   "city": "Melbourne",
+   "phone": "(321) 327-5930",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8713,6 +9766,9 @@
    },
    "company": "Shark Coatings",
    "ground": "Construction & Specialty Trades · Duval County",
+   "dm": "Jay Mariano and Rick Mariano",
+   "city": "Jacksonville",
+   "phone": "(866) 917-4275",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8743,6 +9799,9 @@
    },
    "company": "Smart Baking Company LLC",
    "ground": "Food & Beverage Processing · Seminole County",
+   "dm": "Harvey Heuvel",
+   "city": "Sanford",
+   "phone": "(407) 993-6300",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8773,6 +9832,9 @@
    },
    "company": "Solar Stik, Inc.",
    "ground": "Manufacturing & Industrial · St. Johns County",
+   "dm": "Brian Bosley",
+   "city": "Saint Augustine",
+   "phone": "(800) 793-4364",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8784,6 +9846,9 @@
    "contact": "phone only",
    "company": "Structural Composites, Inc.",
    "ground": "Manufacturing & Industrial · Brevard County",
+   "dm": "Ronnal P. Reichard",
+   "city": "Melbourne",
+   "phone": "(321) 951-9464",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8808,6 +9873,9 @@
    },
    "company": "Sus Hi LLC",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Orange County",
+   "dm": "Robert Ly",
+   "city": "Orlando",
+   "phone": "(407) 826-1682",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8832,6 +9900,9 @@
    },
    "company": "Tampa Tank Inc. – Florida Structural Steel",
    "ground": "Manufacturing & Industrial · Hillsborough County",
+   "dm": "Corey Yraguen",
+   "city": "Gibsonton",
+   "phone": "(813) 241-4261",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8843,6 +9914,9 @@
    "contact": "phone only",
    "company": "The Collage Companies",
    "ground": "Construction & Specialty Trades · Seminole County",
+   "dm": "Brian A. Walsh",
+   "city": "Lake Mary",
+   "phone": "(407) 829-2257",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8854,6 +9928,9 @@
    "contact": "phone only",
    "company": "The Good Pour",
    "ground": "Multi-Site Retail, Field Operations, & Large Events · Orange County",
+   "dm": "Ray Horal",
+   "city": "Winter Park",
+   "phone": "(321) 426-1211",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8878,6 +9955,9 @@
    },
    "company": "Urban E Recycling Inc.",
    "ground": "Distribution & Wholesale · Hillsborough County",
+   "dm": "Dellinda Rabinowitz",
+   "city": "Tampa",
+   "phone": "(813) 512-6998",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8908,6 +9988,9 @@
    },
    "company": "Vested Metals International, LLC",
    "ground": "Distribution & Wholesale · St. Johns County",
+   "dm": "Viv Helwig",
+   "city": "Saint Augustine",
+   "phone": "(904) 495-7278",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8938,6 +10021,9 @@
    },
    "company": "Waypoint Contracting, Inc.",
    "ground": "Construction & Specialty Trades · Miami-Dade County",
+   "dm": "Katrina Gonzalez",
+   "city": "Miami",
+   "phone": "(786) 608-1406",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8968,6 +10054,9 @@
    },
    "company": "West Coast Medical Resources, LLC",
    "ground": "Distribution & Wholesale · Pinellas County",
+   "dm": "Randy Ware",
+   "city": "Clearwater",
+   "phone": "(727) 392-2800",
    "tier": "A",
    "status": "Unverified"
   },
@@ -8979,6 +10068,9 @@
    "contact": "phone only",
    "company": "World Housing Solution, Inc.",
    "ground": "Manufacturing & Industrial · Seminole County",
+   "dm": "Ron Ben-Zeev",
+   "city": "Longwood",
+   "phone": "(407) 545-3030",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9008,6 +10100,9 @@
    },
    "company": "305 Communications and Events",
    "ground": "Brand, Marketing & Design",
+   "dm": "Jennifer Vargas",
+   "city": "Miami",
+   "phone": "(305) 791-3086",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9037,6 +10132,9 @@
    },
    "company": "3DChimera",
    "ground": "Distribution & Wholesale",
+   "dm": "Alexander Hussain",
+   "city": "Miami",
+   "phone": "(786) 701-0700",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9066,6 +10164,9 @@
    },
    "company": "A+ Cable Runners, Inc.",
    "ground": "Construction & Specialty Trades",
+   "dm": "Bill Burgess",
+   "city": "Palm Harbor",
+   "phone": "(727) 647-0961",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9095,6 +10196,9 @@
    },
    "company": "ADK Consulting & Executive Search",
    "ground": "Executive & Career Transition",
+   "dm": "Douglas Kuelpman",
+   "city": "Jacksonville",
+   "phone": "(904) 536-8102",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9124,6 +10228,9 @@
    },
    "company": "Aero-Flex Corp",
    "ground": "Manufacturing & Industrial",
+   "dm": "Joshua Deakter",
+   "city": "Jupiter",
+   "phone": "(561) 745-2534",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9153,6 +10260,9 @@
    },
    "company": "AFC Transport",
    "ground": "Transportation & Logistics",
+   "dm": "Steven Maly",
+   "city": "Tampa",
+   "phone": "(331) 333-8200",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9182,6 +10292,9 @@
    },
    "company": "Airstream Jets Inc.",
    "ground": "Transportation & Logistics",
+   "dm": "Pete Maestrales",
+   "city": "Boca Raton",
+   "phone": "(561) 826-7056",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9211,6 +10324,9 @@
    },
    "company": "All Things Restored, LLC",
    "ground": "Construction & Specialty Trades",
+   "dm": "Brian Sobolewski",
+   "city": "Jacksonville",
+   "phone": "(904) 423-5663",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9240,6 +10356,9 @@
    },
    "company": "AQUATHIN CORP.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Alfred Lipshultz",
+   "city": "Pompano Beach",
+   "phone": "(954) 781-7777",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9269,6 +10388,9 @@
    },
    "company": "Asphalt Pro, Inc",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jose Arce",
+   "city": "Not listed",
+   "phone": "(904) 437-9134",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9298,6 +10420,9 @@
    },
    "company": "BarProducts.com Inc",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Mark Hastings",
+   "city": "Largo",
+   "phone": "(727) 584-2093",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9327,6 +10452,9 @@
    },
    "company": "Blezoo",
    "ground": "Brand, Marketing & Design",
+   "dm": "Dean Caravelis",
+   "city": "Clermont",
+   "phone": "(407) 841-8844",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9356,6 +10484,9 @@
    },
    "company": "Blu Salmon Studio",
    "ground": "Brand, Marketing & Design",
+   "dm": "Teresa Santos",
+   "city": "Pensacola",
+   "phone": "(833) 794-6258",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9385,6 +10516,9 @@
    },
    "company": "Bold Hispanic Market Consulting",
    "ground": "Brand, Marketing & Design",
+   "dm": "Ana Salazar",
+   "city": "Orlando",
+   "phone": "(407) 453-4322",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9414,6 +10548,9 @@
    },
    "company": "Brand Expand",
    "ground": "Brand, Marketing & Design",
+   "dm": "Seth Hurd",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -9443,6 +10580,9 @@
    },
    "company": "Brick Media",
    "ground": "Brand, Marketing & Design",
+   "dm": "Jake Kurtz",
+   "city": "Tampa",
+   "phone": "(724) 650-2263",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9472,6 +10612,9 @@
    },
    "company": "Canvas Designers®, Inc",
    "ground": "Manufacturing & Industrial",
+   "dm": "Michael Erickson",
+   "city": "West Palm Beach",
+   "phone": "(561) 848-2111",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9501,6 +10644,9 @@
    },
    "company": "Caspian Homes",
    "ground": "Construction & Specialty Trades",
+   "dm": "Ali Derakhshani",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -9530,6 +10676,9 @@
    },
    "company": "CEO Discovery",
    "ground": "Executive & Career Transition",
+   "dm": "Kelly Harris",
+   "city": "West Palm Beach",
+   "phone": "(225) 767-6608",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9559,6 +10708,9 @@
    },
    "company": "Clean Earth Systems, Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Steph Pettit",
+   "city": "Tampa",
+   "phone": "(800) 282-4293",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9588,6 +10740,9 @@
    },
    "company": "CMVA Design + Build",
    "ground": "Construction & Specialty Trades",
+   "dm": "Carlos Almeida",
+   "city": "Hallandale Beach",
+   "phone": "(754) 233-0654",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9617,6 +10772,9 @@
    },
    "company": "Contracting Alliance",
    "ground": "Construction & Specialty Trades",
+   "dm": "Fredy Sanchez",
+   "city": "Orlando",
+   "phone": "(855) 460-7275",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9646,6 +10804,9 @@
    },
    "company": "Cool Breeze Beverages",
    "ground": "Food & Beverage Processing",
+   "dm": "Ryan Butler",
+   "city": "Tampa",
+   "phone": "(813) 635-0000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9675,6 +10836,9 @@
    },
    "company": "Cornerstone Companies of Florida",
    "ground": "Construction & Specialty Trades",
+   "dm": "Scott Bussard",
+   "city": "West Palm Beach",
+   "phone": "(561) 717-0474",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9704,6 +10868,9 @@
    },
    "company": "Corporate Jet Care",
    "ground": "Transportation & Logistics",
+   "dm": "David Sampson",
+   "city": "West Palm Beach",
+   "phone": "(727) 505-2616",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9733,6 +10900,9 @@
    },
    "company": "CRC Transport LLC",
    "ground": "Transportation & Logistics",
+   "dm": "Roman Vulpe",
+   "city": "Pensacola",
+   "phone": "(850) 254-0865",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9762,6 +10932,9 @@
    },
    "company": "Creative Cycles Inc",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Douglas Keim",
+   "city": "Umatilla",
+   "phone": "(352) 322-8926",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9791,6 +10964,9 @@
    },
    "company": "CSG Parts, LLC",
    "ground": "Distribution & Wholesale",
+   "dm": "Margie Cleerdin",
+   "city": "Saint Augustine",
+   "phone": "(561) 293-3731",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9820,6 +10996,9 @@
    },
    "company": "CW Construction, Inc",
    "ground": "Construction & Specialty Trades",
+   "dm": "Cecil Walker",
+   "city": "Longwood",
+   "phone": "(407) 421-0702",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9849,6 +11028,9 @@
    },
    "company": "Data Power Supply",
    "ground": "Manufacturing & Industrial",
+   "dm": "Jimmy Hayes",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -9878,6 +11060,9 @@
    },
    "company": "DeAngelo Marine Exhaust Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Robert Montes",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 763-3005",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9889,6 +11074,9 @@
    "contact": "phone only",
    "company": "Digital Dive Marketing",
    "ground": "Brand, Marketing & Design",
+   "dm": "Irina Jarova",
+   "city": "Miami",
+   "phone": "(646) 694-8580",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9918,6 +11106,9 @@
    },
    "company": "DistroMike Wholesale",
    "ground": "Distribution & Wholesale",
+   "dm": "Michael Hammer",
+   "city": "Clearwater",
+   "phone": "(727) 404-4775",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9947,6 +11138,9 @@
    },
    "company": "Drivania Chauffeurs",
    "ground": "Transportation & Logistics",
+   "dm": "Igor Martret",
+   "city": "Miami",
+   "phone": "(786) 209-1689",
    "tier": "A",
    "status": "Unverified"
   },
@@ -9976,6 +11170,9 @@
    },
    "company": "DULIC LOGISTICS, LLC",
    "ground": "Transportation & Logistics",
+   "dm": "Drazen Dulic",
+   "city": "Jacksonville",
+   "phone": "(904) 594-3034",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10005,6 +11202,9 @@
    },
    "company": "Eden Ads",
    "ground": "Brand, Marketing & Design",
+   "dm": "Adam Sene",
+   "city": "Not listed",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -10034,6 +11234,9 @@
    },
    "company": "Element Service Solutions",
    "ground": "Construction & Specialty Trades",
+   "dm": "Justin Reviczky",
+   "city": "Orlando",
+   "phone": "(407) 744-9122",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10063,6 +11266,9 @@
    },
    "company": "Ethos Equipment",
    "ground": "Manufacturing & Industrial",
+   "dm": "Monte Leona",
+   "city": "Boynton Beach",
+   "phone": "(561) 777-0462",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10092,6 +11298,9 @@
    },
    "company": "EZ Trading Computers",
    "ground": "Distribution & Wholesale",
+   "dm": "Russ Hazelcorn",
+   "city": "Fort Lauderdale",
+   "phone": "(800) 387-5250",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10121,6 +11330,9 @@
    },
    "company": "Fenetex Motorized Screens",
    "ground": "Manufacturing & Industrial",
+   "dm": "Meridith Anzulis",
+   "city": "Jacksonville",
+   "phone": "(800) 336-3839",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10150,6 +11362,9 @@
    },
    "company": "Fitlife Foods",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "David Osterweil",
+   "city": "Tampa",
+   "phone": "(321) 274-1625",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10179,6 +11394,9 @@
    },
    "company": "Florida Mechanical Services",
    "ground": "Construction & Specialty Trades",
+   "dm": "Rick Lott",
+   "city": "Plant City",
+   "phone": "(407) 581-0660",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10208,6 +11426,9 @@
    },
    "company": "Florida Screen & Shutter LLC",
    "ground": "Construction & Specialty Trades",
+   "dm": "Mike Gaume",
+   "city": "Cape Coral",
+   "phone": "(239) 409-0426",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10237,6 +11458,9 @@
    },
    "company": "Forceget Supply Chain Logistics - Powered by AI",
    "ground": "Transportation & Logistics",
+   "dm": "Burak Yolga",
+   "city": "Miami Beach",
+   "phone": "(305) 942-7597",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10266,6 +11490,9 @@
    },
    "company": "Frecuencia Latinoamérica",
    "ground": "Brand, Marketing & Design",
+   "dm": "Ana Yumiseva",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 567-2492",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10295,6 +11522,9 @@
    },
    "company": "Full Throttle Falato Leads",
    "ground": "Sales Organizations",
+   "dm": "Michael Falato",
+   "city": "Clermont",
+   "phone": "(512) 639-3375",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10324,6 +11554,9 @@
    },
    "company": "Gameday Tailgate Experience",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "David Lenter",
+   "city": "Boca Raton",
+   "phone": "(800) 685-7618",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10353,6 +11586,9 @@
    },
    "company": "GeyserSteam",
    "ground": "Manufacturing & Industrial",
+   "dm": "Aaron Seemann",
+   "city": "Miami",
+   "phone": "(888) 439-7370",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10382,6 +11618,9 @@
    },
    "company": "Givr Packaging",
    "ground": "Manufacturing & Industrial",
+   "dm": "Jeremy Bower",
+   "city": "Melbourne",
+   "phone": "(321) 345-6875",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10411,6 +11650,9 @@
    },
    "company": "H&A Farms",
    "ground": "Food & Beverage Processing",
+   "dm": "Michael Hill",
+   "city": "Mount Dora",
+   "phone": "(352) 729-9210",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10440,6 +11682,9 @@
    },
    "company": "Hammer Roofing, Inc.",
    "ground": "Construction & Specialty Trades",
+   "dm": "Brandon Villneauve",
+   "city": "Naples",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -10469,6 +11714,9 @@
    },
    "company": "Hearth & Soul",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Susie Busch-Transou",
+   "city": "Tallahassee",
+   "phone": "(904) 267-7685",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10498,6 +11746,9 @@
    },
    "company": "Hire With Jarvis",
    "ground": "Executive & Career Transition",
+   "dm": "Kevin Jarvis",
+   "city": "Miami Beach",
+   "phone": "(646) 585-1212",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10527,6 +11778,9 @@
    },
    "company": "Hook Alliance",
    "ground": "Executive & Career Transition",
+   "dm": "Michael Laufer",
+   "city": "Fort Lauderdale",
+   "phone": "(201) 605-6714",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10538,6 +11792,9 @@
    "contact": "phone only",
    "company": "Ice Cream Mix Italia",
    "ground": "Food & Beverage Processing",
+   "dm": "Domenico D'Addio",
+   "city": "Miami",
+   "phone": "(561) 427-3166",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10567,6 +11824,9 @@
    },
    "company": "Idea Circle Productions",
    "ground": "Brand, Marketing & Design",
+   "dm": "Brandon Wendt",
+   "city": "Clermont",
+   "phone": "(218) 333-8800",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10596,6 +11856,9 @@
    },
    "company": "Imageneer Consulting, LLC",
    "ground": "Brand, Marketing & Design",
+   "dm": "Paula Limena",
+   "city": "Delray Beach",
+   "phone": "(786) 332-1306",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10625,6 +11888,9 @@
    },
    "company": "InovInox USA",
    "ground": "Manufacturing & Industrial",
+   "dm": "Michele I",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -10654,6 +11920,9 @@
    },
    "company": "Interbrands USA LLC",
    "ground": "Distribution & Wholesale",
+   "dm": "Nick Thilen",
+   "city": "Fort Lauderdale",
+   "phone": "(786) 271-1550",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10683,6 +11952,9 @@
    },
    "company": "Invis-a-Beam LLC",
    "ground": "Manufacturing & Industrial",
+   "dm": "Paul Weiner",
+   "city": "Naples",
+   "phone": "(239) 244-8885",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10712,6 +11984,9 @@
    },
    "company": "Kaizen Jets",
    "ground": "Transportation & Logistics",
+   "dm": "David Quiroga",
+   "city": "Tampa",
+   "phone": "(954) 737-0417",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10741,6 +12016,9 @@
    },
    "company": "Kalos Services, Inc.",
    "ground": "Construction & Specialty Trades",
+   "dm": "Robert Orr",
+   "city": "Eustis",
+   "phone": "(352) 243-7099",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10770,6 +12048,9 @@
    },
    "company": "Kitchen Crafted",
    "ground": "Food & Beverage Processing",
+   "dm": "Niroo Kamdar",
+   "city": "Clermont",
+   "phone": "(407) 833-0434",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10799,6 +12080,9 @@
    },
    "company": "La Belle Perfume Distributors",
    "ground": "Distribution & Wholesale",
+   "dm": "Percy Desme",
+   "city": "Miami",
+   "phone": "(305) 633-1946",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10828,6 +12112,9 @@
    },
    "company": "Latin America Executive Search Consultants",
    "ground": "Executive & Career Transition",
+   "dm": "Jean Callahan",
+   "city": "Miami",
+   "phone": "(305) 728-5115",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10857,6 +12144,9 @@
    },
    "company": "Limo Miami",
    "ground": "Transportation & Logistics",
+   "dm": "Oz Akgun",
+   "city": "Miami",
+   "phone": "(305) 878-1720",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10886,6 +12176,9 @@
    },
    "company": "LiveTrends Design Group",
    "ground": "Distribution & Wholesale",
+   "dm": "Bisser Georgiev",
+   "city": "Clermont",
+   "phone": "(407) 814-4907",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10915,6 +12208,9 @@
    },
    "company": "London Bay",
    "ground": "Construction & Specialty Trades",
+   "dm": "Gemma Wilson",
+   "city": "Naples",
+   "phone": "(239) 592-1400",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10944,6 +12240,9 @@
    },
    "company": "Marketing Direction: Outsourced Marketing Experts",
    "ground": "Brand, Marketing & Design",
+   "dm": "Christy Vogel",
+   "city": "Saint Petersburg",
+   "phone": "(888) 417-9444",
    "tier": "A",
    "status": "Unverified"
   },
@@ -10973,6 +12272,9 @@
    },
    "company": "Master Foods Lab",
    "ground": "Food & Beverage Processing",
+   "dm": "Michael Alfaro",
+   "city": "Miami",
+   "phone": "(305) 878-5601",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11002,6 +12304,9 @@
    },
    "company": "McKenna Marketing Solutions",
    "ground": "Brand, Marketing & Design",
+   "dm": "Casey Luff",
+   "city": "Not listed",
+   "phone": "(727) 460-0133",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11031,6 +12336,9 @@
    },
    "company": "Merraine Group",
    "ground": "Executive & Career Transition",
+   "dm": "David Gantshar",
+   "city": "Stuart",
+   "phone": "(845) 290-1900",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11060,6 +12368,9 @@
    },
    "company": "Modus Builders",
    "ground": "Construction & Specialty Trades",
+   "dm": "RJ Diaz",
+   "city": "Sarasota",
+   "phone": "(941) 677-2219",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11089,6 +12400,9 @@
    },
    "company": "Monarch Sign Factory",
    "ground": "Manufacturing & Industrial",
+   "dm": "Mike Bladorn",
+   "city": "Port Charlotte",
+   "phone": "(941) 627-0014",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11118,6 +12432,9 @@
    },
    "company": "müv | Moving & Storage",
    "ground": "Transportation & Logistics",
+   "dm": "Newman",
+   "city": "Tampa",
+   "phone": "(877) 456-4216",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11147,6 +12464,9 @@
    },
    "company": "Nations Bus Sales",
    "ground": "Distribution & Wholesale",
+   "dm": "Chip Osborne",
+   "city": "Saint Augustine",
+   "phone": "(310) 216-6350",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11176,6 +12496,9 @@
    },
    "company": "Nutrex Research, Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Jens Ingenohl",
+   "city": "Clermont",
+   "phone": "(888) 368-8739",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11205,6 +12528,9 @@
    },
    "company": "OfficeFurniture4Sale",
    "ground": "Distribution & Wholesale",
+   "dm": "George Dargham",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 889-3364",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11234,6 +12560,9 @@
    },
    "company": "PadPath Builders",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jordan Vichot",
+   "city": "Hollywood",
+   "phone": "(844) 723-7284",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11263,6 +12592,9 @@
    },
    "company": "PAINT CORPS - National Commercial Painting",
    "ground": "Construction & Specialty Trades",
+   "dm": "Burgess Perry",
+   "city": "Not listed",
+   "phone": "(813) 520-6096",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11292,6 +12624,9 @@
    },
    "company": "PartsBase Inc.",
    "ground": "Distribution & Wholesale",
+   "dm": "Robert Hammond",
+   "city": "Boca Raton",
+   "phone": "(561) 953-0700",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11321,6 +12656,9 @@
    },
    "company": "Patriot Power Company",
    "ground": "Construction & Specialty Trades",
+   "dm": "Michael Lokey",
+   "city": "West Palm Beach",
+   "phone": "(727) 382-4093",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11350,6 +12688,9 @@
    },
    "company": "PeopleSoft Career",
    "ground": "Executive & Career Transition",
+   "dm": "Derek Tomei",
+   "city": "The Villages",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11379,6 +12720,9 @@
    },
    "company": "Permagard",
    "ground": "Manufacturing & Industrial",
+   "dm": "Luc Dargence",
+   "city": "Miami",
+   "phone": "(305) 662-5070",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11408,6 +12752,9 @@
    },
    "company": "Peskind Executive Search",
    "ground": "Executive & Career Transition",
+   "dm": "Rob Peskind",
+   "city": "Boca Raton",
+   "phone": "(561) 826-7328",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11437,6 +12784,9 @@
    },
    "company": "Physician Leadership Career Network",
    "ground": "Executive & Career Transition",
+   "dm": "Kurt Scott",
+   "city": "Homosassa Springs",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11466,6 +12816,9 @@
    },
    "company": "PIXOTINE PRODUCTS, INC.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Evan Grossman",
+   "city": "Jupiter",
+   "phone": "(855) 474-9684",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11495,6 +12848,9 @@
    },
    "company": "PLS Aviation",
    "ground": "Transportation & Logistics",
+   "dm": "Jim Pyne",
+   "city": "Not listed",
+   "phone": "(216) 333-5444",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11524,6 +12880,9 @@
    },
    "company": "Real Traffic Productions",
    "ground": "Brand, Marketing & Design",
+   "dm": "Robert Edwards",
+   "city": "Bradenton",
+   "phone": "(941) 744-2500",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11553,6 +12912,9 @@
    },
    "company": "Retail Live!",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Stacey Mooney",
+   "city": "Bradenton",
+   "phone": "(512) 230-4532",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11582,6 +12944,9 @@
    },
    "company": "RK Pigments",
    "ground": "Manufacturing & Industrial",
+   "dm": "Keyur Gohel",
+   "city": "Orlando",
+   "phone": "(352) 219-3091",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11611,6 +12976,9 @@
    },
    "company": "S3 Marketing Solutions LLC",
    "ground": "Brand, Marketing & Design",
+   "dm": "Sabrina Hart",
+   "city": "Coral Springs",
+   "phone": "(954) 317-9747",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11640,6 +13008,9 @@
    },
    "company": "SALT Chamber, LLC",
    "ground": "Manufacturing & Industrial",
+   "dm": "Leo Tonkin",
+   "city": "Boca Raton",
+   "phone": "(855) 588-7258",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11669,6 +13040,9 @@
    },
    "company": "SAS Sales and Marketing",
    "ground": "Sales Organizations",
+   "dm": "Andy Stallone",
+   "city": "Boca Raton",
+   "phone": "(561) 350-6397",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11698,6 +13072,9 @@
    },
    "company": "Silver Lining Inflight Catering",
    "ground": "Food & Beverage Processing",
+   "dm": "Mike Linder",
+   "city": "Pompano Beach",
+   "phone": "(888) 917-1020",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11727,6 +13104,9 @@
    },
    "company": "SkyHop Global LLC",
    "ground": "Transportation & Logistics",
+   "dm": "Kristine Scotto",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 314-0940",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11756,6 +13136,9 @@
    },
    "company": "Smart Glass Group",
    "ground": "Manufacturing & Industrial",
+   "dm": "Anton Yerkeyev",
+   "city": "Pompano Beach",
+   "phone": "(833) 333-8556",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11785,6 +13168,9 @@
    },
    "company": "Solaria Solar and Roofing",
    "ground": "Construction & Specialty Trades",
+   "dm": "Thiago Macedo",
+   "city": "Orlando",
+   "phone": "(321) 234-9000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11814,6 +13200,9 @@
    },
    "company": "Solcium Solar",
    "ground": "Construction & Specialty Trades",
+   "dm": "Michelle Solano",
+   "city": "Sanford",
+   "phone": "(662) 765-2486",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11843,6 +13232,9 @@
    },
    "company": "SPS Worldwide, LLC.",
    "ground": "Distribution & Wholesale",
+   "dm": "Ameen Nassiri",
+   "city": "Fort Lauderdale",
+   "phone": "(212) 268-2908",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11872,6 +13264,9 @@
    },
    "company": "SquadMakers",
    "ground": "Executive & Career Transition",
+   "dm": "Rafael Cazorla",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -11901,6 +13296,9 @@
    },
    "company": "Strategic Builds, LLC",
    "ground": "Construction & Specialty Trades",
+   "dm": "Mark Mantione",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 203-4299",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11930,6 +13328,9 @@
    },
    "company": "Sunshine Digital Design",
    "ground": "Brand, Marketing & Design",
+   "dm": "Malloy Tinhomme",
+   "city": "Jacksonville",
+   "phone": "(904) 882-6707",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11959,6 +13360,9 @@
    },
    "company": "SupplyCaddy",
    "ground": "Distribution & Wholesale",
+   "dm": "Zachary Stein",
+   "city": "Miami Beach",
+   "phone": "(833) 786-2533",
    "tier": "A",
    "status": "Unverified"
   },
@@ -11988,6 +13392,9 @@
    },
    "company": "TAG Digital Marketing",
    "ground": "Brand, Marketing & Design",
+   "dm": "Bill Konstand",
+   "city": "Windermere",
+   "phone": "(407) 398-6629",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12017,6 +13424,9 @@
    },
    "company": "Ten Golden Rules",
    "ground": "Brand, Marketing & Design",
+   "dm": "Jay Berkowitz",
+   "city": "Boca Raton",
+   "phone": "(561) 620-9121",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12046,6 +13456,9 @@
    },
    "company": "Terra Fresh Foods",
    "ground": "Food & Beverage Processing",
+   "dm": "Maria Gutierrez",
+   "city": "Miami",
+   "phone": "(305) 363-2112",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12075,6 +13488,9 @@
    "contact": "phone only",
    "company": "The Bales Company",
    "ground": "Executive & Career Transition",
+   "dm": "Sally Bales",
+   "city": "Jacksonville",
+   "phone": "(904) 398-9080",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12104,6 +13520,9 @@
    },
    "company": "The Wellington Agency",
    "ground": "Executive & Career Transition",
+   "dm": "April Berube",
+   "city": "Palm Beach",
+   "phone": "(561) 713-2663",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12133,6 +13552,9 @@
    },
    "company": "Total Filtration USA LLC",
    "ground": "Manufacturing & Industrial",
+   "dm": "Mark Hyde",
+   "city": "Winter Garden",
+   "phone": "(407) 842-0818",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12163,6 +13585,9 @@
    },
    "company": "tru Level Design & Construction LLC",
    "ground": "Construction & Specialty Trades",
+   "dm": "Tracy Donovan",
+   "city": "Not listed",
+   "phone": "(727) 596-0408",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12192,6 +13617,9 @@
    },
    "company": "Tubos Vent Pipe Extensions",
    "ground": "Manufacturing & Industrial",
+   "dm": "Kevin Morris",
+   "city": "Largo",
+   "phone": "(727) 504-0633",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12221,6 +13649,9 @@
    },
    "company": "U.S. Pave™",
    "ground": "Construction & Specialty Trades",
+   "dm": "Nick Small",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 210-7481",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12250,6 +13681,9 @@
    },
    "company": "Uncle Matt's Organic",
    "ground": "Food & Beverage Processing",
+   "dm": "Matt McLean",
+   "city": "Clermont",
+   "phone": "(352) 394-8737",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12279,6 +13713,9 @@
    },
    "company": "United Routes LLC",
    "ground": "Transportation & Logistics",
+   "dm": "Kasey Bistritz",
+   "city": "Hollywood",
+   "phone": "(866) 352-8180",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12308,6 +13745,9 @@
    },
    "company": "UpMyInfluence.com",
    "ground": "Brand, Marketing & Design",
+   "dm": "Josh Elledge",
+   "city": "Orlando",
+   "phone": "(321) 209-5999",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12337,6 +13777,9 @@
    },
    "company": "URtech Manufacturing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Greg Gehl",
+   "city": "Fort Lauderdale",
+   "phone": "(905) 667-2310",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12366,6 +13809,9 @@
    },
    "company": "VeriChem, Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Jay Letendre",
+   "city": "Bradenton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -12395,6 +13841,9 @@
    },
    "company": "VertiMax",
    "ground": "Manufacturing & Industrial",
+   "dm": "Michael Wehrell",
+   "city": "Tampa",
+   "phone": "(800) 699-5867",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12424,6 +13873,9 @@
    },
    "company": "Vida Jets",
    "ground": "Transportation & Logistics",
+   "dm": "Camilo Beltran",
+   "city": "Boca Raton",
+   "phone": "(561) 288-8558",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12458,6 +13910,9 @@
    },
    "company": "4Life Grains - Organic Superfoods",
    "ground": "Craft food and beverage",
+   "dm": "Paulo Folster",
+   "city": "Clermont",
+   "phone": "(610) 543-4573",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12487,6 +13942,9 @@
    },
    "company": "Altrua Global Solutions",
    "ground": "Adjacent businesses",
+   "dm": "Melode Smelko",
+   "city": "Tallahassee",
+   "phone": "(800) 443-6939",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12516,6 +13974,9 @@
    },
    "company": "Analyzer Repair Inc.",
    "ground": "Adjacent businesses",
+   "dm": "Clay Carroll",
+   "city": "Cocoa",
+   "phone": "(888) 814-3508",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12545,6 +14006,9 @@
    },
    "company": "Anna Zuckerman",
    "ground": "Consumer product brands",
+   "dm": "Anna Zuckerman",
+   "city": "Boca Raton",
+   "phone": "(855) 617-8999",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12574,6 +14038,9 @@
    },
    "company": "Aplós",
    "ground": "Craft food and beverage",
+   "dm": "David Fudge",
+   "city": "Miami",
+   "phone": "(833) 442-7567",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12603,6 +14070,9 @@
    },
    "company": "AWOL Vision",
    "ground": "Consumer product brands",
+   "dm": "Andy Zhao",
+   "city": "Delray Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -12632,6 +14102,9 @@
    },
    "company": "Beauty For Real",
    "ground": "Consumer product brands",
+   "dm": "Leslie Munsell",
+   "city": "Miami Beach",
+   "phone": "(877) 884-9222",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12661,6 +14134,9 @@
    },
    "company": "Bezels For Watches",
    "ground": "Consumer product brands",
+   "dm": "Lia Mariotto",
+   "city": "Miami",
+   "phone": "(305) 379-2801",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12690,6 +14166,9 @@
    },
    "company": "Blue Compass RV",
    "ground": "Size uncertain",
+   "dm": "Jon Ferrando",
+   "city": "Fort Lauderdale",
+   "phone": "(260) 244-3414",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12719,6 +14198,9 @@
    },
    "company": "Carmela Coffee Company",
    "ground": "Craft food and beverage",
+   "dm": "Rafael Baretta",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 906-5155",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12748,6 +14230,9 @@
    },
    "company": "Casa Blui",
    "ground": "Consumer product brands",
+   "dm": "Andrei Newman",
+   "city": "Miami",
+   "phone": "(786) 952-7690",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12777,6 +14262,9 @@
    },
    "company": "Clean Machine®",
    "ground": "Adjacent businesses",
+   "dm": "Geoff Palmer",
+   "city": "Pompano Beach",
+   "phone": "(855) 293-5772",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12806,6 +14294,9 @@
    },
    "company": "Code 4 Fire Watch & Security Services",
    "ground": "Adjacent businesses",
+   "dm": "Homero Salce",
+   "city": "Ormond Beach",
+   "phone": "(386) 260-0692",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12835,6 +14326,9 @@
    },
    "company": "Eagle Labs, Inc.",
    "ground": "Medical and health product makers",
+   "dm": "Gary Dambach",
+   "city": "Saint Petersburg",
+   "phone": "(727) 548-1816",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12864,6 +14358,9 @@
    },
    "company": "EVA-DRY",
    "ground": "Adjacent businesses",
+   "dm": "Jim Wetzel",
+   "city": "Tampa",
+   "phone": "(877) 382-3790",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12893,6 +14390,9 @@
    },
    "company": "Excite Medical",
    "ground": "Medical and health product makers",
+   "dm": "Saleem Musallam",
+   "city": "Tampa",
+   "phone": "(813) 210-1000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12922,6 +14422,9 @@
    },
    "company": "Fungible Chocolates",
    "ground": "Craft food and beverage",
+   "dm": "Maria Garces",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -12951,6 +14454,9 @@
    },
    "company": "Further Food",
    "ground": "Craft food and beverage",
+   "dm": "Lillian Zhao",
+   "city": "Miami Beach",
+   "phone": "(917) 420-3936",
    "tier": "A",
    "status": "Unverified"
   },
@@ -12980,6 +14486,9 @@
    },
    "company": "GoGig",
    "ground": "Adjacent businesses",
+   "dm": "Chris Hodges",
+   "city": "Delray Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -13009,6 +14518,9 @@
    },
    "company": "GOJA",
    "ground": "Consumer product brands",
+   "dm": "Walter Gonzalez",
+   "city": "Miami",
+   "phone": "(305) 406-9760",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13038,6 +14550,9 @@
    },
    "company": "Haven Coffee Roasters",
    "ground": "Craft food and beverage",
+   "dm": "Jon Lane",
+   "city": "Lakeland",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -13067,6 +14582,9 @@
    },
    "company": "Hey Honey Skin Care",
    "ground": "Consumer product brands",
+   "dm": "Katerina Larden",
+   "city": "Sarasota",
+   "phone": "(720) 401-3357",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13096,6 +14614,9 @@
    },
    "company": "KIFFIK Biomedical, Inc.",
    "ground": "Medical and health product makers",
+   "dm": "George Cagna",
+   "city": "Miami",
+   "phone": "(516) 246-4000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13125,6 +14646,9 @@
    },
    "company": "Kimera Labs Inc",
    "ground": "Medical and health product makers",
+   "dm": "Duncan Ross",
+   "city": "Miami",
+   "phone": "(305) 454-7836",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13154,6 +14678,9 @@
    },
    "company": "Kreyol Essence",
    "ground": "Consumer product brands",
+   "dm": "Yve-Car Momperousse",
+   "city": "Fort Lauderdale",
+   "phone": "(786) 453-8287",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13182,6 +14709,9 @@
    },
    "company": "Lavior Pharma Inc",
    "ground": "Medical and health product makers",
+   "dm": "Gilad Savion",
+   "city": "Miami",
+   "phone": "(305) 627-3680",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13211,6 +14741,9 @@
    },
    "company": "Liberty In a Can™",
    "ground": "Craft food and beverage",
+   "dm": "Parker Jackson",
+   "city": "Delray Beach",
+   "phone": "(561) 465-9568",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13240,6 +14773,9 @@
    },
    "company": "Liveforce",
    "ground": "Adjacent businesses",
+   "dm": "Salman Lakhani",
+   "city": "West Palm Beach",
+   "phone": "(800) 919-7739",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13269,6 +14805,9 @@
    },
    "company": "Lug",
    "ground": "Consumer product brands",
+   "dm": "Jason Richter",
+   "city": "Orlando",
+   "phone": "(855) 584-5433",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13298,6 +14837,9 @@
    },
    "company": "MagicLog",
    "ground": "Adjacent businesses",
+   "dm": "Carlos Salazar",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -13327,6 +14869,9 @@
    },
    "company": "MIANSAI",
    "ground": "Consumer product brands",
+   "dm": "Michael Saiger",
+   "city": "Miami",
+   "phone": "(914) 906-9629",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13356,6 +14901,9 @@
    },
    "company": "Milena International Inc",
    "ground": "Adjacent businesses",
+   "dm": "Raoul Thomas",
+   "city": "Tampa",
+   "phone": "(813) 400-3408",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13385,6 +14933,9 @@
    },
    "company": "Moonglow",
    "ground": "Consumer product brands",
+   "dm": "Julien Plouffe",
+   "city": "Miami",
+   "phone": "(888) 707-9083",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13414,6 +14965,9 @@
    },
    "company": "My Family's Seasonings",
    "ground": "Craft food and beverage",
+   "dm": "Christine Quinn",
+   "city": "Not listed",
+   "phone": "(863) 698-7968",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13443,6 +14997,9 @@
    },
    "company": "MYOLYN",
    "ground": "Medical and health product makers",
+   "dm": "Alan Hamlet",
+   "city": "Gainesville",
+   "phone": "(352) 204-9066",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13472,6 +15029,9 @@
    },
    "company": "NativePath",
    "ground": "Medical and health product makers",
+   "dm": "Chris Clark",
+   "city": "Miami",
+   "phone": "(800) 819-2993",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13501,6 +15061,9 @@
    },
    "company": "No Sleep Beverage",
    "ground": "Craft food and beverage",
+   "dm": "Nicholas Papanicolaou",
+   "city": "West Palm Beach",
+   "phone": "(917) 740-4893",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13530,6 +15093,9 @@
    },
    "company": "Nopetro Energy",
    "ground": "Size uncertain",
+   "dm": "Jorge Herrera",
+   "city": "Miami",
+   "phone": "(850) 224-4516",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13559,6 +15125,9 @@
    },
    "company": "Panty Promise",
    "ground": "Consumer product brands",
+   "dm": "Jessica Krupa",
+   "city": "West Palm Beach",
+   "phone": "(732) 644-0059",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13588,6 +15157,9 @@
    },
    "company": "Perry Teri Toys LLC",
    "ground": "Consumer product brands",
+   "dm": "Perry Dotcom",
+   "city": "Fort Lauderdale",
+   "phone": "(920) 543-5055",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13617,6 +15189,9 @@
    },
    "company": "Power Up Nursing",
    "ground": "Adjacent businesses",
+   "dm": "Tanya Abreu",
+   "city": "Lake Worth",
+   "phone": "(561) 358-5230",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13646,6 +15221,9 @@
    },
    "company": "Quickload Inc.",
    "ground": "Adjacent businesses",
+   "dm": "Ozan Baran",
+   "city": "Miami",
+   "phone": "(305) 827-0001",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13675,6 +15253,9 @@
    },
    "company": "Reward Cups",
    "ground": "Consumer product brands",
+   "dm": "John McCrory",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 361-4665",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13704,6 +15285,9 @@
    },
    "company": "Rho Nutrition",
    "ground": "Craft food and beverage",
+   "dm": "Ryan Bishop",
+   "city": "Miami",
+   "phone": "(754) 231-3542",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13733,6 +15317,9 @@
    },
    "company": "Salt Strong",
    "ground": "Consumer product brands",
+   "dm": "Joe Simonds",
+   "city": "Winter Haven",
+   "phone": "(855) 888-6494",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13762,6 +15349,9 @@
    },
    "company": "SOS Safety International Inc",
    "ground": "Adjacent businesses",
+   "dm": "Carmen Aovida",
+   "city": "Boca Raton",
+   "phone": "(561) 237-4247",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13791,6 +15381,9 @@
    },
    "company": "Southeast OrthoMed",
    "ground": "Medical and health product makers",
+   "dm": "Mehdi Lotfi",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 903-8292",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13820,6 +15413,9 @@
    },
    "company": "Sunbelt Kava Co",
    "ground": "Craft food and beverage",
+   "dm": "Luke Lockart",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 404-0186",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13849,6 +15445,9 @@
    },
    "company": "Talon Simulations",
    "ground": "Adjacent businesses",
+   "dm": "Brandon Naids",
+   "city": "Orlando",
+   "phone": "(407) 440-1356",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13878,6 +15477,9 @@
    },
    "company": "THEIA JOBS",
    "ground": "Adjacent businesses",
+   "dm": "Luis Luciani",
+   "city": "Fort Lauderdale",
+   "phone": "(786) 646-0609",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13907,6 +15509,9 @@
    },
    "company": "TLF Apparel",
    "ground": "Consumer product brands",
+   "dm": "Chris Ferguson",
+   "city": "North Miami Beach",
+   "phone": "(855) 244-8880",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13936,6 +15541,9 @@
    },
    "company": "Tropical Sky Orthotics and Prosthetics",
    "ground": "Medical and health product makers",
+   "dm": "Terry Newmyer",
+   "city": "Maitland",
+   "phone": "(844) 759-5462",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13965,6 +15573,9 @@
    },
    "company": "TRUBAR INC",
    "ground": "Craft food and beverage",
+   "dm": "Erica Groussman",
+   "city": "Miami Beach",
+   "phone": "(303) 835-7400",
    "tier": "A",
    "status": "Unverified"
   },
@@ -13994,6 +15605,9 @@
    },
    "company": "Truly Clear",
    "ground": "Consumer product brands",
+   "dm": "Richard Davidson",
+   "city": "Boca Raton",
+   "phone": "(561) 866-6250",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14023,6 +15637,9 @@
    },
    "company": "US Medical Innovations and Solutions Inc",
    "ground": "Medical and health product makers",
+   "dm": "Juan Fajardo",
+   "city": "Hollywood",
+   "phone": "(305) 772-3806",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14052,6 +15669,9 @@
    },
    "company": "Von Payne Spirits, LLC",
    "ground": "Craft food and beverage",
+   "dm": "Steven Allen",
+   "city": "Clearwater",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14081,6 +15701,9 @@
    },
    "company": "Wheelzy",
    "ground": "Adjacent businesses",
+   "dm": "Iyad Muhanna",
+   "city": "Clermont",
+   "phone": "(855) 294-0940",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14110,6 +15733,9 @@
    },
    "company": "Woxer",
    "ground": "Consumer product brands",
+   "dm": "Alexandra Fuente",
+   "city": "Miami",
+   "phone": "(786) 554-8516",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14139,6 +15765,9 @@
    },
    "company": "4LegalLeads.com - Web Leads and Live Calls",
    "ground": "Sales Organizations",
+   "dm": "Vince Wingerter",
+   "city": "Melbourne",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14168,6 +15797,9 @@
    },
    "company": "A6 Security",
    "ground": "Adjacent businesses",
+   "dm": "Chris Anderson",
+   "city": "Miami",
+   "phone": "(215) 907-8566",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14197,6 +15829,9 @@
    },
    "company": "Ad Blaze Media LLC",
    "ground": "Sales Organizations",
+   "dm": "Alex Suarez",
+   "city": "Boca Raton",
+   "phone": "(561) 305-6096",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14226,6 +15861,9 @@
    },
    "company": "Agriventus",
    "ground": "Distribution & Wholesale",
+   "dm": "Marcus Conrad",
+   "city": "Tampa",
+   "phone": "(813) 540-6644",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14255,6 +15893,9 @@
    },
    "company": "Archer First Response Systems",
    "ground": "Transportation & Logistics",
+   "dm": "Gordon Folkes",
+   "city": "Sarasota",
+   "phone": "(407) 451-9464",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14284,6 +15925,9 @@
    },
    "company": "Big Mama's Foods",
    "ground": "Food & Beverage Processing",
+   "dm": "Ethan Shapiro",
+   "city": "Miami",
+   "phone": "(305) 523-9495",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14313,6 +15957,9 @@
    },
    "company": "Black Professionals Network",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Kenasha Paul",
+   "city": "Miami",
+   "phone": "(786) 460-0505",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14342,6 +15989,9 @@
    },
    "company": "BreezyRecruit™",
    "ground": "Executive & Career Transition",
+   "dm": "Awais Afzal",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14371,6 +16021,9 @@
    },
    "company": "C & C Contracting of Palm Beach",
    "ground": "Construction & Specialty Trades",
+   "dm": "Rick Craven",
+   "city": "Fort Myers",
+   "phone": "(904) 545-8311",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14400,6 +16053,9 @@
    },
    "company": "COURSE RECORD",
    "ground": "Food & Beverage Processing",
+   "dm": "Luc Bohunicky",
+   "city": "West Palm Beach",
+   "phone": "(833) 922-2900",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14429,6 +16085,9 @@
    },
    "company": "Craft Impact: A Growth Marketing Agency for RIAs",
    "ground": "Sales Organizations",
+   "dm": "Stephen Beach",
+   "city": "Saint Petersburg",
+   "phone": "(813) 551-0086",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14458,6 +16117,9 @@
    },
    "company": "Craize Snacks",
    "ground": "Food & Beverage Processing",
+   "dm": "Leo Cotter",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 456-6169",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14487,6 +16149,9 @@
    },
    "company": "Cummins Performance Group",
    "ground": "Sales Organizations",
+   "dm": "Mitch Cummins",
+   "city": "Miami",
+   "phone": "(855) 777-7433",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14516,6 +16181,9 @@
    },
    "company": "Dalama Protection LLC",
    "ground": "Adjacent businesses",
+   "dm": "Osvaldo Dalama",
+   "city": "Hollywood",
+   "phone": "(954) 671-5500",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14545,6 +16213,9 @@
    },
    "company": "DASH Aero",
    "ground": "Transportation & Logistics",
+   "dm": "David Allen",
+   "city": "Orlando",
+   "phone": "(317) 439-5000",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14574,6 +16245,9 @@
    },
    "company": "Daybreak Response",
    "ground": "Construction & Specialty Trades",
+   "dm": "Robert Windschauer",
+   "city": "Clearwater",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14603,6 +16277,9 @@
    },
    "company": "Delta Construction Partners, Inc.",
    "ground": "Executive & Career Transition",
+   "dm": "Bob Magnan",
+   "city": "",
+   "phone": "(727) 822-2048",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14632,6 +16309,9 @@
    },
    "company": "Distributed Energy Infrastructure",
    "ground": "Construction & Specialty Trades",
+   "dm": "Sean Harrington",
+   "city": "Stuart",
+   "phone": "(872) 870-1302",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14661,6 +16341,9 @@
    },
    "company": "Dress The Population",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Adam Schoenbaum",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14690,6 +16373,9 @@
    },
    "company": "Encore Marketing, LLC",
    "ground": "Sales Organizations",
+   "dm": "Sam Ryan",
+   "city": "Gainesville",
+   "phone": "(352) 234-6556",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14719,6 +16405,9 @@
    },
    "company": "Ensurity",
    "ground": "Adjacent businesses",
+   "dm": "Ryan Harris",
+   "city": "West Palm Beach",
+   "phone": "(561) 421-8484",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14748,6 +16437,9 @@
    },
    "company": "Ernie's Acai Bowls",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Hernando Caicedo",
+   "city": "Miami",
+   "phone": "(786) 254-7274",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14777,6 +16469,9 @@
    },
    "company": "Estate 98",
    "ground": "Food & Beverage Processing",
+   "dm": "Andres Larin",
+   "city": "Miami",
+   "phone": "(610) 844-2423",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14806,6 +16501,9 @@
    },
    "company": "EstateCo, LLC",
    "ground": "Adjacent businesses",
+   "dm": "Michael Kara",
+   "city": "Winter Park",
+   "phone": "(407) 663-5533",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14835,6 +16533,9 @@
    },
    "company": "FEMCITY®",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Violette Ayala",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14864,6 +16565,9 @@
    },
    "company": "Fitglow Beauty",
    "ground": "Manufacturing & Industrial",
+   "dm": "Anna Buss",
+   "city": "Fort Lauderdale",
+   "phone": "(855) 837-7220",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14893,6 +16597,9 @@
    },
    "company": "Flamingo",
    "ground": "Manufacturing & Industrial",
+   "dm": "Michael Assraf",
+   "city": "Miami Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14922,6 +16629,9 @@
    },
    "company": "Fox Ad Media LLC",
    "ground": "Sales Organizations",
+   "dm": "Chanchal Kataria",
+   "city": "Saint Petersburg",
+   "phone": "(716) 306-1993",
    "tier": "A",
    "status": "Unverified"
   },
@@ -14951,6 +16661,9 @@
    },
    "company": "G2i",
    "ground": "Executive & Career Transition",
+   "dm": "Gabe Greenberg",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -14980,6 +16693,9 @@
    },
    "company": "Global Widget",
    "ground": "Food & Beverage Processing",
+   "dm": "Kevin Collins",
+   "city": "Tampa",
+   "phone": "(844) 980-4013",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15009,6 +16725,9 @@
    },
    "company": "Gravity IT Resources",
    "ground": "Executive & Career Transition",
+   "dm": "Rick Connolly",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 947-1390",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15038,6 +16757,9 @@
    },
    "company": "Grey Wolf Defense",
    "ground": "Adjacent businesses",
+   "dm": "Christian Wanliss",
+   "city": "Clermont",
+   "phone": "(407) 801-1689",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15075,6 +16797,9 @@
    },
    "company": "Guardian Hawk Security",
    "ground": "Adjacent businesses",
+   "dm": "Scott Herron",
+   "city": "Fort Lauderdale",
+   "phone": "(800) 800-4295",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15104,6 +16829,9 @@
    },
    "company": "H-PROOF",
    "ground": "Food & Beverage Processing",
+   "dm": "Rachel Grossman",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15133,6 +16861,9 @@
    },
    "company": "Hoover Pumping Systems",
    "ground": "Construction & Specialty Trades",
+   "dm": "Brent Hoover",
+   "city": "Pompano Beach",
+   "phone": "(800) 548-1548",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15162,6 +16893,9 @@
    },
    "company": "International Wholesale Tile",
    "ground": "Distribution & Wholesale",
+   "dm": "Tammy Parduba",
+   "city": "Stuart",
+   "phone": "(772) 223-5151",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15191,6 +16925,9 @@
    },
    "company": "JP Sports + Entertainment, Inc.",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Pete Falcone",
+   "city": "North Palm Beach",
+   "phone": "(561) 469-7112",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15220,6 +16957,9 @@
    },
    "company": "Lanhtropy",
    "ground": "Manufacturing & Industrial",
+   "dm": "Ani Leon",
+   "city": "Key Biscayne",
+   "phone": "(305) 399-6783",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15249,6 +16989,9 @@
    },
    "company": "Lead Link Media Pay Per Call Marketing",
    "ground": "Sales Organizations",
+   "dm": "Rob Houglum",
+   "city": "Miami Beach",
+   "phone": "(561) 933-8641",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15278,6 +17021,9 @@
    },
    "company": "Leading Peers",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Leo Popik",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15307,6 +17053,9 @@
    },
    "company": "Level",
    "ground": "Manufacturing & Industrial",
+   "dm": "Felix Rodriguez",
+   "city": "Miami",
+   "phone": "(650) 665-6626",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15336,6 +17085,9 @@
    },
    "company": "MagTec",
    "ground": "Distribution & Wholesale",
+   "dm": "Antonio Gioia",
+   "city": "Miami",
+   "phone": "(305) 662-4978",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15365,6 +17117,9 @@
    },
    "company": "Manzanos Music",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Victor Manzanos",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15394,6 +17149,9 @@
    },
    "company": "Maritime Global, LLC",
    "ground": "Transportation & Logistics",
+   "dm": "David Hoshko",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 600-3634",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15423,6 +17181,9 @@
    },
    "company": "MAXICON",
    "ground": "Construction & Specialty Trades",
+   "dm": "Ilan Weinstein",
+   "city": "Miami",
+   "phone": "(305) 479-2679",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15452,6 +17213,9 @@
    },
    "company": "mirari",
    "ground": "Brand, Marketing & Design",
+   "dm": "David Pollock",
+   "city": "North Port",
+   "phone": "(248) 705-1735",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15481,6 +17245,9 @@
    },
    "company": "MJ Recruiting",
    "ground": "Executive & Career Transition",
+   "dm": "Maureen Jesus",
+   "city": "Saint Johns",
+   "phone": "(201) 344-9200",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15510,6 +17277,9 @@
    },
    "company": "Nava HC Recruitment",
    "ground": "Executive & Career Transition",
+   "dm": "Yosef Roston",
+   "city": "Hollywood",
+   "phone": "(214) 257-8829",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15539,6 +17309,9 @@
    },
    "company": "NEO Architectural Lighting",
    "ground": "Distribution & Wholesale",
+   "dm": "Kent Pedersen",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 349-2525",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15568,6 +17341,9 @@
    },
    "company": "Nerife",
    "ground": "Brand, Marketing & Design",
+   "dm": "William Russell",
+   "city": "Tampa",
+   "phone": "(251) 454-3200",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15597,6 +17373,9 @@
    },
    "company": "NotSoArtificial",
    "ground": "Brand, Marketing & Design",
+   "dm": "Chad White",
+   "city": "Tallahassee",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15626,6 +17405,9 @@
    },
    "company": "Odd Sox",
    "ground": "Manufacturing & Industrial",
+   "dm": "Ahmad Akar",
+   "city": "Clearwater",
+   "phone": "(833) 250-9945",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15655,6 +17437,9 @@
    },
    "company": "Omni - Growth Partner",
    "ground": "Sales Organizations",
+   "dm": "Wesley Greener",
+   "city": "Naples",
+   "phone": "(202) 352-6955",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15684,6 +17469,9 @@
    },
    "company": "OnConferences",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Sean Tomarelli",
+   "city": "Daytona Beach",
+   "phone": "(386) 795-2054",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15713,6 +17501,9 @@
    },
    "company": "Operator Solutions",
    "ground": "Transportation & Logistics",
+   "dm": "Brandon Daugherty",
+   "city": "Patrick Air Force Base",
+   "phone": "(321) 422-2107",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15742,6 +17533,9 @@
    },
    "company": "OutboundLeads",
    "ground": "Sales Organizations",
+   "dm": "Jacob Bowman",
+   "city": "Tampa",
+   "phone": "(850) 284-0005",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15771,6 +17565,9 @@
    },
    "company": "Petsmont",
    "ground": "Food & Beverage Processing",
+   "dm": "Leo Roux",
+   "city": "Fort Lauderdale",
+   "phone": "(888) 315-8579",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15800,6 +17597,9 @@
    },
    "company": "Prediq",
    "ground": "Sales Organizations",
+   "dm": "Alex Oliveira",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -15829,6 +17629,9 @@
    },
    "company": "QuoteVelocity",
    "ground": "Sales Organizations",
+   "dm": "Manny Zuccarelli",
+   "city": "Boca Raton",
+   "phone": "(720) 770-2001",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15858,6 +17661,9 @@
    },
    "company": "RamRak Recruiting",
    "ground": "Executive & Career Transition",
+   "dm": "Rakesh Mistry",
+   "city": "Miami",
+   "phone": "(305) 831-1165",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15887,6 +17693,9 @@
    },
    "company": "Regions Security Services, Inc.",
    "ground": "Adjacent businesses",
+   "dm": "Carlos Rivero",
+   "city": "Miami",
+   "phone": "(305) 517-1266",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15916,6 +17725,9 @@
    },
    "company": "Rig Hut",
    "ground": "Transportation & Logistics",
+   "dm": "Jake Guso",
+   "city": "Miami",
+   "phone": "(305) 413-0294",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15945,6 +17757,9 @@
    },
    "company": "Riverbend Electric",
    "ground": "Construction & Specialty Trades",
+   "dm": "Brandon Higgins",
+   "city": "Gainesville",
+   "phone": "(352) 222-4943",
    "tier": "A",
    "status": "Unverified"
   },
@@ -15974,6 +17789,9 @@
    },
    "company": "RMS International",
    "ground": "Adjacent businesses",
+   "dm": "Lyndon Brentnall",
+   "city": "West Palm Beach",
+   "phone": "(561) 372-1329",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16003,6 +17821,9 @@
    },
    "company": "Sarasota Home Organizer",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Jordan Hester",
+   "city": "Bradenton",
+   "phone": "(941) 417-0674",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16032,6 +17853,9 @@
    },
    "company": "Sentry Event Services, Inc.",
    "ground": "Adjacent businesses",
+   "dm": "Curtis Mattingly",
+   "city": "Tampa",
+   "phone": "(813) 350-6590",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16061,6 +17885,9 @@
    },
    "company": "Silk Road Wines",
    "ground": "Distribution & Wholesale",
+   "dm": "Adalbert Arakelov",
+   "city": "Clermont",
+   "phone": "(407) 440-4047",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16090,6 +17917,9 @@
    },
    "company": "SIPSOPA®",
    "ground": "Food & Beverage Processing",
+   "dm": "Eduardo Hauser",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16119,6 +17949,9 @@
    },
    "company": "SOARING AEROSPACE SOLUTIONS MIAMI (SAS MIAMI)",
    "ground": "Distribution & Wholesale",
+   "dm": "Giorgio Caniggia",
+   "city": "Miami",
+   "phone": "(786) 646-6690",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16148,6 +17981,9 @@
    },
    "company": "Solula",
    "ground": "Food & Beverage Processing",
+   "dm": "Daniel Pollak",
+   "city": "Pompano Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16177,6 +18013,9 @@
    },
    "company": "Sunexus Group",
    "ground": "Construction & Specialty Trades",
+   "dm": "Ludvin Hasbun",
+   "city": "Miami",
+   "phone": "(317) 383-2654",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16206,6 +18045,9 @@
    },
    "company": "Sunflow, Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Greg Besner",
+   "city": "Delray Beach",
+   "phone": "(973) 617-1050",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16235,6 +18077,9 @@
    },
    "company": "Swish",
    "ground": "Brand, Marketing & Design",
+   "dm": "Matt McGee",
+   "city": "Orlando",
+   "phone": "(407) 442-0302",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16264,6 +18109,9 @@
    },
    "company": "Systematic Selling",
    "ground": "Sales Organizations",
+   "dm": "Sean Lyden",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16293,6 +18141,9 @@
    },
    "company": "T-ODOR",
    "ground": "Manufacturing & Industrial",
+   "dm": "Alain Rosado",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16322,6 +18173,9 @@
    },
    "company": "Talentfy",
    "ground": "Executive & Career Transition",
+   "dm": "Kadircan Atalay",
+   "city": "Miami Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16351,6 +18205,9 @@
    },
    "company": "The Grit Game",
    "ground": "Distribution & Wholesale",
+   "dm": "Laci Expert",
+   "city": "Hudson",
+   "phone": "(901) 605-0775",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16380,6 +18237,9 @@
    },
    "company": "The Real Maids",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Erika Cavero",
+   "city": "Apollo Beach",
+   "phone": "(813) 999-0059",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16409,6 +18269,9 @@
    },
    "company": "ThreadLink | Creative Agency",
    "ground": "Brand, Marketing & Design",
+   "dm": "William Pavon",
+   "city": "Clermont",
+   "phone": "(407) 664-1287",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16438,6 +18301,9 @@
    },
    "company": "Titan BattleGear",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Andries Villiers",
+   "city": "Fort Lauderdale",
+   "phone": "(954) 737-6777",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16467,6 +18333,9 @@
    },
    "company": "Tow4Tech",
    "ground": "Transportation & Logistics",
+   "dm": "Craig Schneider",
+   "city": "Fort Lauderdale",
+   "phone": "(768) 267-9876",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16496,6 +18365,9 @@
    },
    "company": "Trident Crisis Management Group, Inc.",
    "ground": "Adjacent businesses",
+   "dm": "Julio Gomez",
+   "city": "Miami",
+   "phone": "(305) 283-6614",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16525,6 +18397,9 @@
    },
    "company": "UBALL",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Tim Shields",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16554,6 +18429,9 @@
    },
    "company": "Unique Web Designer",
    "ground": "Brand, Marketing & Design",
+   "dm": "Miguel Cairo",
+   "city": "Fort Lauderdale",
+   "phone": "(561) 771-4140",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16583,6 +18461,9 @@
    },
    "company": "US Telecommunications, Inc. (USTCi)",
    "ground": "Sales Organizations",
+   "dm": "Russell Black",
+   "city": "Bradenton",
+   "phone": "(941) 744-1400",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16612,6 +18493,9 @@
    },
    "company": "Vektor",
    "ground": "Transportation & Logistics",
+   "dm": "Maxim Makarenko",
+   "city": "Miami",
+   "phone": "(877) 779-1870",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16641,6 +18525,9 @@
    },
    "company": "Wrk Lab Inc",
    "ground": "Brand, Marketing & Design",
+   "dm": "Daniel Garcia",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 400-8101",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16670,6 +18557,9 @@
    },
    "company": "Xtend Creators",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Patrick Israel",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16699,6 +18589,9 @@
    },
    "company": "ZGrowth Partners, LLC",
    "ground": "Sales Organizations",
+   "dm": "Javier Parraga",
+   "city": "Fort Lauderdale",
+   "phone": "(305) 677-3330",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16728,6 +18621,9 @@
    },
    "company": "Aviation Recruiting",
    "ground": "Executive & Career Transition",
+   "dm": "Sharon Ballgae",
+   "city": "Fort Myers",
+   "phone": "(904) 264-0097",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16757,6 +18653,9 @@
    },
    "company": "PostcardMania",
    "ground": "Possibly over $50M",
+   "dm": "Joy Gendusa",
+   "city": "Clearwater",
+   "phone": "(727) 441-4704",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16786,6 +18685,9 @@
    },
    "company": "Jeremiah's Italian Ice",
    "ground": "Food & Beverage Processing",
+   "dm": "Jeremy Litwack",
+   "city": "Orlando",
+   "phone": "(407) 599-9991",
    "tier": "A",
    "status": "Unverified"
   },
@@ -16815,6 +18717,9 @@
    },
    "company": "Stansell Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Angelica Connor",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16844,6 +18749,9 @@
    },
    "company": "Falcon Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Rob Mercurio",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16873,6 +18781,9 @@
    },
    "company": "Link Construction Group",
    "ground": "Construction & Specialty Trades",
+   "dm": "Guillermo Fernandez",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16902,6 +18813,9 @@
    },
    "company": "GD Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Eduardo Gomez",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16931,6 +18845,9 @@
    },
    "company": "Ortega Construction Company",
    "ground": "Construction & Specialty Trades",
+   "dm": "Michael Ortega",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16960,6 +18877,9 @@
    },
    "company": "Foresight Construction Group",
    "ground": "Construction & Specialty Trades",
+   "dm": "Juan Segarra",
+   "city": "Gainesville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -16989,6 +18909,9 @@
    },
    "company": "LJP Construction Services",
    "ground": "Construction & Specialty Trades",
+   "dm": "Don Neff",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17018,6 +18941,9 @@
    },
    "company": "HGR Construction, Inc.",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jim Rufrano",
+   "city": "Altamonte Springs",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17047,6 +18973,9 @@
    },
    "company": "LandSouth Construction, LLC",
    "ground": "Construction & Specialty Trades",
+   "dm": "James Pyle",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17076,6 +19005,9 @@
    },
    "company": "ProFi Construction & Maintenance",
    "ground": "Construction & Specialty Trades",
+   "dm": "Michael Loudis",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17105,6 +19037,9 @@
    },
    "company": "Belmont Construction Corp.",
    "ground": "Construction & Specialty Trades",
+   "dm": "Frank Belgiovine",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17134,6 +19069,9 @@
    },
    "company": "S.A. Casey Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Alan Ruth",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17163,6 +19101,9 @@
    },
    "company": "Southeast General Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Rabih Boueri",
+   "city": "Delray Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17192,6 +19133,9 @@
    },
    "company": "Skyscraper Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Kevin Cruz",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17221,6 +19165,9 @@
    },
    "company": "Horizon Auto Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Per Folkesson",
+   "city": "Delray Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17250,6 +19197,9 @@
    },
    "company": "Centurion Auto Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Rick Ingram",
+   "city": "Jacksonville Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17261,6 +19211,9 @@
    "contact": "phone only",
    "company": "Direct Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Carlos Durante",
+   "city": "Jupiter",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17290,6 +19243,9 @@
    },
    "company": "Forbis Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Jorge Devoto",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17319,6 +19275,9 @@
    },
    "company": "Fox Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Matt Lawrence",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17348,6 +19307,9 @@
    },
    "company": "Safeway Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Nurzod Nurali",
+   "city": "Fort Myers",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17377,6 +19339,9 @@
    },
    "company": "GLT Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Jose Roche",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17406,6 +19371,9 @@
    },
    "company": "AC Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Alexander Castro",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17435,6 +19403,9 @@
    },
    "company": "Triton Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Modesto Gil",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17464,6 +19435,9 @@
    },
    "company": "Curv Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Roberto Vazquez",
+   "city": "Cutler Bay",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17493,6 +19467,9 @@
    },
    "company": "Quartermaster Logistics",
    "ground": "Transportation & Logistics",
+   "dm": "Jerry Sunkin",
+   "city": "Maitland",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17522,6 +19499,9 @@
    },
    "company": "CWR Wholesale Distribution",
    "ground": "Distribution & Wholesale",
+   "dm": "Ryan Barber",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17551,6 +19531,9 @@
    },
    "company": "La Cuisine International",
    "ground": "Distribution & Wholesale",
+   "dm": "Josu Gaubeka",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17580,6 +19563,9 @@
    },
    "company": "Roberts Supply",
    "ground": "Distribution & Wholesale",
+   "dm": "Mark Scalora",
+   "city": "Winter Springs",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17609,6 +19595,9 @@
    },
    "company": "Everwell Parts, Inc.",
    "ground": "Distribution & Wholesale",
+   "dm": "Christian Beyerlein",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17638,6 +19627,9 @@
    },
    "company": "Tail Activewear",
    "ground": "Distribution & Wholesale",
+   "dm": "Jerry Edwards",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17667,6 +19659,9 @@
    },
    "company": "Super D",
    "ground": "Distribution & Wholesale",
+   "dm": "Jeff Walker",
+   "city": "Miami Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17696,6 +19691,9 @@
    },
    "company": "Cousin Corporation of America",
    "ground": "Distribution & Wholesale",
+   "dm": "Jeff Cousin",
+   "city": "Largo",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17725,6 +19723,9 @@
    },
    "company": "Tempaco, Inc",
    "ground": "Distribution & Wholesale",
+   "dm": "Maria Robinson",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17754,6 +19755,9 @@
    },
    "company": "CD Distribution",
    "ground": "Distribution & Wholesale",
+   "dm": "Thomas Wensjoe",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17783,6 +19787,9 @@
    },
    "company": "Abboud Trading",
    "ground": "Distribution & Wholesale",
+   "dm": "Ghassan Abboud",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17812,6 +19819,9 @@
    },
    "company": "Palm Coast Sales, LLC",
    "ground": "Distribution & Wholesale",
+   "dm": "Nathaniel Barbera",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17841,6 +19851,9 @@
    },
    "company": "Full Protection Corp",
    "ground": "Distribution & Wholesale",
+   "dm": "Yovany Lopez",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17870,6 +19883,9 @@
    },
    "company": "Custom Manufacturing Corporation",
    "ground": "Manufacturing & Industrial",
+   "dm": "David Wilpon",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17881,6 +19897,9 @@
    "contact": "phone only",
    "company": "Dawson Manufacturing Company",
    "ground": "Manufacturing & Industrial",
+   "dm": "Bob Trivedi",
+   "city": "Naples",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17910,6 +19929,9 @@
    },
    "company": "GNJ Manufacturing, Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "Eric Gavara",
+   "city": "Hollywood",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17939,6 +19961,9 @@
    },
    "company": "Premier Metal Roof Manufacturing, LLC",
    "ground": "Manufacturing & Industrial",
+   "dm": "Ray Bowen",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17968,6 +19993,9 @@
    },
    "company": "Anuva Manufacturing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Shayan Ali",
+   "city": "Melbourne",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -17997,6 +20025,9 @@
    },
    "company": "Antebellum Manufacturing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Chris Boyd",
+   "city": "Ocala",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18026,6 +20057,9 @@
    },
    "company": "TMG Manufacturing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Niel Bloomfield",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18055,6 +20089,9 @@
    },
    "company": "HBM Health and Beauty Manufacturing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Brad Mosall",
+   "city": "Florida",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18084,6 +20121,9 @@
    },
    "company": "Radical Cosmetics",
    "ground": "Manufacturing & Industrial",
+   "dm": "Fenton Baijnath",
+   "city": "Fort Pierce",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18113,6 +20153,9 @@
    },
    "company": "ESP, Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "John Russell",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18142,6 +20185,9 @@
    },
    "company": "Kinro Manufacturing LLC",
    "ground": "Manufacturing & Industrial",
+   "dm": "Saul Mishkin",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18171,6 +20217,9 @@
    },
    "company": "Mario Camacho Foods",
    "ground": "Food & Beverage Processing",
+   "dm": "Shawn Kaddoura",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18200,6 +20249,9 @@
    },
    "company": "Alessi Bakeries Food Market",
    "ground": "Food & Beverage Processing",
+   "dm": "Philip Alessi",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18229,6 +20281,9 @@
    },
    "company": "Martin Foods",
    "ground": "Food & Beverage Processing",
+   "dm": "Marc Essenfeld",
+   "city": "Delray Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18258,6 +20313,9 @@
    },
    "company": "United Sugar Producers & Refiners Cooperative",
    "ground": "Food & Beverage Processing",
+   "dm": "Celestino Ruiz",
+   "city": "West Palm Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18287,6 +20345,9 @@
    },
    "company": "Open Water",
    "ground": "Food & Beverage Processing",
+   "dm": "Nicole Doucet",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18316,6 +20377,9 @@
    },
    "company": "Boarderie",
    "ground": "Food & Beverage Processing",
+   "dm": "Aaron Menitoff",
+   "city": "West Palm Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18345,6 +20409,9 @@
    },
    "company": "We Can It",
    "ground": "Food & Beverage Processing",
+   "dm": "Ricardo Videtta",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18374,6 +20441,9 @@
    },
    "company": "IYKYK",
    "ground": "Food & Beverage Processing",
+   "dm": "Jason Cohen",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18403,6 +20473,9 @@
    },
    "company": "Miami Purveyors Inc",
    "ground": "Food & Beverage Processing",
+   "dm": "Brandon Rosenberg",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18432,6 +20505,9 @@
    },
    "company": "Sous Chef",
    "ground": "Food & Beverage Processing",
+   "dm": "Aundre Sterling",
+   "city": "Florida",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18461,6 +20537,9 @@
    },
    "company": "POSHI",
    "ground": "Food & Beverage Processing",
+   "dm": "Antonio Ellek",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18490,6 +20569,9 @@
    },
    "company": "Feed Your Soul",
    "ground": "Food & Beverage Processing",
+   "dm": "Mya Zoracki",
+   "city": "Longboat Key",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18519,6 +20601,9 @@
    },
    "company": "Max Retail",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Melodie Van Der Baan",
+   "city": "West Palm Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18548,6 +20633,9 @@
    },
    "company": "Sushi Maki",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Abe Ng",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18577,6 +20665,9 @@
    },
    "company": "All Point Retail",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Sean Quinn",
+   "city": "Sarasota",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18606,6 +20697,9 @@
    },
    "company": "GreatFlorida Insurance",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Ike Peerbhai",
+   "city": "Palm City",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18635,6 +20729,9 @@
    },
    "company": "Nava Health",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Bernie Dancel",
+   "city": "Boynton Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18664,6 +20761,9 @@
    },
    "company": "Crewfare",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Jason Van Esso",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18693,6 +20793,9 @@
    },
    "company": "Fuera de La Caja",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Erik Rubio",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18722,6 +20825,9 @@
    },
    "company": "PTTOW!",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Roman Tsunder",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18751,6 +20857,9 @@
    },
    "company": "Kamp",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
+   "dm": "Phil Castro",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18780,6 +20889,9 @@
    },
    "company": "BlackDog Advertising",
    "ground": "Brand, Marketing & Design",
+   "dm": "John Penney",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18809,6 +20921,9 @@
    },
    "company": "evōk advertising",
    "ground": "Brand, Marketing & Design",
+   "dm": "Larry Meador",
+   "city": "Lake Mary",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18838,6 +20953,9 @@
    },
    "company": "Marshall Advertising",
    "ground": "Brand, Marketing & Design",
+   "dm": "Jennifer Marshall",
+   "city": "Tampa",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18867,6 +20985,9 @@
    },
    "company": "bfw Advertising",
    "ground": "Brand, Marketing & Design",
+   "dm": "Christian Boswell",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18896,6 +21017,9 @@
    },
    "company": "Admazing Co.",
    "ground": "Brand, Marketing & Design",
+   "dm": "Jorge Prado",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18925,6 +21049,9 @@
    },
    "company": "Tinsley Advertising",
    "ground": "Brand, Marketing & Design",
+   "dm": "John Underwood",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18954,6 +21081,9 @@
    },
    "company": "SalesRoads",
    "ground": "Sales Organizations",
+   "dm": "David Kreiger",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -18983,6 +21113,9 @@
    },
    "company": "Inside Sales Solutions",
    "ground": "Sales Organizations",
+   "dm": "Aidan Snee",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19012,6 +21145,9 @@
    },
    "company": "YESA",
    "ground": "Sales Organizations",
+   "dm": "Rafferty Pendery",
+   "city": "Clearwater",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19041,6 +21177,9 @@
    },
    "company": "Raines International",
    "ground": "Executive & Career Transition",
+   "dm": "Dan Smith",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19070,6 +21209,9 @@
    },
    "company": "Horizon Hospitality Associates, Inc",
    "ground": "Executive & Career Transition",
+   "dm": "Scott Samuels",
+   "city": "Boca Raton",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19099,6 +21241,9 @@
    },
    "company": "Career Strategy Consultants, Inc.",
    "ground": "Executive & Career Transition",
+   "dm": "Sam Falbo",
+   "city": "Saint Petersburg",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19128,6 +21273,9 @@
    },
    "company": "Continuum Executive Search",
    "ground": "Executive & Career Transition",
+   "dm": "Ray Drapkin",
+   "city": "Delray Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19157,6 +21305,9 @@
    },
    "company": "All Florida Security Services",
    "ground": "Fraud Control",
+   "dm": "Richard Stein",
+   "city": "Port Saint Lucie",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -19186,6 +21337,9 @@
    },
    "company": "National Protection Firm",
    "ground": "Fraud Control",
+   "dm": "Bobby Huggins",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },

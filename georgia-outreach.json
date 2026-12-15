@@ -1,7 +1,7 @@
 {
  "market": "georgia",
  "page": "georgia.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of georgia.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of georgia.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -43,6 +43,9 @@
    },
    "company": "Cooks Pest Control GA",
    "ground": "Professional Services",
+   "dm": "Brian Cook, President/CEO (4th gen); HQ Decatur, ALABAMA — not Georgia",
+   "city": "Various",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -66,6 +69,9 @@
    },
    "company": "Fifth Group Restaurants",
    "ground": "Multi-Site Retail",
+   "dm": "Robby Kukler, Co-Founder/Partner",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -89,6 +95,9 @@
    },
    "company": "Concentrics Restaurants",
    "ground": "Multi-Site Retail",
+   "dm": "Bob Amick & Todd Rushing, Founders/Partners",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -112,6 +121,9 @@
    },
    "company": "Fox Bros. Bar-B-Q",
    "ground": "Multi-Site Retail",
+   "dm": "Jonathan & Justin Fox, Twin Brothers/Co-Founders",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -135,6 +147,9 @@
    },
    "company": "Community Q BBQ",
    "ground": "Multi-Site Retail",
+   "dm": "— (Dave Roberts, Founder/Co-Owner, passed away unexpectedly in December 2024 — current ownership/successor not confirmed; restaurant continued normal operations per local news coverage)",
+   "city": "Decatur",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -158,6 +173,9 @@
    },
    "company": "Atlanta Beverage Company",
    "ground": "Distribution & Wholesale",
+   "dm": "— (CAUTION: shared-lineage/namesake complexity — the ORIGINAL \"Atlanta Beverage Company\" founded 1930 by Stuart P. Murray was the historical predecessor that became Eagle Rock Distributing in 2000 [see #23]; the PRESENT-DAY \"Atlanta Beverage Company\" at atlantabev.com, Marietta GA, appears to be a SEPARATE, still-active current company — confirm which entity this row targets and its actual current family name at dial)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -181,6 +199,9 @@
    },
    "company": "Eagle Rock Distributing",
    "ground": "Distribution & Wholesale",
+   "dm": "Economos family, 2nd generation (John Economos co-founded 2000 with Steve Craine; son Steve Economos and Mike Economos now active) — RECENCY NOTE: Southern Glazer's Wine & Spirits announced acquisition of Eagle Rock's COLORADO operations only (March 2026, closing summer 2026) — the Georgia business appears to remain independently family-owned, confirm at dial that this transaction does not extend to Georgia",
+   "city": "Norcross",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -204,6 +225,9 @@
    },
    "company": "United Distributors",
    "ground": "Distribution & Wholesale",
+   "dm": "Doug Hertz, President/CEO (since 1984, part of 4th-gen Hertz family leadership) — Hertz family bought out co-founding Kugelman family's stake in 1992",
+   "city": "Smyrna",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -227,6 +251,9 @@
    },
    "company": "Empire Distributors",
    "ground": "Distribution & Wholesale",
+   "dm": "— (parent \"Kahn Ventures, Inc.\" acquired by McLane Company, a Berkshire Hathaway subsidiary, in 2010 — David Kahn & Michael Kahn, 3rd gen, remain President/CEO and active in operations, but ownership sits with Berkshire Hathaway)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -250,6 +277,9 @@
    },
    "company": "Southern Glazer’s GA",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -273,6 +303,9 @@
    },
    "company": "Gold Kist / Pilgrim’s",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -296,6 +329,9 @@
    },
    "company": "Fieldale Farms",
    "ground": "Manufacturing & Industrial",
+   "dm": "Gus Arrendale, CEO (2nd gen); combined Arrendale + Hatfield families' surnames form the company name",
+   "city": "Baldwin",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -319,6 +355,9 @@
    },
    "company": "Crider Foods",
    "ground": "Manufacturing & Industrial",
+   "dm": "W.A. Crider Jr. (Key Principal); Billy Crider, Chairman — founders' descendants",
+   "city": "Stillmore",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -342,6 +381,9 @@
    },
    "company": "Sweetwater Brewing",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -365,6 +407,9 @@
    },
    "company": "Terrapin Beer",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Athens",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -388,6 +433,9 @@
    },
    "company": "Creature Comforts Brewing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Adam Beauchamp, CEO (co-founder, elevated from COO/original brewmaster May 2024) — VERY RECENT transition: succeeded co-founder/prior CEO Chris Herron, who stepped back to an advisory role; David Stein also co-founder",
+   "city": "Athens",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -411,6 +459,9 @@
    },
    "company": "Monday Night Brewing",
    "ground": "Manufacturing & Industrial",
+   "dm": "Jonathan Baker, Jeff Heck (COO) & Joel Iverson (CPO), Co-Founders",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -434,6 +485,9 @@
    },
    "company": "Wild Heaven Beer",
    "ground": "Manufacturing & Industrial",
+   "dm": "Nick Purdy, Founder/President; Eric Johnson, Co-Owner/Brewmaster (joined 2012, left his other Athens restaurant/bar businesses to focus on Wild Heaven)",
+   "city": "Avondale Estates",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -457,6 +511,9 @@
    },
    "company": "Scofflaw Brewing",
    "ground": "Manufacturing & Industrial",
+   "dm": "— (partnership/collaboration with Scottish brewer BrewDog noted in industry press — nature of the relationship [commercial collab vs. equity stake] not confirmed; confirm at dial before assuming full independence)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -480,6 +537,9 @@
    },
    "company": "Three Taverns Brewery",
    "ground": "Manufacturing & Industrial",
+   "dm": "— (founder name not confirmed in this pass — confirm at dial)",
+   "city": "Decatur",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -503,6 +563,9 @@
    },
    "company": "Byrd Cookie Company",
    "ground": "Manufacturing & Industrial",
+   "dm": "Stephanie Lindley, CEO (4th gen); father Benny Curl led previously (married into the family, succeeded Kay Byrd Curl's generation); Jamie Lindley, 5th gen, active; 6th gen (\"Baby Byrd\" Ellie) already introduced publicly",
+   "city": "Savannah",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -526,6 +589,9 @@
    },
    "company": "Savannah Bee Company",
    "ground": "Multi-Site Retail",
+   "dm": "Ted Dennard, Founder/President/Head Beekeeper",
+   "city": "Savannah",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -549,6 +615,9 @@
    },
    "company": "Leopold’s Ice Cream",
    "ground": "Multi-Site Retail",
+   "dm": "Stratton Leopold, Owner/Operator — also a notable Hollywood film producer (Mission: Impossible III, The General's Daughter) who returned to run his family's Savannah shop",
+   "city": "Savannah",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -572,6 +641,9 @@
    },
    "company": "Chatham Steel",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Savannah",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -595,6 +667,9 @@
    },
    "company": "Juneau Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Nancy C. Juneau, CEO/Founder",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -618,6 +693,9 @@
    },
    "company": "New South Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Dan Champagne (company representative per AGC Georgia records) — specific family ownership not confirmed in this pass; confirm at dial",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -641,6 +719,9 @@
    },
    "company": "Gay Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (employee-owned and operated commercial construction company)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -664,6 +745,9 @@
    },
    "company": "Winter Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Brent Reid, CEO/Owner (professional, NOT a Winter family member — joined 1984 as project engineer, became principal/co-owner 1995, purchased majority interest with other senior managers from prior owner Bob Silverman in 2009)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -687,6 +771,9 @@
    },
    "company": "Van Winkle Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Van Winkle family, 4th generation (descendants of founder Ed Van Winkle Sr.)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -710,6 +797,9 @@
    },
    "company": "Reeves Young",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (Reeves family, founded by Bill Reeves 1952; son Dean Reeves, Georgia Tech grad, led major projects; company REBRANDED to \"Reeves Young\" to reflect a change in current ownership — a \"Young\" principal/partner appears to have joined the ownership structure; confirm exact current ownership split at dial)",
+   "city": "Sugar Hill",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -733,6 +823,9 @@
    },
    "company": "Sheridan Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership structure not confirmed in this pass; confirm at dial)",
+   "city": "Macon",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -756,6 +849,9 @@
    },
    "company": "Garbutt Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Charlie Garbutt (named AGC Georgia board director, surname matches company name — Garbutt family likely still principal, confirm at dial)",
+   "city": "Dublin GA",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -784,6 +880,9 @@
    },
    "company": "Balfour Beatty GA",
    "ground": "Construction & Specialty Trades",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -807,6 +906,9 @@
    },
    "company": "Croft & Associates",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass — distinct from the historical Minneapolis firm \"Croft & Boerner\"; confirm at dial)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -830,6 +932,9 @@
    },
    "company": "Astra Group",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -853,6 +958,9 @@
    },
    "company": "Cleveland Electric",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -876,6 +984,9 @@
    },
    "company": "Inglett & Stubbs",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Mableton",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -899,6 +1010,9 @@
    },
    "company": "McKenney’s Inc.",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -922,6 +1036,9 @@
    },
    "company": "Batchelor & Kimball",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Lawrenceville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -945,6 +1062,9 @@
    },
    "company": "CW Matthews Contracting",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Marietta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -968,6 +1088,9 @@
    },
    "company": "E.R. Snell Contractor",
    "ground": "Construction & Specialty Trades",
+   "dm": "E.R. Snell family (name matches company name, suggests founder-family origin — full current ownership not confirmed; confirm at dial)",
+   "city": "Snellville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -991,6 +1114,9 @@
    },
    "company": "Pittman Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Conyers",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1014,6 +1140,9 @@
    },
    "company": "Baldwin Paving",
    "ground": "Construction & Specialty Trades",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Marietta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1037,6 +1166,9 @@
    },
    "company": "Thomas Concrete",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1060,6 +1192,9 @@
    },
    "company": "Jim Ellis Automotive",
    "ground": "Multi-Site Retail",
+   "dm": "Jim Ellis (namesake founder/principal); Jim Ellis Automotive",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1083,6 +1218,9 @@
    },
    "company": "Riverside Ford",
    "ground": "Multi-Site Retail",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Macon",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1106,6 +1244,9 @@
    },
    "company": "Ed Voyles Automotive",
    "ground": "Multi-Site Retail",
+   "dm": "— (Ed Voyles namesake founder; confirm current family status at dial)",
+   "city": "Marietta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1129,6 +1270,9 @@
    },
    "company": "Carriage Kia",
    "ground": "Multi-Site Retail",
+   "dm": "— (ownership not confirmed in this pass; confirm at dial)",
+   "city": "Woodstock",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1152,6 +1296,9 @@
    },
    "company": "Milton Martin Toyota",
    "ground": "Multi-Site Retail",
+   "dm": "Milton Martin, namesake founder",
+   "city": "Gainesville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1175,6 +1322,9 @@
    },
    "company": "Langdale Company",
    "ground": "Manufacturing & Industrial",
+   "dm": "Langdale family, 5th generation (descendants of founder John Wesley Langdale); Wesley Langdale, Chairman, named in Georgia Forestry Commission board records",
+   "city": "Valdosta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1198,6 +1348,9 @@
    },
    "company": "Beasley Forest Products",
    "ground": "Manufacturing & Industrial",
+   "dm": "Rabun Beasley, CEO; Darrell Beasley, Mill Manager — family name matches company",
+   "city": "Hazlehurst",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1221,6 +1374,9 @@
    },
    "company": "Jordan Lumber GA",
    "ground": "Manufacturing & Industrial",
+   "dm": "Robert Jordan, CEO/Mill Manager (Jordan Forest Products, LLC) — NAMESAKE CAUTION: a different, unrelated \"Jordan Lumber & Supply Co.\" is headquartered in Mount Gilead, NORTH CAROLINA; confirm this Georgia entity is the correct one before outreach",
+   "city": "Various",
+   "phone": "",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -1249,6 +1405,9 @@
    },
    "company": "Varn Wood Products",
    "ground": "Manufacturing & Industrial",
+   "dm": "Varn family — \"wholly-owned and managed by the Varn family via a non-family general manager\"",
+   "city": "Hoboken GA",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1272,6 +1431,9 @@
    },
    "company": "Dutch Farms GA",
    "ground": "Manufacturing & Industrial",
+   "dm": "Boomsma family, 4th generation (Brian & Bruce Boomsma founded 1987, following father Archie Boomsma's earlier egg/dairy business; nephew Joel Boomsma, EVP of Sales, active) — HQ Chicago, ILLINOIS",
+   "city": "Various",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1295,6 +1457,9 @@
    },
    "company": "Sunnyland Farms",
    "ground": "Manufacturing & Industrial",
+   "dm": "Larry (2nd gen) and son Alex (3rd gen), Owners",
+   "city": "Albany GA",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1318,6 +1483,9 @@
    },
    "company": "Pearson Farm",
    "ground": "Manufacturing & Industrial",
+   "dm": "Lawton Pearson (5th gen, hands-on production); wife Lanier Pearson (marketing)",
+   "city": "Fort Valley",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1346,6 +1514,9 @@
    },
    "company": "Taylor Orchards",
    "ground": "Manufacturing & Industrial",
+   "dm": "Wainwright family, 3rd generation (4th generation now entering the business)",
+   "city": "Reynolds",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1369,6 +1540,9 @@
    },
    "company": "Hardy Farms Peanuts",
    "ground": "Manufacturing & Industrial",
+   "dm": "Alex Hardy, Brad Hardy (son), Kenneth Hardy, Ken Hardy (son), Randy Hardy, and cousin Terry Shadix — extended multi-branch family operation (3rd gen, following founder Norman Hardy's death in the late 1970s)",
+   "city": "Hawkinsville",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1392,6 +1566,9 @@
    },
    "company": "Calhoun Produce",
    "ground": "Manufacturing & Industrial",
+   "dm": "Gerald & Joyce Calhoun, Founders (1982); son Brad Calhoun and daughter Sheila Rice, 2nd gen, now running the family business",
+   "city": "Ashburn",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1415,6 +1592,9 @@
    },
    "company": "Selig Enterprises",
    "ground": "Professional Services",
+   "dm": "Mindy Selig & Greg Lewis, Co-CEOs (4th gen, since 2024) — succeeded Steve Selig, who led for 40 yrs and transitioned to Chairman",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1438,6 +1618,9 @@
    },
    "company": "Jamestown LP",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1461,6 +1644,9 @@
    },
    "company": "Portman Holdings",
    "ground": "Professional Services",
+   "dm": "Ambrish Baisiwala, CEO/Chairman (professional, NOT a Portman family member) — founder John C. Portman Jr. died Dec 2017",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1484,6 +1670,9 @@
    },
    "company": "Pattillo Industrial Real Estate",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Decatur",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1507,6 +1696,9 @@
    },
    "company": "Industrial Developments International",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1530,6 +1722,9 @@
    },
    "company": "Seefried Industrial Properties",
    "ground": "Professional Services",
+   "dm": "Ferdinand Seefried, Founder (1984) — current family/successor status not confirmed; confirm at dial",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1553,6 +1748,9 @@
    },
    "company": "King & Spalding",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -1576,6 +1774,9 @@
    },
    "company": "Kilpatrick Townsend",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -1599,6 +1800,9 @@
    },
    "company": "Arnall Golden Gregory",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -1622,6 +1826,9 @@
    },
    "company": "Textron Specialized Vehicles (E-Z-GO)",
    "ground": "Vehicles · public · Augusta",
+   "dm": "",
+   "city": "Augusta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1645,6 +1852,9 @@
    },
    "company": "Roark Capital Group",
    "ground": "PE firm · PE · Atlanta",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -1668,6 +1878,9 @@
    },
    "company": "GreenSky",
    "ground": "Fintech · acquired · Atlanta",
+   "dm": "",
+   "city": "Atlanta",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   }

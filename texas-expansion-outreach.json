@@ -1,7 +1,7 @@
 {
  "market": "texas",
  "page": "texas-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of texas-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of texas-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -43,6 +43,9 @@
    },
    "company": "Kiolbassa Smoked Meats (Kiolbassa Provision Co.)",
    "ground": "Food & Beverage Processing",
+   "dm": "Michael Kiolbassa (family); Michael Johnson, President",
+   "city": "San Antonio",
+   "phone": "210-436-3244",
    "tier": "A",
    "status": "Verified"
   },
@@ -72,6 +75,9 @@
    },
    "company": "Collin Street Bakery",
    "ground": "Food & Beverage Processing",
+   "dm": "McNutt family ownership",
+   "city": "Corsicana",
+   "phone": "903-874-7477",
    "tier": "B",
    "status": "Verified"
   },
@@ -101,6 +107,9 @@
    },
    "company": "Slovacek Sausage Co.",
    "ground": "Food & Beverage Processing",
+   "dm": "Slovacek family ownership",
+   "city": "Snook",
+   "phone": "979-272-8625",
    "tier": "B",
    "status": "Verified"
   },
@@ -130,6 +139,9 @@
    },
    "company": "93 Play Street",
    "ground": "Distribution & Wholesale",
+   "dm": "Jessica Anderson Tello; Timothy Tello",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -153,6 +165,9 @@
    },
    "company": "ANOVA Digital",
    "ground": "Brand, Marketing & Design",
+   "dm": "Kelly Johnson",
+   "city": "Richardson",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -176,6 +191,9 @@
    },
    "company": "Black Label Ingredients",
    "ground": "Transportation & Logistics",
+   "dm": "Jason Blackerby",
+   "city": "Edgecliff Village",
+   "phone": "817-423-3636",
    "tier": "A",
    "status": "Verified"
   },
@@ -199,6 +217,9 @@
    },
    "company": "Buddy Moving",
    "ground": "Transportation & Logistics",
+   "dm": "Jacob Nelson; Trenton Jardine",
+   "city": "Addison",
+   "phone": "972-767-9242",
    "tier": "A",
    "status": "Verified"
   },
@@ -222,6 +243,9 @@
    },
    "company": "ChurchCandy",
    "ground": "Brand, Marketing & Design",
+   "dm": "Brady Sticker",
+   "city": "Conroe",
+   "phone": "409-248-1657",
    "tier": "A",
    "status": "Verified"
   },
@@ -245,6 +269,9 @@
    },
    "company": "DAX Eyewear",
    "ground": "Distribution & Wholesale",
+   "dm": "Justin Dyson",
+   "city": "Nevada",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -268,6 +295,9 @@
    },
    "company": "ELITE Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Dustin Mayers",
+   "city": "Dallas",
+   "phone": "469-669-3902",
    "tier": "A",
    "status": "Verified"
   },
@@ -291,6 +321,9 @@
    },
    "company": "Elite Contracting Group",
    "ground": "Construction & Specialty Trades",
+   "dm": "Colin Hald",
+   "city": "Wimberley",
+   "phone": "512-910-3806",
    "tier": "A",
    "status": "Verified"
   },
@@ -320,6 +353,9 @@
    },
    "company": "Everyday Dose",
    "ground": "Food & Beverage Processing",
+   "dm": "Jack Savage",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -349,6 +385,9 @@
    },
    "company": "Foundry512",
    "ground": "Brand, Marketing & Design",
+   "dm": "Aaron Henry",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -372,6 +411,9 @@
    },
    "company": "Freight Flex",
    "ground": "Transportation & Logistics",
+   "dm": "Reed Rivers",
+   "city": "Denton",
+   "phone": "817-668-0666",
    "tier": "A",
    "status": "Verified"
   },
@@ -401,6 +443,9 @@
    },
    "company": "Fulfill.com",
    "ground": "Transportation & Logistics",
+   "dm": "Joe Spisak",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -424,6 +469,9 @@
    },
    "company": "Innovative Life Sciences",
    "ground": "Distribution & Wholesale",
+   "dm": "Dru Riess",
+   "city": "McKinney",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -453,6 +501,9 @@
    },
    "company": "Investment Watches",
    "ground": "Distribution & Wholesale",
+   "dm": "Jonas Berntsen",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -476,6 +527,9 @@
    },
    "company": "LEH. Homes",
    "ground": "Construction & Specialty Trades",
+   "dm": "Lane Harris",
+   "city": "El Paso",
+   "phone": "915-247-2002",
    "tier": "A",
    "status": "Verified"
   },
@@ -499,6 +553,9 @@
    },
    "company": "Maverick Power",
    "ground": "Manufacturing & Industrial",
+   "dm": "Tom Currier",
+   "city": "McKinney",
+   "phone": "972-499-4040",
    "tier": "A",
    "status": "Verified"
   },
@@ -522,6 +579,9 @@
    },
    "company": "Nutrabound Labs",
    "ground": "Manufacturing & Industrial",
+   "dm": "Markus Trillsch; JR Krcmar",
+   "city": "Bastrop",
+   "phone": "877-462-5227",
    "tier": "A",
    "status": "Verified"
   },
@@ -545,6 +605,9 @@
    },
    "company": "Signs By G",
    "ground": "Manufacturing & Industrial",
+   "dm": "Daniel Garnier; Amanda Garnier",
+   "city": "Houston",
+   "phone": "936-259-3366",
    "tier": "A",
    "status": "Verified"
   },
@@ -574,6 +637,9 @@
    },
    "company": "Stemregen",
    "ground": "Distribution & Wholesale",
+   "dm": "Ryan Riley",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -603,6 +669,9 @@
    },
    "company": "The 'Pause Life",
    "ground": "Distribution & Wholesale",
+   "dm": "Deb Millard",
+   "city": "Galveston",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -626,6 +695,9 @@
    },
    "company": "Tomball Controls",
    "ground": "Manufacturing & Industrial",
+   "dm": "Kyle Reynolds",
+   "city": "Von Ormy",
+   "phone": "830-900-3190",
    "tier": "A",
    "status": "Verified"
   },
@@ -655,6 +727,9 @@
    },
    "company": "Turtlebox Audio",
    "ground": "Distribution & Wholesale",
+   "dm": "Russell Laeding",
+   "city": "Houston",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -684,6 +759,9 @@
    },
    "company": "Vereigen Media",
    "ground": "Brand, Marketing & Design",
+   "dm": "Anuj Pakhare",
+   "city": "Austin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -713,6 +791,9 @@
    },
    "company": "Veriti",
    "ground": "Brand, Marketing & Design",
+   "dm": "Eleanor Hayden",
+   "city": "Plano",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -736,6 +817,9 @@
    },
    "company": "Yak9 Chews",
    "ground": "Distribution & Wholesale",
+   "dm": "Shristi Mishra",
+   "city": "Cedar Park",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   }

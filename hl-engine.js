@@ -410,3 +410,13 @@ if(!window.DR_SEND_HOOK){window.DR_SEND_HOOK=function(){var tr=last&&last.closes
 }catch(err){}})();
 }catch(__e){try{console.error("HOT Leads engine, section dr-374:",__e)}catch(_){}}
 /*@@ end dr-374 @@*/
+/*@@ section row-link @@*/
+try{
+/* 15 Dec 2026: a link to <page>.html#row-<key> (from Today, the Scoreboard or a hand-off note) opens the page on that row: the row is
+   shown even if a filter hid it, scrolled into view and outlined. The key is the row's # cell, as the ledger keys it. */
+(function(){function go(){var m=/^#row-(.+)$/.exec(location.hash||'');if(!m)return;var k=decodeURIComponent(m[1]).trim();var tb=document.getElementById('tb');if(!tb)return;
+ var tr=[].slice.call(tb.querySelectorAll('tr')).filter(function(r){var c=r.querySelector('td');return c&&c.textContent.trim()===k})[0];if(!tr)return;
+ tr.style.display='';tr.style.outline='2px solid #e0a45c';tr.style.outlineOffset='-2px';setTimeout(function(){tr.scrollIntoView({block:'center'})},60);}
+ window.addEventListener('hashchange',go);if(document.readyState==='complete')go();else window.addEventListener('load',go);})();
+}catch(__e){try{console.error("HOT Leads engine, section row-link:",__e)}catch(_){}}
+/*@@ end row-link @@*/

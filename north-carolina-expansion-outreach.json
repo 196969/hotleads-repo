@@ -1,7 +1,7 @@
 {
  "market": "north-carolina",
  "page": "north-carolina-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of north-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of north-carolina-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -22,5 +22,86 @@
   "rule": "Week N of the BD trackers is touch N; touch 5 is the call"
  },
  "built": "ledger.py build from the rows of north-carolina-expansion.html; zero web reads",
- "rows": {}
+ "rows": {
+  "1": {
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "pilot": {
+    "name": "Twenty named targets",
+    "market": "North Carolina",
+    "ruled": "2026-12-15",
+    "by": "the Chair, on the Founders 72 ground “name the twenty targets, then measure the replies”",
+    "rule": "South Carolina carries 16 rows that meet the rule; the last four come from the next untouched market in BD priority under the same rule (Verified, decision maker named, phone published; Tier A first, then Tier B, in page order)",
+    "first": "acquire the address, then touch 1; the call (touch 5) is available now"
+   },
+   "company": "Fairfield Chair Company",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Dixon Mitchell, President & CEO (non-family)",
+   "city": "Lenoir",
+   "phone": "828-758-5571",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "3": {
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "pilot": {
+    "name": "Twenty named targets",
+    "market": "North Carolina",
+    "ruled": "2026-12-15",
+    "by": "the Chair, on the Founders 72 ground “name the twenty targets, then measure the replies”",
+    "rule": "South Carolina carries 16 rows that meet the rule; the last four come from the next untouched market in BD priority under the same rule (Verified, decision maker named, phone published; Tier A first, then Tier B, in page order)",
+    "first": "acquire the address, then touch 1; the call (touch 5) is available now"
+   },
+   "company": "Marsh Furniture Company",
+   "ground": "Manufacturing & Industrial",
+   "dm": "David Littlefield, CEO",
+   "city": "High Point",
+   "phone": "336-884-7363",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "6": {
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "pilot": {
+    "name": "Twenty named targets",
+    "market": "North Carolina",
+    "ruled": "2026-12-15",
+    "by": "the Chair, on the Founders 72 ground “name the twenty targets, then measure the replies”",
+    "rule": "South Carolina carries 16 rows that meet the rule; the last four come from the next untouched market in BD priority under the same rule (Verified, decision maker named, phone published; Tier A first, then Tier B, in page order)",
+    "first": "acquire the address, then touch 1; the call (touch 5) is available now"
+   },
+   "company": "National Wholesale Company",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Lynda Smith Swann, President (2nd gen)",
+   "city": "Lexington",
+   "phone": "800-433-0580",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "15": {
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "pilot": {
+    "name": "Twenty named targets",
+    "market": "North Carolina",
+    "ruled": "2026-12-15",
+    "by": "the Chair, on the Founders 72 ground “name the twenty targets, then measure the replies”",
+    "rule": "South Carolina carries 16 rows that meet the rule; the last four come from the next untouched market in BD priority under the same rule (Verified, decision maker named, phone published; Tier A first, then Tier B, in page order)",
+    "first": "acquire the address, then touch 1; the call (touch 5) is available now"
+   },
+   "company": "Goodnight Brothers",
+   "ground": "Food & Beverage Processing",
+   "dm": "Bill Goodnight, Owner (Goodnight family, 3rd gen)",
+   "city": "Boone",
+   "phone": "(828) 264-8892",
+   "tier": "A",
+   "status": "Verified"
+  }
+ }
 }

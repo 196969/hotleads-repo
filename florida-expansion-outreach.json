@@ -1,7 +1,7 @@
 {
  "market": "florida",
  "page": "florida-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of florida-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of florida-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -43,6 +43,9 @@
    },
    "company": "Globe Trailers",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Bradenton",
+   "phone": "(800) 800-3484",
    "tier": "A",
    "status": "Verified"
   },
@@ -73,6 +76,9 @@
    },
    "company": "Pero Family Farms Food Company",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Delray Beach",
+   "phone": "561-498-5771",
    "tier": "A",
    "status": "Unverified"
   },
@@ -103,6 +109,9 @@
    },
    "company": "Tampa Maid Foods",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Lakeland",
+   "phone": "(800) 237-7637",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -127,6 +136,9 @@
    },
    "company": "Manufacturers Distributor, Inc. (mdi)",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Odessa",
+   "phone": "",
    "tier": "A",
    "status": "Unverified"
   },
@@ -151,6 +163,9 @@
    },
    "company": "Commercial Flooring Distributors (CFD)",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "DeBary",
+   "phone": "386-668-0121",
    "tier": "A",
    "status": "Unverified"
   },
@@ -175,6 +190,9 @@
    },
    "company": "Cypress Truck Lines",
    "ground": "Transportation & Logistics",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "(800) 545-1351",
    "tier": "A",
    "status": "Verified"
   },
@@ -205,6 +223,9 @@
    },
    "company": "Schwend, Inc.",
    "ground": "Transportation & Logistics",
+   "dm": "",
+   "city": "Dade City",
+   "phone": "423-896-1014",
    "tier": "A",
    "status": "Verified"
   },
@@ -216,6 +237,9 @@
    "contact": "none on file",
    "company": "American Tool & Mold",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Clearwater",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -240,6 +264,9 @@
    },
    "company": "Doudney Sheet Metal Works",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Winter Park",
+   "phone": "407-679-3133",
    "tier": "A",
    "status": "Unverified"
   },
@@ -264,6 +291,9 @@
    },
    "company": "Fabco Metal Products",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Daytona Beach",
+   "phone": "386-252-3730",
    "tier": "A",
    "status": "Unverified"
   },
@@ -288,6 +318,9 @@
    },
    "company": "Florida Metal Craft",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Winter Garden",
+   "phone": "407-656-1100",
    "tier": "A",
    "status": "Unverified"
   },
@@ -312,6 +345,9 @@
    },
    "company": "Chancey Metals",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -336,6 +372,9 @@
    },
    "company": "East Coast Metal Structures",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Lantana",
+   "phone": "(561) 766-2579",
    "tier": "A",
    "status": "Verified"
   },
@@ -366,6 +405,9 @@
    },
    "company": "Royal Food Distributors",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -396,6 +438,9 @@
    },
    "company": "Nylacarb Corporation",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Vero Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -407,6 +452,9 @@
    "contact": "none on file",
    "company": "Cox Distributing (Uncle Matt's adjacency)",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Clermont",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -418,6 +466,9 @@
    "contact": "none on file",
    "company": "Southern Companies",
    "ground": "Transportation & Logistics",
+   "dm": "",
+   "city": "Medley",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -441,6 +492,9 @@
    },
    "company": "Trans-Phos",
    "ground": "Transportation & Logistics",
+   "dm": "",
+   "city": "Mulberry",
+   "phone": "(800) 940-1575",
    "tier": "A",
    "status": "Verified"
   },
@@ -471,6 +525,9 @@
    },
    "company": "FMX, Inc.",
    "ground": "Transportation & Logistics",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "(904) 598-2683",
    "tier": "A",
    "status": "Verified"
   },
@@ -495,6 +552,9 @@
    },
    "company": "Prime Line Distributors",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "954-925-4500",
    "tier": "A",
    "status": "Verified"
   },
@@ -519,6 +579,9 @@
    },
    "company": "Global Food Corp.",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Miami",
+   "phone": "305-777-3514",
    "tier": "A",
    "status": "Unverified"
   },
@@ -549,6 +612,9 @@
    },
    "company": "The Father's Table",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Sanford",
+   "phone": "(407) 324-1200",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -573,6 +639,9 @@
    },
    "company": "Comarco Products",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Palatka",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -597,6 +666,9 @@
    },
    "company": "H&H Products Company",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "800-678-8448",
    "tier": "A",
    "status": "Verified"
   },
@@ -608,6 +680,9 @@
    "contact": "none on file",
    "company": "Intrepid Powerboats",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Dania Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -632,6 +707,9 @@
    },
    "company": "Contender Boats",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Homestead",
+   "phone": "305-230-1600",
    "tier": "A",
    "status": "Verified"
   },
@@ -643,6 +721,9 @@
    "contact": "none on file",
    "company": "Pipe Welders Marine",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -654,6 +735,9 @@
    "contact": "none on file",
    "company": "Aero Precision Products",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Miami",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -678,6 +762,9 @@
    },
    "company": "Southern Spring & Stamping",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Venice",
+   "phone": "941-488-2276",
    "tier": "A",
    "status": "Verified"
   },
@@ -702,6 +789,9 @@
    },
    "company": "Solutions Manufacturing",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Rockledge",
+   "phone": "321-848-0848",
    "tier": "A",
    "status": "Verified"
   },
@@ -713,6 +803,9 @@
    "contact": "none on file",
    "company": "Enser Corporation",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Pinellas Park",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -724,6 +817,9 @@
    "contact": "none on file",
    "company": "HAYDU (MD3 Company)",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Miramar",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -748,6 +844,9 @@
    },
    "company": "Brand Label Inc.",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Jacksonville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -772,6 +871,9 @@
    },
    "company": "Ritter's Printing & Packaging",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Fort Lauderdale",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -796,6 +898,9 @@
    },
    "company": "Tags & Labels Printing",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Hallandale Beach",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -807,6 +912,9 @@
    "contact": "phone only",
    "company": "Conimar Corporation",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Ocala",
+   "phone": "800-874-9735",
    "tier": "B",
    "status": "Downgraded"
   },
@@ -837,6 +945,9 @@
    },
    "company": "Howard Grocery Company",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -861,6 +972,9 @@
    },
    "company": "Quantum Distributors",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Orlando",
+   "phone": "407-647-6144",
    "tier": "A",
    "status": "Unverified"
   },
@@ -872,6 +986,9 @@
    "contact": "none on file",
    "company": "Mr. Greens Produce",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Miami / Orlando",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   }

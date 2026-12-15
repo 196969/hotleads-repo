@@ -1,7 +1,7 @@
 {
  "market": "south-carolina",
  "page": "south-carolina.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of south-carolina.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of south-carolina.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -22,6 +22,27 @@
   "rule": "Week N of the BD trackers is touch N; touch 5 is the call"
  },
  "built": "ledger.py build from the rows of south-carolina.html; zero web reads",
- "rows": {},
+ "rows": {
+  "34": {
+   "touches": [],
+   "dispositions": [],
+   "terminal": null,
+   "pilot": {
+    "name": "Twenty named targets",
+    "market": "South Carolina",
+    "ruled": "2026-12-15",
+    "by": "the Chair, on the Founders 72 ground “name the twenty targets, then measure the replies”",
+    "rule": "the first untouched market in BD priority; Verified, decision maker named, phone published; Tier A first, then Tier B, in page order",
+    "first": "acquire the address, then touch 1; the call (touch 5) is available now"
+   },
+   "company": "Titan Farms",
+   "ground": "Peaches/produce · food",
+   "dm": "Chalmers Carr family",
+   "city": "Ridge Spring",
+   "phone": "(803) 685-5381",
+   "tier": "B",
+   "status": "Verified"
+  }
+ },
  "created": "2026-11-01"
 }

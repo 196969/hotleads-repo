@@ -1,7 +1,7 @@
 {
  "market": "illinois",
  "page": "illinois.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of illinois.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of illinois.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -43,6 +43,9 @@
    },
    "company": "Rockford Toolcraft",
    "ground": "Tooling/stamping mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -66,6 +69,9 @@
    },
    "company": "Ringland-Johnson",
    "ground": "Construction/GC · Cherry Valley",
+   "dm": "",
+   "city": "Cherry Valley",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -95,6 +101,9 @@
    },
    "company": "G&D Integrated",
    "ground": "Logistics/3PL · Morton",
+   "dm": "—",
+   "city": "Morton",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -118,6 +127,9 @@
    },
    "company": "Excalibur Seasoning",
    "ground": "Seasoning/spice mfg · Pekin",
+   "dm": "",
+   "city": "Pekin",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -147,6 +159,9 @@
    },
    "company": "Sears Manufacturing",
    "ground": "Seating mfg · Davenport-adjacent (IL)",
+   "dm": "—",
+   "city": "Moline",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -170,6 +185,9 @@
    },
    "company": "Beer Nuts",
    "ground": "Snack mfg · Bloomington",
+   "dm": "",
+   "city": "Bloomington",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -199,6 +217,9 @@
    },
    "company": "Flex-N-Gate",
    "ground": "Auto parts mfg · Urbana",
+   "dm": "Shahid Khan",
+   "city": "Urbana",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -222,6 +243,9 @@
    },
    "company": "Maui Jim",
    "ground": "Sunglasses mfg · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -245,6 +269,9 @@
    },
    "company": "PHIL / Philippi-Hagenbuch",
    "ground": "Off-highway truck equip mfg · Peoria",
+   "dm": "Hagenbuch family",
+   "city": "Peoria",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -268,6 +295,9 @@
    },
    "company": "Heinkel's Packing Co.",
    "ground": "Meat processing · Decatur",
+   "dm": "Wes Heinkel",
+   "city": "Decatur",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -297,6 +327,9 @@
    },
    "company": "Litania Sports Group (Gill Athletics)",
    "ground": "Sports equipment mfg · Champaign",
+   "dm": "",
+   "city": "Champaign",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -326,6 +359,9 @@
    },
    "company": "Hendrick House",
    "ground": "Foodservice/contract dining · Urbana",
+   "dm": "",
+   "city": "Urbana",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -349,6 +385,9 @@
    },
    "company": "Henson Robinson",
    "ground": "Mechanical/roofing contractor · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -372,6 +411,9 @@
    },
    "company": "R.D. Lawrence Construction",
    "ground": "General contractor · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -395,6 +437,9 @@
    },
    "company": "Quincy: Quincy Recycle",
    "ground": "Recycling/packaging svcs · Quincy",
+   "dm": "Bickhaus family",
+   "city": "Quincy",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -418,6 +463,9 @@
    },
    "company": "Rockford Ball Screw",
    "ground": "Ball screws mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -441,6 +489,9 @@
    },
    "company": "Sjostrom & Sons",
    "ground": "General contractor · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -464,6 +515,9 @@
    },
    "company": "Scandroli Construction",
    "ground": "General contractor · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -487,6 +541,9 @@
    },
    "company": "Rockford Spring Company",
    "ground": "Springs/wire forms mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -516,6 +573,9 @@
    },
    "company": "Advanced Machine & Engineering (AME)",
    "ground": "Machine tool components mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -539,6 +599,9 @@
    },
    "company": "Bourn & Koch",
    "ground": "Machine tools mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -568,6 +631,9 @@
    },
    "company": "Moline: Group O",
    "ground": "Packaging/supply-chain svcs · Milan",
+   "dm": "Ferro family",
+   "city": "Milan",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -591,6 +657,9 @@
    },
    "company": "Crawford Company (QC)",
    "ground": "Mechanical/HVAC contractor · Rock Island",
+   "dm": "Crawford family",
+   "city": "Rock Island",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -614,6 +683,9 @@
    },
    "company": "Midstate Manufacturing",
    "ground": "Metal fabrication mfg · Galesburg",
+   "dm": "",
+   "city": "Galesburg",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -637,6 +709,9 @@
    },
    "company": "Frantz Manufacturing",
    "ground": "Hardware/rollformed mfg · Sterling",
+   "dm": "",
+   "city": "Sterling",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -666,6 +741,9 @@
    },
    "company": "Furst-McNess Company",
    "ground": "Animal nutrition/feed mfg · Freeport",
+   "dm": "",
+   "city": "Freeport",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -689,6 +767,9 @@
    },
    "company": "DUKANE (Dukane IAS)",
    "ground": "Ultrasonic/assembly equip mfg · St. Charles-safe:Sycamore",
+   "dm": "",
+   "city": "Sycamore",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -718,6 +799,9 @@
    },
    "company": "Stevens Industries",
    "ground": "Laminated products/casework mfg · Teutopolis",
+   "dm": "",
+   "city": "Teutopolis",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -741,6 +825,9 @@
    },
    "company": "Kingery Printing",
    "ground": "Commercial printing mfg · Effingham",
+   "dm": "",
+   "city": "Effingham",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -764,6 +851,9 @@
    },
    "company": "Siemer Milling Company",
    "ground": "Flour milling · Teutopolis",
+   "dm": "",
+   "city": "Teutopolis",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -787,6 +877,9 @@
    },
    "company": "Precision Planting",
    "ground": "Ag-tech/planter equip mfg · Tremont",
+   "dm": "",
+   "city": "Tremont",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -817,6 +910,9 @@
    },
    "company": "Morton Industries",
    "ground": "Metal fabrication/tube mfg · Morton",
+   "dm": "",
+   "city": "Morton",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -846,6 +942,9 @@
    },
    "company": "Peoria: EP!C",
    "ground": "Office interiors/dealer · Peoria",
+   "dm": "Widmer family",
+   "city": "Peoria",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -875,6 +974,9 @@
    },
    "company": "Sam Leman Automotive",
    "ground": "Auto dealer group · Bloomington",
+   "dm": "Leman family",
+   "city": "Bloomington",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -898,6 +1000,9 @@
    },
    "company": "Humphrey's Market",
    "ground": "Meat/market · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -921,6 +1026,9 @@
    },
    "company": "Halverson Construction",
    "ground": "Heavy/bridge construction · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -944,6 +1052,9 @@
    },
    "company": "O'Shea Builders",
    "ground": "General contractor · Springfield",
+   "dm": "O'Shea family",
+   "city": "Springfield",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -973,6 +1084,9 @@
    },
    "company": "Korte Company",
    "ground": "General contractor · Highland",
+   "dm": "Korte family",
+   "city": "Highland",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -996,6 +1110,9 @@
    },
    "company": "Highland: Basler Electric",
    "ground": "Power/generator controls mfg · Highland",
+   "dm": "Basler family",
+   "city": "Highland",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1019,6 +1136,9 @@
    },
    "company": "Highland Machine & Screw Products",
    "ground": "Precision machining mfg · Highland",
+   "dm": "",
+   "city": "Highland",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1042,6 +1162,9 @@
    },
    "company": "Flamm Orchards",
    "ground": "Orchard/produce · Cobden",
+   "dm": "",
+   "city": "Cobden",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1070,6 +1193,9 @@
    },
    "company": "Rendleman Orchards",
    "ground": "Orchard/produce · Alto Pass",
+   "dm": "",
+   "city": "Alto Pass",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1093,6 +1219,9 @@
    },
    "company": "Blue Sky Vineyard",
    "ground": "Winery · Makanda",
+   "dm": "",
+   "city": "Makanda",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1116,6 +1245,9 @@
    },
    "company": "Owl Creek Vineyard",
    "ground": "Winery · Cobden",
+   "dm": "",
+   "city": "Cobden",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1139,6 +1271,9 @@
    },
    "company": "Elizabeth: Massbach Ridge Winery",
    "ground": "Winery · Elizabeth",
+   "dm": "",
+   "city": "Elizabeth",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1168,6 +1303,9 @@
    },
    "company": "Galena: Galena Cellars",
    "ground": "Winery · Galena",
+   "dm": "Lawlor family",
+   "city": "Galena",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1191,6 +1329,9 @@
    },
    "company": "Blaum Bros. Distilling",
    "ground": "Distillery · Galena",
+   "dm": "",
+   "city": "Galena",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1214,6 +1355,9 @@
    },
    "company": "Trefzger's Bakery",
    "ground": "Bakery · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1237,6 +1381,9 @@
    },
    "company": "Alwan & Sons Meat",
    "ground": "Meat processing/retail · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1266,6 +1413,9 @@
    },
    "company": "Blind Pig Brewery",
    "ground": "Brewery · Champaign",
+   "dm": "",
+   "city": "Champaign",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1289,6 +1439,9 @@
    },
    "company": "Riggs Beer Company",
    "ground": "Brewery/farm · Urbana",
+   "dm": "",
+   "city": "Urbana",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1318,6 +1471,9 @@
    },
    "company": "DESTIHL Brewery",
    "ground": "Brewery · Normal",
+   "dm": "",
+   "city": "Normal",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1341,6 +1497,9 @@
    },
    "company": "Engrained Brewing",
    "ground": "Brewery · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1370,6 +1529,9 @@
    },
    "company": "Buzz Bomb Brewing",
    "ground": "Brewery · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1393,6 +1555,9 @@
    },
    "company": "Underbrink's Bakery",
    "ground": "Bakery · Quincy",
+   "dm": "",
+   "city": "Quincy",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1416,6 +1581,9 @@
    },
    "company": "Maze Nails (W.H. Maze)",
    "ground": "Nails/fasteners mfg · Peru",
+   "dm": "Maze family",
+   "city": "Peru",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1439,6 +1607,9 @@
    },
    "company": "Plano Molding",
    "ground": "Molded products mfg · Plano",
+   "dm": "",
+   "city": "Plano",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1468,6 +1639,9 @@
    },
    "company": "E.D. Etnyre",
    "ground": "Road equipment/tank trucks mfg · Oregon",
+   "dm": "Etnyre family",
+   "city": "Oregon",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1497,6 +1671,9 @@
    },
    "company": "Teasdale Latin Foods",
    "ground": "Bean/Latin foods processing · Hoopeston",
+   "dm": "",
+   "city": "Hoopeston",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1520,6 +1697,9 @@
    },
    "company": "The Libman Company",
    "ground": "Cleaning tools mfg · Arcola",
+   "dm": "",
+   "city": "Arcola",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1543,6 +1723,9 @@
    },
    "company": "Estwing Manufacturing",
    "ground": "Striking tools mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1566,6 +1749,9 @@
    },
    "company": "Vonachen Group",
    "ground": "Facility services · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1589,6 +1775,9 @@
    },
    "company": "Felmley-Dickerson",
    "ground": "General contractor · Bloomington",
+   "dm": "",
+   "city": "Bloomington",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1618,6 +1807,9 @@
    },
    "company": "Broeren Russo Builders",
    "ground": "General contractor · Champaign",
+   "dm": "",
+   "city": "Champaign",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1641,6 +1833,9 @@
    },
    "company": "Grunloh Construction",
    "ground": "General contractor · Effingham",
+   "dm": "",
+   "city": "Effingham",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1664,6 +1859,9 @@
    },
    "company": "Maurer-Stutz",
    "ground": "Civil engineering · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1693,6 +1891,9 @@
    },
    "company": "Refreshment Services Pepsi",
    "ground": "Beverage bottling/dist · Quincy",
+   "dm": "",
+   "city": "Quincy",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1716,6 +1917,9 @@
    },
    "company": "Valley Construction",
    "ground": "Heavy/civil construction · Rock Island",
+   "dm": "",
+   "city": "Rock Island",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1739,6 +1943,9 @@
    },
    "company": "Red Bud Industries",
    "ground": "Metal-forming equipment mfg · Red Bud",
+   "dm": "",
+   "city": "Red Bud",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1762,6 +1969,9 @@
    },
    "company": "Behrmann Meat & Processing",
    "ground": "Meat processing · Albers",
+   "dm": "",
+   "city": "Albers",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1791,6 +2001,9 @@
    },
    "company": "Eckert's Country Store & Farms",
    "ground": "Orchard/agritourism · Belleville",
+   "dm": "Eckert family",
+   "city": "Belleville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1814,6 +2027,9 @@
    },
    "company": "Plocher Construction",
    "ground": "Heavy/civil construction · Highland",
+   "dm": "",
+   "city": "Highland",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1837,6 +2053,9 @@
    },
    "company": "17th Street Barbecue",
    "ground": "BBQ/restaurant + CPG · Murphysboro",
+   "dm": "Mixon family",
+   "city": "Murphysboro",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1860,6 +2079,9 @@
    },
    "company": "DeMoulin Bros. & Company",
    "ground": "Uniforms/regalia mfg · Greenville",
+   "dm": "DeMoulin family",
+   "city": "Greenville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1889,6 +2111,9 @@
    },
    "company": "Wyffels Hybrids",
    "ground": "Seed corn · Atkinson",
+   "dm": "",
+   "city": "Atkinson",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1912,6 +2137,9 @@
    },
    "company": "Torkelson Cheese",
    "ground": "Cheese mfg · Lena",
+   "dm": "",
+   "city": "Lena",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -1941,6 +2169,9 @@
    },
    "company": "Peoria Production Solutions",
    "ground": "Contract assembly/packaging · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1970,6 +2201,9 @@
    },
    "company": "Central Illinois Trucking",
    "ground": "Trucking · Morton",
+   "dm": "",
+   "city": "Morton",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -1993,6 +2227,9 @@
    },
    "company": "Heritage Enterprises",
    "ground": "Senior living/svcs · Bloomington",
+   "dm": "",
+   "city": "Bloomington",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2022,6 +2259,9 @@
    },
    "company": "Cullinan Properties",
    "ground": "Real estate development · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2045,6 +2285,9 @@
    },
    "company": "Agracel Inc",
    "ground": "Industrial real estate dev · Effingham",
+   "dm": "",
+   "city": "Effingham",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2074,6 +2317,9 @@
    },
    "company": "Curtis Orchard & Pumpkin Patch",
    "ground": "Orchard/agritourism · Champaign",
+   "dm": "Curtis family",
+   "city": "Champaign",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2097,6 +2343,9 @@
    },
    "company": "Tanners Orchard",
    "ground": "Orchard/market · Speer",
+   "dm": "",
+   "city": "Speer",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2120,6 +2369,9 @@
    },
    "company": "Jonamac Orchard",
    "ground": "Orchard/cidery · Malta",
+   "dm": "",
+   "city": "Malta",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2143,6 +2395,9 @@
    },
    "company": "Royal Oak Farm Orchard",
    "ground": "Orchard/agritourism · Harvard",
+   "dm": "",
+   "city": "Harvard",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2172,6 +2427,9 @@
    },
    "company": "All Season Orchard",
    "ground": "Orchard/market · Woodstock",
+   "dm": "",
+   "city": "Woodstock",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2195,6 +2453,9 @@
    },
    "company": "Prairie Fruits Farm & Creamery",
    "ground": "Goat cheese/creamery · Champaign",
+   "dm": "",
+   "city": "Champaign",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2218,6 +2479,9 @@
    },
    "company": "Rader Family Farms",
    "ground": "Produce/agritourism · Normal",
+   "dm": "",
+   "city": "Normal",
+   "phone": "",
    "tier": "A",
    "status": "Verified"
   },
@@ -2247,6 +2511,9 @@
    },
    "company": "Kilgus Farmstead",
    "ground": "Dairy/creamery · Fairbury",
+   "dm": "",
+   "city": "Fairbury",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2270,6 +2537,9 @@
    },
    "company": "Del's Popcorn Shop",
    "ground": "Popcorn/confections · Decatur",
+   "dm": "",
+   "city": "Decatur",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2293,6 +2563,9 @@
    },
    "company": "Topflight Grain",
    "ground": "Grain · co-op · Bement",
+   "dm": "",
+   "city": "Bement",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2316,6 +2589,9 @@
    },
    "company": "Common Ground Food Co-op",
    "ground": "Grocery · co-op · Urbana",
+   "dm": "",
+   "city": "Urbana",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2339,6 +2615,9 @@
    },
    "company": "J.L. Clark",
    "ground": "Packaging · corporate · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2362,6 +2641,9 @@
    },
    "company": "Alliance Steel",
    "ground": "Distribution & Wholesale",
+   "dm": "Andrew \"Andy\" Gross",
+   "city": "Bedford Park",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2385,6 +2667,9 @@
    },
    "company": "Central Steel & Wire",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2414,6 +2699,9 @@
    },
    "company": "Lakeshore Beverage",
    "ground": "Distribution & Wholesale",
+   "dm": "Mike Flynn",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2437,6 +2725,9 @@
    },
    "company": "Chicago Faucets",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Des Plaines",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2460,6 +2751,9 @@
    },
    "company": "Uline",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Pleasant Prairie WI",
+   "phone": "(800) 295-5510",
    "tier": "A",
    "status": "Verified"
   },
@@ -2483,6 +2777,9 @@
    },
    "company": "Eli’s Cheesecake Company",
    "ground": "Manufacturing & Industrial",
+   "dm": "Marc Schulman",
+   "city": "Chicago",
+   "phone": "(773) 205-3800",
    "tier": "A",
    "status": "Verified"
   },
@@ -2506,6 +2803,9 @@
    },
    "company": "Beggars Pizza",
    "ground": "Multi-Site Retail",
+   "dm": "Larry (Laurance H.) Garetto",
+   "city": "Blue Island",
+   "phone": "(708) 385-1234",
    "tier": "B",
    "status": "Verified"
   },
@@ -2529,6 +2829,9 @@
    },
    "company": "Garden Fresh Market",
    "ground": "Multi-Site Retail",
+   "dm": "Adi Mor",
+   "city": "Mundelein",
+   "phone": "(847) 949-9210",
    "tier": "A",
    "status": "Verified"
   },
@@ -2552,6 +2855,9 @@
    },
    "company": "Binny’s Beverage Depot",
    "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "Niles",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2581,6 +2887,9 @@
    },
    "company": "Vosges Haut-Chocolat",
    "ground": "Multi-Site Retail",
+   "dm": "Katrina Markoff",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2604,6 +2913,9 @@
    },
    "company": "Norcon Inc.",
    "ground": "Construction & Specialty Trades",
+   "dm": "Charles Norwesh",
+   "city": "Chicago",
+   "phone": "(312) 715-9200",
    "tier": "A",
    "status": "Verified"
   },
@@ -2627,6 +2939,9 @@
    },
    "company": "Ujamaa Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jimmy Akintonde",
+   "city": "Chicago",
+   "phone": "(773) 374-1300",
    "tier": "A",
    "status": "Verified"
   },
@@ -2650,6 +2965,9 @@
    },
    "company": "Milhouse Engineering",
    "ground": "Professional Services",
+   "dm": "Wilbur C. Milhouse III",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2673,6 +2991,9 @@
    },
    "company": "Primera Engineers",
    "ground": "Professional Services",
+   "dm": "Erin Inman, PE",
+   "city": "Chicago",
+   "phone": "(312) 606-0910",
    "tier": "A",
    "status": "Verified"
   },
@@ -2696,6 +3017,9 @@
    },
    "company": "Environmental Design International",
    "ground": "Professional Services",
+   "dm": "Leslie J. Sawyer",
+   "city": "Chicago",
+   "phone": "(312) 345-1400",
    "tier": "A",
    "status": "Verified"
   },
@@ -2719,6 +3043,9 @@
    },
    "company": "Terra Engineering",
    "ground": "Professional Services",
+   "dm": "Karen Steingraber & Jamil Bou-Saab",
+   "city": "Chicago",
+   "phone": "(312) 467-0123",
    "tier": "A",
    "status": "Verified"
   },
@@ -2742,6 +3069,9 @@
    },
    "company": "GSG Consultants",
    "ground": "Professional Services",
+   "dm": "Guillermo Garcia",
+   "city": "Chicago",
+   "phone": "(630) 994-2600",
    "tier": "A",
    "status": "Verified"
   },
@@ -2765,6 +3095,9 @@
    },
    "company": "Epstein",
    "ground": "Professional Services",
+   "dm": "CEO name UNRESOLVED — company is 100% employee-owned (ESOP)",
+   "city": "Chicago",
+   "phone": "(312) 454-9100",
    "tier": "B",
    "status": "Unverified"
   },
@@ -2788,6 +3121,9 @@
    },
    "company": "Wight & Company",
    "ground": "Professional Services",
+   "dm": "Mark Wight",
+   "city": "Darien",
+   "phone": "(312) 261-5700",
    "tier": "A",
    "status": "Verified"
   },
@@ -2811,6 +3147,9 @@
    },
    "company": "Cordogan Clark",
    "ground": "Professional Services",
+   "dm": "John G. Cordogan & John W. Clark",
+   "city": "Aurora",
+   "phone": "(630) 896-4678",
    "tier": "A",
    "status": "Verified"
   },
@@ -2834,6 +3173,9 @@
    },
    "company": "Eriksson Engineering",
    "ground": "Professional Services",
+   "dm": "Glen Eriksson, PE",
+   "city": "Grayslake",
+   "phone": "(847) 223-4804",
    "tier": "A",
    "status": "Verified"
   },
@@ -2857,6 +3199,9 @@
    },
    "company": "Christopher B. Burke Engineering",
    "ground": "Professional Services",
+   "dm": "Dr. Christopher B. Burke",
+   "city": "Rosemont",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -2880,6 +3225,9 @@
    },
    "company": "Miller Cooper & Co.",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Deerfield",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -2903,6 +3251,9 @@
    },
    "company": "Weiss & Company",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Glenview",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -2926,6 +3277,9 @@
    },
    "company": "Porte Brown",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Elk Grove Village",
+   "phone": "(847) 956-1040",
    "tier": "A",
    "status": "Reclassified"
   },
@@ -2949,6 +3303,9 @@
    },
    "company": "Mowery & Schoenfeld",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Lincolnshire",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -2979,6 +3336,9 @@
    },
    "company": "Warady & Davis",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Deerfield",
+   "phone": "",
    "tier": "B",
    "status": "Reclassified"
   },
@@ -3002,6 +3362,9 @@
    },
    "company": "Ace Metal Crafts",
    "ground": "Manufacturing & Industrial",
+   "dm": "Keith Stout, CEO & Angela Pitzo, President",
+   "city": "Bensenville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3025,6 +3388,9 @@
    },
    "company": "Chicago White Metal Casting",
    "ground": "Manufacturing & Industrial",
+   "dm": "Eric Treiber",
+   "city": "Bensenville",
+   "phone": "(630) 595-4424",
    "tier": "A",
    "status": "Verified"
   },
@@ -3048,6 +3414,9 @@
    },
    "company": "Superior Joining Technologies",
    "ground": "Manufacturing & Industrial",
+   "dm": "Teresa Beach-Shelow",
+   "city": "Machesney Park",
+   "phone": "(815) 282-7581",
    "tier": "A",
    "status": "Verified"
   },
@@ -3076,6 +3445,9 @@
    },
    "company": "Midwest Orthopaedics at Rush",
    "ground": "Professional Services",
+   "dm": "Dr. Brian Cole, Managing Partner",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3099,6 +3471,9 @@
    },
    "company": "Lundbeck US",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Deerfield",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3122,6 +3497,9 @@
    },
    "company": "Ryan Companies (Chicago)",
    "ground": "Construction & Specialty Trades",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3145,6 +3523,9 @@
    },
    "company": "Lamar Johnson Collaborative",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3168,6 +3549,9 @@
    },
    "company": "dbHMS",
    "ground": "Professional Services",
+   "dm": "Sachin Anand",
+   "city": "Chicago",
+   "phone": "(312) 915-0557",
    "tier": "A",
    "status": "Verified"
   },
@@ -3191,6 +3575,9 @@
    },
    "company": "Interface Engineering (Chicago)",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3214,6 +3601,9 @@
    },
    "company": "Sebert Landscaping",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jeff Sebert",
+   "city": "Bartlett",
+   "phone": "(630) 497-1000",
    "tier": "A",
    "status": "Verified"
   },
@@ -3242,6 +3632,9 @@
    },
    "company": "Christy Webber Landscapes",
    "ground": "Construction & Specialty Trades",
+   "dm": "Christy Webber",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3265,6 +3658,9 @@
    },
    "company": "ILT Vignocchi",
    "ground": "Construction & Specialty Trades",
+   "dm": "Donna Vignocchi Zych",
+   "city": "Wauconda",
+   "phone": "(847) 487-5200",
    "tier": "A",
    "status": "Verified"
   },
@@ -3295,6 +3691,9 @@
    },
    "company": "Arrow Road Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "John F. Healy, Esq.",
+   "city": "Mount Prospect",
+   "phone": "(847) 437-0700",
    "tier": "A",
    "status": "Verified"
   },
@@ -3318,6 +3717,9 @@
    },
    "company": "Curran Contracting",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jason Recob",
+   "city": "Crystal Lake",
+   "phone": "(815) 455-5100",
    "tier": "A",
    "status": "Verified"
   },
@@ -3341,6 +3743,9 @@
    },
    "company": "Peter Baker & Son",
    "ground": "Construction & Specialty Trades",
+   "dm": "Art Baker (Arthur II), President & Rob Baker",
+   "city": "Lake Bluff",
+   "phone": "(847) 362-3663",
    "tier": "A",
    "status": "Verified"
   },
@@ -3364,6 +3769,9 @@
    },
    "company": "Gurtz Electric",
    "ground": "Construction & Specialty Trades",
+   "dm": "Frank Gurtz",
+   "city": "Arlington Heights",
+   "phone": "(847) 734-2400",
    "tier": "A",
    "status": "Verified"
   },
@@ -3393,6 +3801,9 @@
    },
    "company": "Continental Electrical Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "David Chorley, President",
+   "city": "Oak Brook",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3416,6 +3827,9 @@
    },
    "company": "Great Lakes Plumbing & Heating",
    "ground": "Construction & Specialty Trades",
+   "dm": "Justin Treutelaar, President",
+   "city": "Chicago",
+   "phone": "(773) 489-0400",
    "tier": "A",
    "status": "Verified"
   },
@@ -3445,6 +3859,9 @@
    },
    "company": "Hill Mechanical Group",
    "ground": "Construction & Specialty Trades",
+   "dm": "Jim (James B.) Hill II",
+   "city": "Franklin Park",
+   "phone": "(847) 451-5000",
    "tier": "B",
    "status": "Verified"
   },
@@ -3468,6 +3885,9 @@
    },
    "company": "Sherman Mechanical",
    "ground": "Construction & Specialty Trades",
+   "dm": "Michael Kivland",
+   "city": "Cary",
+   "phone": "(847) 462-1000",
    "tier": "A",
    "status": "Verified"
   },
@@ -3497,6 +3917,9 @@
    },
    "company": "Habitat Company",
    "ground": "Professional Services",
+   "dm": "Matt Fiascone",
+   "city": "Chicago",
+   "phone": "(312) 527-5400",
    "tier": "A",
    "status": "Verified"
   },
@@ -3520,6 +3943,9 @@
    },
    "company": "Waterton",
    "ground": "Professional Services",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3543,6 +3969,9 @@
    },
    "company": "Interra Realty",
    "ground": "Professional Services",
+   "dm": "David Goss & Jon Morgan",
+   "city": "Chicago",
+   "phone": "(312) 361-3140",
    "tier": "A",
    "status": "Verified"
   },
@@ -3566,6 +3995,9 @@
    },
    "company": "Kiser Group",
    "ground": "Professional Services",
+   "dm": "Lee Kiser",
+   "city": "Chicago",
+   "phone": "(773) 293-5000",
    "tier": "A",
    "status": "Verified"
   },
@@ -3589,6 +4021,9 @@
    },
    "company": "Essex Realty Group",
    "ground": "Professional Services",
+   "dm": "Doug Imber",
+   "city": "Chicago",
+   "phone": "(773) 305-4900",
    "tier": "A",
    "status": "Verified"
   },
@@ -3617,6 +4052,9 @@
    },
    "company": "Dream Town Realty",
    "ground": "Professional Services",
+   "dm": "Yuval Degani",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3640,6 +4078,9 @@
    },
    "company": "Wheatland Title",
    "ground": "Professional Services",
+   "dm": "John D. Ammons",
+   "city": "Yorkville",
+   "phone": "(630) 892-2323",
    "tier": "A",
    "status": "Verified"
   },
@@ -3663,6 +4104,9 @@
    },
    "company": "Echo Global Logistics",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3686,6 +4130,9 @@
    },
    "company": "Arrive Logistics (Chicago)",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3709,6 +4156,9 @@
    },
    "company": "ITS Logistics (Chicago)",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3738,6 +4188,9 @@
    },
    "company": "Reliable Sprinkler",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Elmhurst",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3767,6 +4220,9 @@
    },
    "company": "Sloan Valve Company",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Franklin Park",
+   "phone": "(800) 982-5839",
    "tier": "B",
    "status": "Verified"
   },
@@ -3790,6 +4246,9 @@
    },
    "company": "Chicago Tag & Label",
    "ground": "Manufacturing & Industrial",
+   "dm": "F. Paul Valenti Jr. (Francis P. Valenti)",
+   "city": "Libertyville",
+   "phone": "(800) 826-8260",
    "tier": "A",
    "status": "Verified"
   },
@@ -3813,6 +4272,9 @@
    },
    "company": "Ward/Kraft (Chicago)",
    "ground": "Manufacturing & Industrial",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3842,6 +4304,9 @@
    },
    "company": "Napleton Automotive Group",
    "ground": "Multi-Site Retail",
+   "dm": "Ed Napleton",
+   "city": "Westmont",
+   "phone": "(630) 530-3955",
    "tier": "A",
    "status": "Verified"
   },
@@ -3871,6 +4336,9 @@
    },
    "company": "Gerald Auto Group",
    "ground": "Multi-Site Retail",
+   "dm": "Gerald family, 3rd generation at the helm",
+   "city": "Naperville",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3894,6 +4362,9 @@
    },
    "company": "Gary Lang Auto Group",
    "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "McHenry",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -3923,6 +4394,9 @@
    },
    "company": "Advantage Chevrolet",
    "ground": "Multi-Site Retail",
+   "dm": "Desmond Roberts",
+   "city": "Bolingbrook",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3952,6 +4426,9 @@
    },
    "company": "Bredemann Auto Group",
    "ground": "Multi-Site Retail",
+   "dm": "Bredemann family, 4th generation working in the business",
+   "city": "Park Ridge",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3975,6 +4452,9 @@
    },
    "company": "Freedman Seating",
    "ground": "Manufacturing & Industrial",
+   "dm": "Craig Freedman",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   },
@@ -3998,6 +4478,9 @@
    },
    "company": "Origin Investments",
    "ground": "Professional Services",
+   "dm": "David Scherer",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Verified"
   }

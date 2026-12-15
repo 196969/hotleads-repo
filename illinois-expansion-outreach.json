@@ -1,7 +1,7 @@
 {
  "market": "illinois",
  "page": "illinois-expansion.html",
- "schema": "outreach v2 — keyed by the row key (# cell) of illinois-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source",
+ "schema": "outreach v2 — keyed by the row key (# cell) of illinois-expansion.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source",
  "cadence": {
   "days": [
    0,
@@ -43,6 +43,9 @@
    },
    "company": "Mel-O-Cream Donuts International",
    "ground": "Wholesale donuts / bakery · food",
+   "dm": "Eric Larson, President/CEO; Chad & Chris Larson",
+   "city": "Springfield",
+   "phone": "217-525-1084",
    "tier": "A",
    "status": "Verified"
   },
@@ -66,6 +69,9 @@
    },
    "company": "PBC Linear (Pacific Bearing Company)",
    "ground": "Linear bearings / guides · manufacturing",
+   "dm": "Robert Schroeder, Owner/CEO; Thomas Schroeder",
+   "city": "Roscoe",
+   "phone": "(815) 389-5600",
    "tier": "A",
    "status": "Verified"
   },
@@ -89,6 +95,9 @@
    },
    "company": "Nudo Products, Inc.",
    "ground": "Laminated panels / building products · manufacturing",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "217-528-5636",
    "tier": "B",
    "status": "Verified"
   },
@@ -112,6 +121,9 @@
    },
    "company": "Otto Baum Company, Inc.",
    "ground": "Masonry / concrete / construction · manufacturing",
+   "dm": "",
+   "city": "Morton",
+   "phone": "309-266-7114",
    "tier": "A",
    "status": "Verified"
   },
@@ -135,6 +147,9 @@
    },
    "company": "Martin Equipment of Illinois, Inc.",
    "ground": "John Deere construction/ag dealer · distribution",
+   "dm": "",
+   "city": "Roanoke / East Moline",
+   "phone": "309-523-2131",
    "tier": "A",
    "status": "Verified"
   },
@@ -158,6 +173,9 @@
    },
    "company": "Birkey's Farm Store, Inc.",
    "ground": "Case IH ag equipment dealer · distribution",
+   "dm": "",
+   "city": "Rantoul",
+   "phone": "217-892-2100",
    "tier": "A",
    "status": "Verified"
   },
@@ -181,6 +199,9 @@
    },
    "company": "P.J. Hoerr, Inc.",
    "ground": "Commercial construction / concrete · manufacturing",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "309-698-3600",
    "tier": "A",
    "status": "Verified"
   },
@@ -209,6 +230,9 @@
    },
    "company": "Hagerty Brothers Company",
    "ground": "Industrial / janitorial supply distribution — distribution",
+   "dm": "Hagerty family (5th/6th gen)",
+   "city": "Peoria",
+   "phone": "309-676-1834",
    "tier": "B",
    "status": "Verified"
   },
@@ -238,6 +262,9 @@
    },
    "company": "River City Construction, L.L.C.",
    "ground": "Commercial / industrial construction · manufacturing",
+   "dm": "",
+   "city": "East Peoria",
+   "phone": "309-698-5620",
    "tier": "A",
    "status": "Verified"
   },
@@ -267,6 +294,9 @@
    },
    "company": "Uftring Auto Group",
    "ground": "Automotive dealer group · distribution",
+   "dm": "",
+   "city": "East Peoria",
+   "phone": "309-698-3333",
    "tier": "A",
    "status": "Verified"
   },
@@ -290,6 +320,9 @@
    },
    "company": "Koenig Body & Equipment, Inc.",
    "ground": "Truck bodies / equipment upfit · manufacturing",
+   "dm": "",
+   "city": "Peoria area",
+   "phone": "309-673-1611",
    "tier": "A",
    "status": "Verified"
   },
@@ -313,6 +346,9 @@
    },
    "company": "A. Lucas & Sons Steel",
    "ground": "Structural steel fabrication · manufacturing",
+   "dm": "Lucas family ownership",
+   "city": "Peoria",
+   "phone": "309-673-8259",
    "tier": "B",
    "status": "Verified"
   },
@@ -336,6 +372,9 @@
    },
    "company": "JTEC Industries, Inc.",
    "ground": "Material-handling equipment · manufacturing",
+   "dm": "",
+   "city": "East Peoria",
+   "phone": "309-694-9200",
    "tier": "A",
    "status": "Verified"
   },
@@ -359,6 +398,9 @@
    },
    "company": "Hampton Distributing Co.",
    "ground": "Foodservice / grocery distribution · distribution",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "309-673-4381",
    "tier": "A",
    "status": "Verified"
   },
@@ -382,6 +424,9 @@
    },
    "company": "Gonnella Baking Company",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Chicago / Aurora",
+   "phone": "773-745-0100",
    "tier": "A",
    "status": "Verified"
   },
@@ -411,6 +456,9 @@
    },
    "company": "Fellowes Brands",
    "ground": "Manufacturing & Industrial",
+   "dm": "Fellowes family (4th gen; John Fellowes CEO)",
+   "city": "Itasca",
+   "phone": "630-893-1600",
    "tier": "B",
    "status": "Verified"
   },
@@ -434,6 +482,9 @@
    },
    "company": "Azteca Foods, Inc.",
    "ground": "Food & Beverage Processing",
+   "dm": "Art Velasquez, Owner",
+   "city": "Chicago",
+   "phone": "708-563-6600",
    "tier": "A",
    "status": "Verified"
   },
@@ -457,6 +508,9 @@
    },
    "company": "El Milagro, Inc.",
    "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "312-624-8306",
    "tier": "A",
    "status": "Verified"
   },
@@ -480,6 +534,9 @@
    },
    "company": "Supreme Lobster & Seafood Co.",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Villa Park",
+   "phone": "630-832-6700",
    "tier": "A",
    "status": "Verified"
   },
@@ -509,6 +566,9 @@
    },
    "company": "Fortune Fish & Gourmet",
    "ground": "Distribution & Wholesale",
+   "dm": "Weinstein family / private ownership (confirm)",
+   "city": "Bensenville",
+   "phone": "630-860-7100",
    "tier": "B",
    "status": "Verified"
   },
@@ -538,6 +598,9 @@
    },
    "company": "Testa Produce, Inc.",
    "ground": "Distribution & Wholesale",
+   "dm": "Testa family (4th gen)",
+   "city": "Chicago",
+   "phone": "312-521-8000",
    "tier": "B",
    "status": "Verified"
   },
@@ -567,6 +630,9 @@
    },
    "company": "Chicago Tube & Iron Company",
    "ground": "Distribution & Wholesale",
+   "dm": "",
+   "city": "Romeoville",
+   "phone": "630-771-3400",
    "tier": "B",
    "status": "Verified"
   },
@@ -596,6 +662,9 @@
    },
    "company": "Evergreen",
    "ground": "Food & Beverage Processing",
+   "dm": "Emily Groden",
+   "city": "Glencoe",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -625,6 +694,9 @@
    },
    "company": "FARE",
    "ground": "Food & Beverage Processing",
+   "dm": "Kasia Bednarz",
+   "city": "Chicago",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -654,6 +726,9 @@
    },
    "company": "Groomie",
    "ground": "Distribution & Wholesale",
+   "dm": "Anant Handa; Ashley Handa",
+   "city": "Libertyville",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -683,6 +758,9 @@
    },
    "company": "Houndsy",
    "ground": "Distribution & Wholesale",
+   "dm": "Pavan Bapu",
+   "city": "Palatine",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -712,6 +790,9 @@
    },
    "company": "Promowise",
    "ground": "Brand, Marketing & Design",
+   "dm": "Kyle Heyen",
+   "city": "Elgin",
+   "phone": "",
    "tier": "B",
    "status": "Unverified"
   },
@@ -735,6 +816,9 @@
    },
    "company": "RSD Construction",
    "ground": "Construction & Specialty Trades",
+   "dm": "Craig Damm",
+   "city": "St. Charles",
+   "phone": "630-578-9797",
    "tier": "A",
    "status": "Verified"
   },
@@ -758,6 +842,9 @@
    },
    "company": "The Peachbark Winery",
    "ground": "Winery · café · Alto Pass",
+   "dm": "",
+   "city": "Alto Pass",
+   "phone": "(618) 893-4923",
    "tier": "B",
    "status": "Unverified"
   },
@@ -781,6 +868,9 @@
    },
    "company": "BITCO Insurance Companies (Old Republic Bitco)",
    "ground": "Commercial insurance · Old Republic group",
+   "dm": "",
+   "city": "Davenport, Iowa",
+   "phone": "800.475.4477",
    "tier": "B",
    "status": "Unverified"
   }

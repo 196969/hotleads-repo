@@ -8,7 +8,7 @@ This program reads those lines and writes them as structured records, one ledger
 Every engine, console, Today and Scoreboard surface reads the ledger; nothing counts note text again.
 
 Usage:
-  python3 ledger.py build     write all 52 ledgers from the rows (zero web reads)
+  python3 ledger.py build     write all 52 ledgers and ledger-index.json from the rows (zero web reads)
   python3 ledger.py check     exit 1 if any ledger disagrees with its rows (the gate runs this)
 
 Rules:
@@ -212,6 +212,11 @@ def build_page(market, kind, root='.'):
             plan(rec)
         rec['company'] = company(r.get('Company', ''))
         rec['ground'] = ground(r.get('Company', ''))
+        dm = re.search(r'<strong>(.*?)</strong>', r.get('Decision maker', ''), re.S)
+        rec['dm'] = cl(dm.group(1)) if dm else ''
+        rec['city'] = '' if cl(r.get('City', '')) in ('', '\u2014', '-') else cl(r.get('City', ''))
+        tel = re.search(r'href="tel:([^"]+)"[^>]*>(.*?)</a>', r.get('Phone', ''), re.S)
+        rec['phone'] = cl(tel.group(2)) if tel else ''
         rec['tier'] = cl(r.get('Tier', ''))
         rec['status'] = cl(r.get('Status', ''))
         out[key] = rec
@@ -221,7 +226,7 @@ def build_page(market, kind, root='.'):
     doc = {
         'market': market, 'page': page + '.html',
         'schema': 'outreach v2 — keyed by the row key (# cell) of ' + page + '.html; touches[{n,date,address,by}], dispositions[{code,date,by,note}], '
-                  'terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, source',
+                  'terminal{state,reason,date}, next (the next cadence date), nextTouch{n,label,channel}, company, ground, tier, status, dm, city, phone, source',
         'cadence': {'days': CAD, 'labels': LABEL, 'rule': 'Week N of the BD trackers is touch N; touch 5 is the call'},
         'built': 'ledger.py build from the rows of ' + page + '.html; zero web reads',
         'rows': out,
@@ -230,6 +235,50 @@ def build_page(market, kind, root='.'):
         if k in old:
             doc[k] = old[k]
     return path, doc
+
+
+def names():
+    """Display name for a market slug, read from the market page's own <title> where it names the state."""
+    return {m: m.replace('-', ' ').title() for m in markets()}
+
+
+def priority(root='.'):
+    """BD priority order as the market index lists it (Florida first, Southeast next, then verified depth)."""
+    h = open(os.path.join(root, 'index.html'), encoding='utf-8').read(); M = set(markets(root)); out = []
+    for m in re.finditer(r'href="([a-z-]+)\.html"', h):
+        if m.group(1) in M and m.group(1) not in out:
+            out.append(m.group(1))
+    return out + [m for m in sorted(M) if m not in out]
+
+
+def index_doc(root='.'):
+    """ledger-index.json: what Today and the Scoreboard read beside the ledgers — the market order, each market's contact data
+    (Verified Tier A/B rows: with an address, with a phone, phone only, neither, started) and the acquisition list
+    (every Verified Tier A/B row with no address, Tier A first). Every figure is counted from the rows on this run."""
+    out = {'built': 'ledger.py build from the rows of the 52 working and expansion pages; zero web reads',
+           'cadence': {'days': CAD, 'labels': LABEL},
+           'markets': [], 'acquire': []}
+    N = names()
+    for m in priority(root):
+        c = {'market': m, 'name': N[m], 'pages': [m + '.html', m + '-expansion.html'], 'ledgers': [m + '-outreach.json', m + '-expansion-outreach.json'],
+             'verifiedAB': 0, 'email': 0, 'phone': 0, 'phoneOnly': 0, 'neither': 0, 'started': 0}
+        for kind in ('', '-expansion'):
+            page = m + kind
+            led = json.load(open(os.path.join(root, page + '-outreach.json'), encoding='utf-8'))['rows']
+            for r in rows(os.path.join(root, page + '.html')):
+                if cl(r.get('Tier', '')) not in ('A', 'B') or cl(r.get('Status', '')) != 'Verified':
+                    continue
+                k = cl(r.get('#', '')); he = bool(re.search(r'[\w.+-]+@[\w.-]+\.\w+', cl(r.get('Email', '')))); hp = 'tel:' in r.get('Phone', '')
+                c['verifiedAB'] += 1; c['email'] += he; c['phone'] += hp; c['phoneOnly'] += (hp and not he); c['neither'] += (not hp and not he)
+                c['started'] += bool(led.get(k, {}).get('touches'))
+                if not he:
+                    dm = re.search(r'<strong>(.*?)</strong>', r.get('Decision maker', ''), re.S)
+                    out['acquire'].append({'m': m, 'page': page + '.html', 'key': k, 'company': company(r.get('Company', '')), 'tier': cl(r.get('Tier', '')),
+                                           'dm': cl(dm.group(1)) if dm else '', 'phone': hp, 'city': cl(r.get('City', ''))})
+        out['markets'].append(c)
+    rank = {m: i for i, m in enumerate(priority(root))}
+    out['acquire'].sort(key=lambda x: (x['tier'], not x['dm'], rank[x['m']], int(x['key']) if x['key'].isdigit() else 0))
+    return out
 
 
 def dump(doc):
@@ -256,6 +305,11 @@ def main():
                 cur = open(path, encoding='utf-8').read() if os.path.exists(path) else ''
                 if cur != s:
                     bad.append(os.path.basename(path))
+    idx = dump(index_doc())
+    if cmd == 'build':
+        open('ledger-index.json', 'w', encoding='utf-8').write(idx)
+    elif (open('ledger-index.json', encoding='utf-8').read() if os.path.exists('ledger-index.json') else '') != idx:
+        bad.append('ledger-index.json')
     print('ledger · %d pages · %d rows with an outreach record · %d touches · %d stops · %d bounced · %d automatic replies'
           % (len(markets()) * 2, tot['rows'], tot['touches'], tot['stops'], tot['bounced'], tot['auto'])
           + (' · disagree with their rows: %s' % bad if bad else ''))
