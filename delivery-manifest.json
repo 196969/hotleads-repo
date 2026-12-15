@@ -1,13 +1,17 @@
 {
- "item": "Arrow Road hold",
+ "item": "Addresses, 15 Dec: Tennessee and North Carolina",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "f1da7f0",
+ "base": "48d5448",
  "date": "2026-12-15",
- "purpose": "Ownership re-check",
+ "purpose": "28 checked addresses entered",
  "files": [
   "delivery-manifest.json",
-  "illinois-outreach.json",
-  "illinois.html"
+  "index.html",
+  "ledger-index.json",
+  "north-carolina-expansion.html",
+  "north-carolina.html",
+  "tennessee-expansion.html",
+  "tennessee.html"
  ]
 }

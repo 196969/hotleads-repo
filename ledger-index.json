@@ -85,10 +85,10 @@
     "north-carolina-expansion-outreach.json"
    ],
    "verifiedAB": 106,
-   "email": 3,
+   "email": 16,
    "phone": 13,
-   "phoneOnly": 10,
-   "neither": 93,
+   "phoneOnly": 8,
+   "neither": 82,
    "started": 0
   },
   {
@@ -103,10 +103,10 @@
     "tennessee-expansion-outreach.json"
    ],
    "verifiedAB": 180,
-   "email": 0,
+   "email": 14,
    "phone": 19,
-   "phoneOnly": 19,
-   "neither": 161,
+   "phoneOnly": 16,
+   "neither": 150,
    "started": 0
   },
   {
@@ -679,17 +679,6 @@
   {
    "m": "north-carolina",
    "page": "north-carolina-expansion.html",
-   "key": "1",
-   "company": "Fairfield Chair Company",
-   "tier": "A",
-   "dm": "Dixon Mitchell, President & CEO (non-family)",
-   "phone": true,
-   "city": "Lenoir",
-   "site": "fairfieldchair.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina-expansion.html",
    "key": "3",
    "company": "Marsh Furniture Company",
    "tier": "A",
@@ -708,17 +697,6 @@
    "phone": true,
    "city": "Lexington",
    "site": "shopnational.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina-expansion.html",
-   "key": "15",
-   "company": "Goodnight Brothers",
-   "tier": "A",
-   "dm": "Bill Goodnight, Owner (Goodnight family, 3rd gen)",
-   "phone": true,
-   "city": "Boone",
-   "site": "goodnightbrothers.com"
   },
   {
    "m": "north-carolina",
@@ -811,17 +789,6 @@
   {
    "m": "tennessee",
    "page": "tennessee-expansion.html",
-   "key": "6",
-   "company": "Valley Apparel, L.L.C.",
-   "tier": "A",
-   "dm": "John Niethammer, Owner/President",
-   "phone": true,
-   "city": "Knoxville",
-   "site": "valleyapparel.net"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee-expansion.html",
    "key": "7",
    "company": "Central Distributors, Inc.",
    "tier": "A",
@@ -866,17 +833,6 @@
   {
    "m": "tennessee",
    "page": "tennessee-expansion.html",
-   "key": "47",
-   "company": "Dreamliner Luxury Coaches",
-   "tier": "A",
-   "dm": "Rich Thomson",
-   "phone": true,
-   "city": "Whites Creek",
-   "site": "dreamlinercoaches.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee-expansion.html",
    "key": "49",
    "company": "SeekOne Roofing Company",
    "tier": "A",
@@ -884,28 +840,6 @@
    "phone": true,
    "city": "Brentwood",
    "site": "seekoneroof.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee-expansion.html",
-   "key": "50",
-   "company": "True Metal Supply",
-   "tier": "A",
-   "dm": "Adam Clark",
-   "phone": true,
-   "city": "Knoxville",
-   "site": "truemetalsupply.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
-   "key": "86",
-   "company": "Averitt Express",
-   "tier": "A",
-   "dm": "Gary Sasser",
-   "phone": false,
-   "city": "Cookeville",
-   "site": "averitt.com"
   },
   {
    "m": "tennessee",
@@ -4055,17 +3989,6 @@
   },
   {
    "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "13",
-   "company": "Sam Jones BBQ",
-   "tier": "B",
-   "dm": "Sam Jones",
-   "phone": false,
-   "city": "Winterville",
-   "site": "samjonesbbq.com"
-  },
-  {
-   "m": "north-carolina",
    "page": "north-carolina-expansion.html",
    "key": "13",
    "company": "Neese's Country Sausage",
@@ -4342,17 +4265,6 @@
   {
    "m": "north-carolina",
    "page": "north-carolina.html",
-   "key": "70",
-   "company": "Gaston Systems",
-   "tier": "B",
-   "dm": "Christoph Aurich",
-   "phone": false,
-   "city": "Stanley",
-   "site": "gastonsystems.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
    "key": "71",
    "company": "Hickory Springs Manufacturing",
    "tier": "B",
@@ -4452,17 +4364,6 @@
   {
    "m": "north-carolina",
    "page": "north-carolina.html",
-   "key": "84",
-   "company": "Videri Chocolate Factory",
-   "tier": "B",
-   "dm": "Sam Ratto",
-   "phone": false,
-   "city": "Raleigh",
-   "site": "viderichocolatefactory.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
    "key": "85",
    "company": "Escazu Chocolates",
    "tier": "B",
@@ -4470,17 +4371,6 @@
    "phone": false,
    "city": "Raleigh",
    "site": "escazuchocolates.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "86",
-   "company": "Larry’s Coffee",
-   "tier": "B",
-   "dm": "Jessie Lotrecchiano",
-   "phone": false,
-   "city": "Raleigh",
-   "site": "larryscoffee.com"
   },
   {
    "m": "north-carolina",
@@ -4562,17 +4452,6 @@
   {
    "m": "north-carolina",
    "page": "north-carolina.html",
-   "key": "102",
-   "company": "Weaver Cooke Construction",
-   "tier": "B",
-   "dm": "Steve Allison",
-   "phone": false,
-   "city": "Greensboro",
-   "site": "weavercooke.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
    "key": "103",
    "company": "D.H. Griffin Companies",
    "tier": "B",
@@ -4591,17 +4470,6 @@
    "phone": false,
    "city": "Winston-Salem",
    "site": "flblum.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "105",
-   "company": "Landmark Builders",
-   "tier": "B",
-   "dm": "Rusty Garrett",
-   "phone": false,
-   "city": "Winston-Salem",
-   "site": "landmarkbuilders.com"
   },
   {
    "m": "north-carolina",
@@ -4679,17 +4547,6 @@
    "phone": false,
    "city": "Raleigh",
    "site": "riggsharrod.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "117",
-   "company": "Bobbitt Design Build",
-   "tier": "B",
-   "dm": "Brian Denisar",
-   "phone": false,
-   "city": "Raleigh",
-   "site": "bobbitt.com"
   },
   {
    "m": "north-carolina",
@@ -4848,17 +4705,6 @@
   {
    "m": "north-carolina",
    "page": "north-carolina.html",
-   "key": "177",
-   "company": "Sundance Power Systems",
-   "tier": "B",
-   "dm": "Dave Hollister",
-   "phone": false,
-   "city": "Weaverville",
-   "site": "sundancepower.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
    "key": "178",
    "company": "Highland Brewing",
    "tier": "B",
@@ -4866,28 +4712,6 @@
    "phone": false,
    "city": "Asheville",
    "site": "highlandbrewing.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "182",
-   "company": "Burial Beer",
-   "tier": "B",
-   "dm": "Jess Reiser",
-   "phone": false,
-   "city": "Asheville",
-   "site": "burialbeer.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "183",
-   "company": "Hi-Wire Brewing",
-   "tier": "B",
-   "dm": "Adam Charnack",
-   "phone": false,
-   "city": "Asheville",
-   "site": "hiwirebrewing.com"
   },
   {
    "m": "north-carolina",
@@ -4954,17 +4778,6 @@
    "phone": false,
    "city": "Morganton",
    "site": "casefarms.com"
-  },
-  {
-   "m": "north-carolina",
-   "page": "north-carolina.html",
-   "key": "196",
-   "company": "Nash Produce",
-   "tier": "B",
-   "dm": "Thomas Joyner",
-   "phone": false,
-   "city": "Nashville NC",
-   "site": "nashproduce.com"
   },
   {
    "m": "north-carolina",
@@ -5299,17 +5112,6 @@
   {
    "m": "tennessee",
    "page": "tennessee.html",
-   "key": "52",
-   "company": "DeRoyal Industries",
-   "tier": "B",
-   "dm": "Autry family",
-   "phone": false,
-   "city": "Powell",
-   "site": "deroyal.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
    "key": "53",
    "company": "Radio Systems Corporation (PetSafe)",
    "tier": "B",
@@ -5420,17 +5222,6 @@
   {
    "m": "tennessee",
    "page": "tennessee.html",
-   "key": "89",
-   "company": "Jackson Kayak",
-   "tier": "B",
-   "dm": "Jackson family",
-   "phone": false,
-   "city": "Sparta",
-   "site": "jacksonkayak.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
    "key": "92",
    "company": "Robinson Manufacturing",
    "tier": "B",
@@ -5438,17 +5229,6 @@
    "phone": false,
    "city": "Dayton",
    "site": ""
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
-   "key": "94",
-   "company": "H.G. Hill Company",
-   "tier": "B",
-   "dm": "Hill family",
-   "phone": false,
-   "city": "Nashville",
-   "site": "hghill.com"
   },
   {
    "m": "tennessee",
@@ -5669,17 +5449,6 @@
    "phone": false,
    "city": "Franklin",
    "site": "leecompany.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
-   "key": "146",
-   "company": "Athens Distributing",
-   "tier": "B",
-   "dm": "Hastings family",
-   "phone": false,
-   "city": "Nashville",
-   "site": "adctn.com"
   },
   {
    "m": "tennessee",
@@ -27156,17 +26925,6 @@
   {
    "m": "tennessee",
    "page": "tennessee.html",
-   "key": "80",
-   "company": "Hattie Jane's Creamery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Columbia",
-   "site": "hattiejanescreamery.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
    "key": "81",
    "company": "Southern Cast Products",
    "tier": "B",
@@ -27376,17 +27134,6 @@
   {
    "m": "tennessee",
    "page": "tennessee.html",
-   "key": "122",
-   "company": "Cumberland Machinery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Nashville",
-   "site": "cumberlandmachine.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
    "key": "125",
    "company": "EnSafe",
    "tier": "B",
@@ -27442,28 +27189,6 @@
   {
    "m": "tennessee",
    "page": "tennessee.html",
-   "key": "140",
-   "company": "Johnson & Galyon",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Knoxville",
-   "site": "johnsongalyon.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
-   "key": "141",
-   "company": "Linkous Construction",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Memphis",
-   "site": "linkousconstruction.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
    "key": "142",
    "company": "Tennessee Steel Haulers",
    "tier": "B",
@@ -27504,28 +27229,6 @@
    "phone": false,
    "city": "Nashville",
    "site": ""
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
-   "key": "147",
-   "company": "Best Brands Inc",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Nashville",
-   "site": "bestbrandsinc.com"
-  },
-  {
-   "m": "tennessee",
-   "page": "tennessee.html",
-   "key": "150",
-   "company": "Eagle Distributing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Knoxville",
-   "site": "eagledistributing.com"
   },
   {
    "m": "tennessee",
