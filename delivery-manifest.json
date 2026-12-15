@@ -1,13 +1,15 @@
 {
- "item": "HOT Leads engine, step 7 of 9 (15 Dec 2026): the Founders 72 lenses read the operating system",
+ "item": "Tracker sync 15 Dec",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "e2afdd1",
+ "base": "fed5fcd",
  "date": "2026-12-15",
- "purpose": "The Chair, 15 Dec 2026: two instrument faults corrected in f72seats.py and a part added. (1) Seats were matched to their readings by the last word of the seat name, so every multi-word seat (Legal seat L1, A compliance program that works…, Find the constraint…) had its computed reading discarded and printed Blind; matched by full name, Parts 4, 6, 7, 8 and 10 now carry their three seats each (none Hold). (2) Legal seat L1 tested for an exact fetch string the pages never used (they add a cache-buster) and could not see the hashed list; it now reads both, and reads Pass — a correction of the instrument, recorded as such, not independent confirmation. (3) Part 11 seats nine readers on the instruments of 15 Dec (ledger, one engine, hashed list, Today, capture, Dash hand-off, pilot; Velocity and Cash scoreboard read Blind until hours are timed): 7 Pass, 0 Hold. The sweep runs Part 11 on every push.",
+ "purpose": "Georgia Week 2 follow-ups of 15 Dec on 106 rows; ledger rebuilt",
  "files": [
-  ".github/workflows/sweep.yml",
   "delivery-manifest.json",
-  "f72seats.py"
+  "georgia-expansion-outreach.json",
+  "georgia-expansion.html",
+  "georgia-outreach.json",
+  "georgia.html"
  ]
 }
