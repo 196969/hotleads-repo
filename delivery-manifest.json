@@ -1,24 +1,12 @@
 {
- "item": "Sync 15 Dec",
+ "item": "Item 615 F72",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "364fc28",
+ "base": "4e62a51",
  "date": "2026-12-15",
- "purpose": "End-of-day sync: trackers and HOT Leads aligned for the four working states",
+ "purpose": "Founders 72 Part 12 seats for the firm record",
  "files": [
   "delivery-manifest.json",
-  "florida-outreach.json",
-  "florida.html",
-  "illinois-expansion-outreach.json",
-  "illinois-expansion.html",
-  "illinois-outreach.json",
-  "illinois.html",
-  "index.html",
-  "ledger-index.json",
-  "suppression-hashed.json",
-  "texas-expansion-outreach.json",
-  "texas-expansion.html",
-  "texas-outreach.json",
-  "texas.html"
+  "f72seats.py"
  ]
 }

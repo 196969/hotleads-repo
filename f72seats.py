@@ -115,6 +115,27 @@ def check_part11(repo):
     out['Velocity']=('Blind','hours spent per touch, per reply','no timing recorded; measured once the first calls and sends are timed')
     out['Cash scoreboard']=('Blind','return per hour of prospecting','hours read Blind, so return per hour is not computed')
     return out
+def check_part12(repo):
+    """Part 12 (15 Dec 2026, Items 613-615): the firm record. Shared stages, open tracking, the hand-off to Dash CRM, the report screen,
+    and progress flowing back from Dash CRM, the Client Portal and Dash Legal. Each seat reads one field of the files named, on this run."""
+    out={}; rd=lambda f:open(os.path.join(repo,f),encoding='utf-8').read() if os.path.exists(os.path.join(repo,f)) else ''
+    sy=rd('hl-sync.js'); sb=rd('scoreboard.html'); eng=rd('hl-engine.js')
+    api=os.path.join(os.path.dirname(os.path.abspath(repo)),'dash-api','supabase'); a24=os.path.join(api,'024_hotleads.sql'); a25=os.path.join(api,'025_hotleads_back.sql')
+    t24=open(a24).read() if os.path.exists(a24) else ''; t25=open(a25).read() if os.path.exists(a25) else ''
+    ok=bool(sy) and "rpc('hl_stage_put'" in sy and 'Stale write refused' in t24 and "section cloud" in eng
+    out['Trust by design']=('Pass' if ok else ('Hold' if sy else 'Blind'),'hl-sync.js + 024: one stage per row shared across devices, a stale write refused by the database','shared stage write %s · stale guard %s'%("rpc('hl_stage_put'" in sy,'Stale write refused' in t24))
+    ok=('HLTrack' in sy and 'hl_touch_log' in sy and 'only an md5' in t24.lower()+sy.lower()) or ('HLTrack' in sy and 'md5' in t24)
+    out['Count the calls']=('Pass' if ok else ('Hold' if sy else 'Blind'),'hl-sync.js HLTrack + 024 hl_touch_log/hl_open: every outgoing email carries one token; the address kept only as a hash','HLTrack %s · md5 address %s'%('HLTrack' in sy,'md5' in t24))
+    ok="rpc('hl_handoff'" in sy and 'Confirm: send' in sy
+    out['Distribution']=('Pass' if ok else ('Hold' if sy else 'Blind'),'hl-sync.js: Hand to Dash CRM on rows at Proposal or Won, two presses, through hl_handoff','hand-off button %s'%ok)
+    ok='hltouch' in sb and 'Opens by market' in sb and 'Shared stages by market' in sb
+    out['Day 1 customer']=('Pass' if ok else ('Hold' if sb else 'Blind'),'scoreboard.html: opens by market and week, shared stages by market','report sections %s'%ok)
+    ok=bool(t25) and "when 'Won' then 'Won'" in t25 and "'legal' and new.kind = 'signature'" in t25 and "'portal' and new.kind = 'meeting'" in t25
+    out['Sales cures all']=('Pass' if ok else ('Hold' if t25 else 'Blind'),'025: a deal, a booked meeting or an e-signature moves the HOT Leads row forward, never back','025 present %s · deal/meeting/signature covered %s'%(bool(t25),ok))
+    out['The market decides']=('Blind','opens and replies per market from the firm record','no tracked email has gone out yet; the first round carrying the image starts the count')
+    out['Velocity']=('Blind','hours spent per touch, per reply','no timing recorded; measured once the first calls and sends are timed')
+    out['Cash scoreboard']=('Blind','return per hour of prospecting','hours read Blind, so return per hour is not computed')
+    return out
 def check_part9(repo):
     """Part 9 seats: Capital reads that every candidate's source is a declared third-party class and carries a publication date; People, process, product reads that every candidate's sentence names a people, process or product change (the criterion keywords), not a mood; Legal seat L1 reads that the row says exactly what the source says (the applier proof) and the validator passes."""
     out={}; qp=os.path.join(repo,'florida-practice-queue.json'); pf=os.path.join(repo,'bot-proofs-part9.json'); cp=os.path.join(repo,'practice-classes.json')
@@ -155,7 +176,7 @@ def check_part9_intake(repo):
 
 def run(repo,label,part):
     R=json.load(open(os.path.join(repo,'founders-roster.json'))) if os.path.exists(os.path.join(repo,'founders-roster.json')) else json.load(open('founders-roster.json')); seats=R['seats']
-    named=check_part4(repo) if part==4 else (check_part6(repo) if part==6 else (check_part7(repo) if part==7 else (check_part8(repo) if part==8 else (check_part9_intake(repo) if part==9 else (check_part10(repo) if part==10 else (check_part11(repo) if part==11 else {}))))))
+    named=check_part4(repo) if part==4 else (check_part6(repo) if part==6 else (check_part7(repo) if part==7 else (check_part8(repo) if part==8 else (check_part9_intake(repo) if part==9 else (check_part10(repo) if part==10 else (check_part11(repo) if part==11 else (check_part12(repo) if part==12 else {})))))))
     # 15 Dec 2026: a seat is matched by its full name. Matching by the last word read "Legal seat L1" as "L1" and "A compliance program that
     # works, not one that exists" as "exists", so their computed readings were discarded and the seats printed Blind.
     bound={s['name']:s.get('fields_by_part',{}).get(str(part)) for s in seats}
