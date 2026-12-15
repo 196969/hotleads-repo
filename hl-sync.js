@@ -92,6 +92,14 @@
           return client.rpc('hl_touch_log', { c: firm, pg: x.pg || PAGE, k: String(x.k), n: Number(x.n), channel: 'email', address: x.to || null })
             .then(function (r) { return r.error ? { k: x.k, n: x.n, error: r.error.message } : { k: x.k, n: x.n, token: r.data, img: window.HLTrack.img(r.data) }; });
         }));
+      },
+      // Item 616 · HLTrack.arm([{pg, k, n, at}]): marks touches sent at the time read from Sent Items. Opens count only after this
+      // (dash-api 026), so the sender's own views of a draft never count.
+      arm: function (list) {
+        return Promise.all((list || []).map(function (x) {
+          return client.rpc('hl_arm', { c: firm, pg: x.pg || PAGE, k: String(x.k), n: Number(x.n), at: x.at || new Date().toISOString() })
+            .then(function (r) { return { pg: x.pg || PAGE, k: x.k, n: x.n, armed: r.error ? null : r.data, error: r.error ? r.error.message : null }; });
+        }));
       }
     };
   }

@@ -28,7 +28,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .ta
 <p><button id="bcsv">Download the by-market table (CSV)</button></p>
 </main>
 <footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
-<script src="hl-ops.js?v=20261215f"></script>
+<script src="hl-ops.js?v=20261215g"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -66,7 +66,8 @@ $('bcsv').onclick=function(){HLOps.download('hot-leads-scoreboard-by-market-'+HL
 })();
 </script>
 <script>
-/* Item 615 · the report screen: opens by market and week from hltouch, stages from hlrow (dash-api 024). Read only. */
+/* Item 615 · the report screen: opens by market and week from hltouch, stages from hlrow (dash-api 024). Read only.
+   Item 616 · only touches marked sent (armed, dash-api 026) are counted; drafts are shown apart, since a draft's views are the sender's. */
 (function(){
 var API='https://dash-api-steel.vercel.app',SB='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.js',el=document.getElementById('cloud');
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -82,12 +83,12 @@ fetch(API+'/api/public-config').then(function(r){return r.json()}).then(function
    return c.rpc('dash_my_products').then(function(p){var g=(p.data||[]).filter(function(x){return x.product==='growth'})[0];if(!g){el.textContent='Signed in, but this account has no Dash Growth.';return}
     return Promise.all([c.from('dash_items').select('data').eq('company',g.company).eq('product','growth').eq('kind','hltouch').limit(10000),
                         c.from('dash_items').select('data').eq('company',g.company).eq('product','growth').eq('kind','hlrow').limit(10000)]).then(function(res){
-     var T=(res[0].data||[]).map(function(x){return x.data}).filter(function(d){return d&&String(d.key).indexOf('TEST-')!==0}),R=(res[1].data||[]).map(function(x){return x.data});
+     var T0=(res[0].data||[]).map(function(x){return x.data}).filter(function(d){return d&&String(d.key).indexOf('TEST-')!==0}),T=T0.filter(function(d){return !!d.armed_at}),waiting=T0.length-T.length,R=(res[1].data||[]).map(function(x){return x.data});
      var byM={},byW={},tot={sent:0,opened:0,opens:0};
      T.forEach(function(d){var m=mk(d.page),w=wk(d.sent),o=+d.opens||0;[byM[m]=byM[m]||{sent:0,opened:0,opens:0},byW[w]=byW[w]||{sent:0,opened:0,opens:0},tot].forEach(function(a){a.sent++;a.opens+=o;if(o)a.opened++})});
      var ST=['Reached','Replied','Meeting','Proposal','Won','Handed to Dash CRM','Lost','Not now','Stopped'],sm={},st={};
      R.forEach(function(d){var m=mk(d.page);sm[m]=sm[m]||{};sm[m][d.stage]=(sm[m][d.stage]||0)+1;st[d.stage]=(st[d.stage]||0)+1});
-     var h='<b>Tracked emails:</b> '+tot.sent+' · <b>opened:</b> '+tot.opened+' ('+pct(tot.opened,tot.sent)+') · <b>image loads:</b> '+tot.opens+' · <b>rows with a shared stage:</b> '+R.length+'<br>';
+     var h='<b>Tracked emails sent:</b> '+tot.sent+' · <b>drafted, not yet sent:</b> '+waiting+' · <b>opened:</b> '+tot.opened+' ('+pct(tot.opened,tot.sent)+') · <b>image loads:</b> '+tot.opens+' · <b>rows with a shared stage:</b> '+R.length+'<br>';
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Opens by market</h3>'+table(['Market','Tracked','Opened','Open rate','Image loads'],Object.keys(byM).sort().map(function(m){var a=byM[m];return{c:[m,a.sent,a.opened,pct(a.opened,a.sent),a.opens]}}).concat([{tot:1,c:['All',tot.sent,tot.opened,pct(tot.opened,tot.sent),tot.opens]}]));
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Opens by week sent (weeks start Monday)</h3>'+table(['Week of','Tracked','Opened','Open rate'],Object.keys(byW).sort().map(function(w){var a=byW[w];return{c:[w,a.sent,a.opened,pct(a.opened,a.sent)]}}));
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Shared stages by market</h3>'+table(['Market'].concat(ST),Object.keys(sm).sort().map(function(m){return{c:[m].concat(ST.map(function(x){return sm[m][x]||0}))}}).concat([{tot:1,c:['All'].concat(ST.map(function(x){return st[x]||0}))}]));
