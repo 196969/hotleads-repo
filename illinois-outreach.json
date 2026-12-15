@@ -4090,51 +4090,6 @@
    "tier": "A",
    "status": "Verified"
   },
-  "329": {
-   "source": "BD Tracker V3 line read 2026-11-25",
-   "touches": [
-    {
-     "n": 1,
-     "date": "2026-11-25",
-     "address": "jhealy@builderspavingllc.com",
-     "by": "tracker"
-    },
-    {
-     "n": 2,
-     "date": "2026-12-03",
-     "address": "jhealy@builderspavingllc.com",
-     "by": "tracker"
-    }
-   ],
-   "dispositions": [
-    {
-     "code": "auto-reply",
-     "date": "2026-11-25",
-     "by": "tracker",
-     "note": "automatic reply — not a reply from the person and not a STOP; the reply reports a merger — re-check ownership before the next touch"
-    },
-    {
-     "code": "hold",
-     "date": "2026-12-15",
-     "by": "human",
-     "note": "ownership re-check 15 Dec 2026: the Healy family sold Arrow Road Construction to Builders Asphalt, LLC in 2023 (IRTBA bio of John Healy, now Chief Integration Officer at Builders Asphalt; PitchBook lists the company as acquired/merged). No longer owner-led, so Week 3 is held; the Chair decides whether to retire the row or re-target Builders Asphalt"
-    }
-   ],
-   "terminal": null,
-   "next": "2026-12-09",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
-   "company": "Arrow Road Construction",
-   "ground": "Construction & Specialty Trades",
-   "dm": "John F. Healy, Esq.",
-   "city": "Mount Prospect",
-   "phone": "(847) 437-0700",
-   "tier": "A",
-   "status": "Verified"
-  },
   "331": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -4981,6 +4936,70 @@
    "phone": "",
    "tier": "B",
    "status": "Verified"
+  },
+  "329": {
+   "source": "BD Tracker V3 line read 2026-11-25",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-11-25",
+     "address": "jhealy@builderspavingllc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-03",
+     "address": "jhealy@builderspavingllc.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [
+    {
+     "code": "auto-reply",
+     "date": "2026-11-25",
+     "by": "tracker",
+     "note": "automatic reply — not a reply from the person and not a STOP; the reply reports a merger — re-check ownership before the next touch"
+    },
+    {
+     "code": "hold",
+     "date": "2026-12-15",
+     "by": "human",
+     "note": "ownership re-check 15 Dec 2026: the Healy family sold Arrow Road Construction to Builders Asphalt, LLC in 2023 (IRTBA bio of John Healy, now Chief Integration Officer at Builders Asphalt; PitchBook lists the company as acquired/merged). No longer owner-led, so Week 3 is held; the Chair decides whether to retire the row or re-target Builders Asphalt"
+    },
+    {
+     "code": "retired",
+     "date": "2026-12-15",
+     "by": "human",
+     "note": "retired on the Chair’s word 15 Dec 2026: acquired by Builders Asphalt, LLC in 2023; no further touches"
+    }
+   ],
+   "terminal": {
+    "state": "retired",
+    "reason": "acquired — Arrow Road Construction sold to Builders Asphalt, LLC in 2023 (IRTBA bio of John Healy; PitchBook); retired on the Chair’s word 15 Dec 2026",
+    "date": "2026-12-15"
+   },
+   "next": "2026-12-09",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Arrow Road Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "John F. Healy, Esq.",
+   "city": "Mount Prospect",
+   "phone": "(847) 437-0700",
+   "tier": "A",
+   "status": "Verified",
+   "retired": {
+    "reason": "acquired",
+    "date": "2026-12-15",
+    "user": "Chair",
+    "moved_to": "illinois-archive.html",
+    "moved": true
+   },
+   "updated": "2026-12-15T20:37:06.945805Z",
+   "notOnPage": true
   }
  },
  "created": "2026-11-01"

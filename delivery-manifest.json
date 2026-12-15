@@ -1,17 +1,16 @@
 {
- "item": "Addresses, 15 Dec: Tennessee and North Carolina",
+ "item": "Illinois #329 Arrow Road retired",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "48d5448",
+ "base": "58f5161",
  "date": "2026-12-15",
- "purpose": "28 checked addresses entered",
+ "purpose": "acquired",
  "files": [
   "delivery-manifest.json",
+  "illinois-archive.html",
+  "illinois-outreach.json",
+  "illinois.html",
   "index.html",
-  "ledger-index.json",
-  "north-carolina-expansion.html",
-  "north-carolina.html",
-  "tennessee-expansion.html",
-  "tennessee.html"
+  "ledger-index.json"
  ]
 }
