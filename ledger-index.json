@@ -175,10 +175,10 @@
     "illinois-expansion-outreach.json"
    ],
    "verifiedAB": 304,
-   "email": 177,
+   "email": 193,
    "phone": 92,
-   "phoneOnly": 30,
-   "neither": 97,
+   "phoneOnly": 21,
+   "neither": 90,
    "started": 160
   },
   {
@@ -1427,17 +1427,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "240",
-   "company": "Vienna Beef",
-   "tier": "A",
-   "dm": "Jim Bodman",
-   "phone": true,
-   "city": "Chicago",
-   "site": "viennabeef.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "249",
    "company": "Rosati’s Pizza",
    "tier": "A",
@@ -1460,39 +1449,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "260",
-   "company": "Berkot’s Super Foods",
-   "tier": "A",
-   "dm": "Luke Kotara",
-   "phone": true,
-   "city": "Mokena",
-   "site": "berkotfoods.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "261",
-   "company": "Sunset Foods",
-   "tier": "A",
-   "dm": "John E. Cortesi",
-   "phone": false,
-   "city": "Highland Park",
-   "site": "sunsetfoods.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "263",
-   "company": "Pepper Construction",
-   "tier": "A",
-   "dm": "Stan Pepper",
-   "phone": true,
-   "city": "Chicago",
-   "site": "pepperconstruction.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "264",
    "company": "McHugh Construction",
    "tier": "A",
@@ -1500,17 +1456,6 @@
    "phone": true,
    "city": "Chicago",
    "site": "mchughconstruction.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "265",
-   "company": "Bulley & Andrews",
-   "tier": "A",
-   "dm": "Allan E. Bulley III",
-   "phone": true,
-   "city": "Chicago",
-   "site": "bulley.com"
   },
   {
    "m": "illinois",
@@ -1526,17 +1471,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "283",
-   "company": "V3 Companies",
-   "tier": "A",
-   "dm": "Patrick Kennedy",
-   "phone": true,
-   "city": "Woodridge",
-   "site": "v3co.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "300",
    "company": "Winzeler Gear",
    "tier": "A",
@@ -1544,39 +1478,6 @@
    "phone": true,
    "city": "Harwood Heights",
    "site": "winzelergear.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "309",
-   "company": "Illinois Bone & Joint Institute",
-   "tier": "A",
-   "dm": "Andre Blom",
-   "phone": true,
-   "city": "Des Plaines",
-   "site": "ibji.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "319",
-   "company": "Skender",
-   "tier": "A",
-   "dm": "Jerry Ball",
-   "phone": false,
-   "city": "Chicago",
-   "site": "skender.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "330",
-   "company": "Plote Construction",
-   "tier": "A",
-   "dm": "Dan Plote",
-   "phone": true,
-   "city": "Hoffman Estates",
-   "site": "plote.com"
   },
   {
    "m": "illinois",
@@ -1625,17 +1526,6 @@
   {
    "m": "illinois",
    "page": "illinois.html",
-   "key": "347",
-   "company": "Marquette Companies",
-   "tier": "A",
-   "dm": "Trevor Ryan",
-   "phone": true,
-   "city": "Naperville",
-   "site": "marquettecompanies.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
    "key": "352",
    "company": "RMK Management",
    "tier": "A",
@@ -1643,17 +1533,6 @@
    "phone": true,
    "city": "Chicago",
    "site": "rmk.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "353",
-   "company": "Draper and Kramer",
-   "tier": "A",
-   "dm": "Todd Bancroft",
-   "phone": true,
-   "city": "Chicago",
-   "site": "draperandkramer.com"
   },
   {
    "m": "illinois",
@@ -1687,28 +1566,6 @@
    "phone": false,
    "city": "Fox Lake",
    "site": "raychevrolet.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "395",
-   "company": "Hawk Auto Group",
-   "tier": "A",
-   "dm": "John Crane",
-   "phone": false,
-   "city": "Joliet",
-   "site": "hawkauto.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "403",
-   "company": "Fields Auto Group",
-   "tier": "A",
-   "dm": "Dan Fields",
-   "phone": false,
-   "city": "Glencoe",
-   "site": "fieldsauto.com"
   },
   {
    "m": "new-jersey",
@@ -9500,17 +9357,6 @@
   },
   {
    "m": "illinois",
-   "page": "illinois-expansion.html",
-   "key": "78",
-   "company": "Jet Freight Services",
-   "tier": "B",
-   "dm": "Andrey Kuzn",
-   "phone": false,
-   "city": "Hodgkins",
-   "site": "jetfreightservices.com"
-  },
-  {
-   "m": "illinois",
    "page": "illinois.html",
    "key": "95",
    "company": "Jubelt's Bakery",
@@ -9640,28 +9486,6 @@
    "phone": false,
    "city": "Cicero",
    "site": "breakthrubev.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "267",
-   "company": "W.E. O’Neil Construction",
-   "tier": "B",
-   "dm": "Damian Eallonardo",
-   "phone": false,
-   "city": "Chicago",
-   "site": "weoneil.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "279",
-   "company": "Legat Architects",
-   "tier": "B",
-   "dm": "Jeff Sandberg",
-   "phone": false,
-   "city": "Chicago",
-   "site": "legat.com"
   },
   {
    "m": "illinois",
