@@ -2,6 +2,14 @@
 Pass (the field is present and its check holds), Hold (present, check fails) or Blind (the field is absent). Seats with no ground for the part record Blind by rule.
 Nothing here is a standing reading reproduced from an earlier item; every reading is of the files named, on this run."""
 import json,re,os,sys,csv,subprocess,html
+def page_code(path):
+    """A page's text plus every script file it loads from this repository (15 Dec 2026: the program moved into hl-engine.js and
+    hl-console.js, so a seat reading a page's code reads the files the page loads, not only the page)."""
+    t=open(path,encoding='utf-8').read(); d=os.path.dirname(path)
+    for src in re.findall(r'<script[^>]*\bsrc="([^"?#:]+)(?:\?[^"]*)?"',t):
+        p=os.path.join(d,src)
+        if os.path.exists(p): t+='\n'+open(p,encoding='utf-8').read()
+    return t
 def check_part4(repo):
     """The three Part 4 seats and the field each reads."""
     out={}
@@ -20,7 +28,7 @@ def check_part4(repo):
     s=os.path.join(repo,'suppression.json'); c=os.path.join(repo,'console-florida.html')
     if not (os.path.exists(s) and os.path.exists(c)): out['Legal seat L1']=('Blind','suppression.json; console-florida.html (suppression read, CAN-SPAM elements, send path)','a file is absent: '+', '.join(n for n,q in (('suppression.json',s),('console-florida.html',c)) if not os.path.exists(q)))
     else:
-        t=open(c,encoding='utf-8').read(); reads_sup="fetch('suppression.json'" in t; canspam=all(k in t for k in ('STOP','postal','unsubscribe')) ; sends=len(re.findall(r'mailto:|sendMail|smtp',t,re.I))
+        t=page_code(c); reads_sup="fetch('suppression.json'" in t; canspam=all(k in t for k in ('STOP','postal','unsubscribe')) ; sends=len(re.findall(r'mailto:|sendMail|smtp',t,re.I))
         out['Legal seat L1']=('Pass' if (reads_sup and canspam) else 'Hold','suppression.json read by the console; CAN-SPAM elements; send path',f'reads suppression {reads_sup}; CAN-SPAM elements {canspam}; mailto/send references {sends} (the composer only)')
     return out
 

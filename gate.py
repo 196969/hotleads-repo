@@ -11,6 +11,8 @@ Exit 8  STOP 7 — an index figure disagrees with the rows, re-counted by index_
 Exit 7  STOP 6 — a Google or Gmail route, font, script or search URL on a market, expansion or archive page
 Exit 6  STOP 5 — a market page carries the retired Day 3/10/30 cadence (the one cadence is the six-step sequence)
 Exit 5  STOP 4 — the plain suppression file is not empty (suppression.json): the hashed route is required once any entry exists
+Exit 11 STOP 10 — one engine (15 Dec 2026): a market, expansion or console page carries an inline program, lacks its engine tag, or hl-console.js disagrees with hl-engine.js (build_engine.py check)
+Exit 12 STOP 11 — the outreach ledger (15 Dec 2026): a <page>-outreach.json disagrees with the BD tracker lines on its rows (ledger.py check)
 Everything else is reported and does not halt.
 """
 import sys, os, json, subprocess, hashlib, glob, urllib.request, time
@@ -141,6 +143,18 @@ def stop9():
     print(f'STOP 9 · archive invariant: {n - len(bad)} of {n} archive rows hold it' + (f' · refused: {bad}' if bad else ''))
     return not bad
 
+def stop10():
+    # 15 Dec 2026: every page runs the one engine; a fix is one edit, and parity holds by construction rather than by count.
+    r = subprocess.run([sys.executable, 'build_engine.py', 'check'], capture_output=True, text=True)
+    print('STOP 10 · ' + ((r.stdout.strip().splitlines() or [r.stderr.strip() or 'no output'])[-1]))
+    return r.returncode == 0
+
+def stop11():
+    # 15 Dec 2026: send history is data; the ledger is rebuilt from the rows and must reproduce byte for byte.
+    r = subprocess.run([sys.executable, 'ledger.py', 'check'], capture_output=True, text=True)
+    print('STOP 11 · ' + ((r.stdout.strip().splitlines() or [r.stderr.strip() or 'no output'])[-1]))
+    return r.returncode == 0
+
 def report_hashes():
     head = sh('git', 'rev-parse', 'HEAD').strip()
     files = sh('git', 'ls-files').split(); bad = 0
@@ -163,5 +177,7 @@ if __name__ == '__main__':
     if not stop6(): sys.exit(7)
     if not stop7(): sys.exit(8)
     if not stop9(): sys.exit(10)
+    if not stop10(): sys.exit(11)
+    if not stop11(): sys.exit(12)
     if '--hashes' in sys.argv: report_hashes()
-    print('integrity stops clear: 8 of 8 (measurements above)')
+    print('integrity stops clear: 10 of 10 (measurements above)')
