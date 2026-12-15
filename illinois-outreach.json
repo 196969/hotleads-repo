@@ -4112,6 +4112,12 @@
      "date": "2026-11-25",
      "by": "tracker",
      "note": "automatic reply — not a reply from the person and not a STOP; the reply reports a merger — re-check ownership before the next touch"
+    },
+    {
+     "code": "hold",
+     "date": "2026-12-15",
+     "by": "human",
+     "note": "ownership re-check 15 Dec 2026: the Healy family sold Arrow Road Construction to Builders Asphalt, LLC in 2023 (IRTBA bio of John Healy, now Chief Integration Officer at Builders Asphalt; PitchBook lists the company as acquired/merged). No longer owner-led, so Week 3 is held; the Chair decides whether to retire the row or re-target Builders Asphalt"
     }
    ],
    "terminal": null,
