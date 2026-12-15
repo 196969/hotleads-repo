@@ -136,6 +136,23 @@ def check_part12(repo):
     out['Velocity']=('Blind','hours spent per touch, per reply','no timing recorded; measured once the first calls and sends are timed')
     out['Cash scoreboard']=('Blind','return per hour of prospecting','hours read Blind, so return per hour is not computed')
     return out
+def check_part13(repo):
+    """Part 13 (15 Dec 2026, Items 617-619): HOT Leads as a world-class BD tool. Seats that read Blind on every earlier part are given a
+    field here: Platform, User-first platform, Security is a process, Front line first, Client interest first. Each reads the files named."""
+    out={}; rd=lambda f:open(os.path.join(repo,f),encoding='utf-8').read() if os.path.exists(os.path.join(repo,f)) else ''
+    eng=rd('hl-engine.js'); con=rd('hl-console.js'); sy=rd('hl-sync.js'); td=rd('today.html'); ops=rd('hl-ops.js'); ts=rd('tracker_sync.py')
+    hk=os.path.join(os.path.dirname(os.path.abspath(repo)),'dash-api','api','hooks.js'); thk=open(hk).read() if os.path.exists(hk) else ''
+    ok=bool(eng) and bool(con) and 'Client' in eng and bool(ts) and 'measure(' in ts
+    out['Platform']=('Pass' if ok else ('Hold' if eng else 'Blind'),'one engine for every page and console; tracker drift measured by one command (tracker_sync.py)','engine %s · consoles %s · tracker_sync %s'%(bool(eng),bool(con),bool(ts)))
+    ok='@media (max-width:760px)' in eng and '@media (max-width:760px)' in td
+    out['User-first platform']=('Pass' if ok else ('Hold' if eng else 'Blind'),'a phone view on the market pages and on Today','engine %s · Today %s'%('@media (max-width:760px)' in eng,'@media (max-width:760px)' in td))
+    ok=bool(thk) and 'CLICK_HOSTS' in thk and "protocol !== 'https:'" in thk and 'function ours(' in sy
+    out['Security is a process, not a product']=('Pass' if ok else ('Blind' if not thk else 'Hold'),'tracked links go only to DashRite addresses over https, checked on the page and again on the server','server allowlist %s · page allowlist %s'%('CLICK_HOSTS' in thk,'function ours(' in sy))
+    ok='HLOps.score(r)' in td and 'linkedin' in ops and "['recheck','Re-check addresses'" in td
+    out['Front line first']=('Pass' if ok else ('Hold' if td else 'Blind'),"Today: who's next ranked with its reasons shown, a LinkedIn link on every row, a re-check lane",'ranked %s · LinkedIn %s · re-check %s'%('HLOps.score(r)' in td,'linkedin' in ops,"'recheck'" in td))
+    ok='dashriteadvisory.com/book' in eng and 'reply STOP' in eng
+    out['Client interest first']=('Pass' if ok else ('Hold' if eng else 'Blind'),'every composer email offers a one-click booking and a one-word way to stop','booking %s · STOP %s'%('dashriteadvisory.com/book' in eng,'reply STOP' in eng))
+    return out
 def check_part9(repo):
     """Part 9 seats: Capital reads that every candidate's source is a declared third-party class and carries a publication date; People, process, product reads that every candidate's sentence names a people, process or product change (the criterion keywords), not a mood; Legal seat L1 reads that the row says exactly what the source says (the applier proof) and the validator passes."""
     out={}; qp=os.path.join(repo,'florida-practice-queue.json'); pf=os.path.join(repo,'bot-proofs-part9.json'); cp=os.path.join(repo,'practice-classes.json')
@@ -176,7 +193,7 @@ def check_part9_intake(repo):
 
 def run(repo,label,part):
     R=json.load(open(os.path.join(repo,'founders-roster.json'))) if os.path.exists(os.path.join(repo,'founders-roster.json')) else json.load(open('founders-roster.json')); seats=R['seats']
-    named=check_part4(repo) if part==4 else (check_part6(repo) if part==6 else (check_part7(repo) if part==7 else (check_part8(repo) if part==8 else (check_part9_intake(repo) if part==9 else (check_part10(repo) if part==10 else (check_part11(repo) if part==11 else (check_part12(repo) if part==12 else {})))))))
+    named=check_part4(repo) if part==4 else (check_part6(repo) if part==6 else (check_part7(repo) if part==7 else (check_part8(repo) if part==8 else (check_part9_intake(repo) if part==9 else (check_part10(repo) if part==10 else (check_part11(repo) if part==11 else (check_part12(repo) if part==12 else (check_part13(repo) if part==13 else {}))))))))
     # 15 Dec 2026: a seat is matched by its full name. Matching by the last word read "Legal seat L1" as "L1" and "A compliance program that
     # works, not one that exists" as "exists", so their computed readings were discarded and the seats printed Blind.
     bound={s['name']:s.get('fields_by_part',{}).get(str(part)) for s in seats}

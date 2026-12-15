@@ -2,11 +2,12 @@
  "item": "Item 619",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "a7195ff",
+ "base": "cee2767",
  "date": "2026-12-15",
- "purpose": "tracker drift",
+ "purpose": "F72 Part 13",
  "files": [
+  ".github/workflows/sweep.yml",
   "delivery-manifest.json",
-  "tracker_sync.py"
+  "f72seats.py"
  ]
 }
