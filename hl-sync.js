@@ -137,6 +137,24 @@
     });
     flush();
   }
+  function owners() {   // Item 618 · each row can carry the firm member who works it (dash-api 028 hl_row_owner); shown under the stage
+    var css = document.createElement('style'); css.textContent = '.hl-ow{display:block;margin-top:3px;background:transparent;border:0;color:#9397ab;font:11px system-ui;cursor:pointer;padding:0;text-align:left}.hl-ow:hover{color:#c3c6d4;text-decoration:underline}';
+    document.head.appendChild(css);
+    client.from('dash_items').select('data').eq('company', firm).eq('product', 'growth').eq('kind', 'hlrow').eq('data->>page', PAGE).then(function (r) {
+      var own = {}; (r.data || []).forEach(function (x) { var d = x.data || {}; if (d.owner) own[d.key] = d.owner; });
+      Array.prototype.forEach.call(document.querySelectorAll('#tb tr'), function (tr) {
+        var strong = tr.querySelector('td:nth-child(2) strong'), sel = tr.querySelector('select.dr-st'); if (!strong || !sel) return;
+        var co = strong.textContent.trim(), b = document.createElement('button'); b.type = 'button'; b.className = 'hl-ow';
+        function show() { b.textContent = own[co] ? 'Owner: ' + own[co] : 'Set owner'; }
+        b.onclick = function () {
+          var em = prompt('Who works ' + co + '? Their firm email (leave empty to clear):', own[co] || ''); if (em === null) return;
+          client.rpc('hl_row_owner', { c: firm, pg: PAGE, k: co, company_name: co, owner_email: em.trim() || null }).then(function (res) {
+            if (res.error) { b.textContent = 'Owner not saved'; b.title = res.error.message; return; } own[co] = em.trim().toLowerCase() || undefined; show(); });
+        };
+        sel.parentNode.appendChild(b); show();
+      });
+    });
+  }
   function rich() {   // Item 618 · composer emails carry the open image and tracked links (Chair, 15 Dec 2026: composer freeze lifted for tracking only)
     // When the composer opens on a row, one token is made for that row's next touch (read from the page's ledger) and kept for this visit,
     // so Copy rich and Open in Outlook (rich) put the image and the tracked links into the email. Opens and clicks count only once the
@@ -169,7 +187,7 @@
       return client.rpc('dash_my_products').then(function (p) {
         var g = (p.data || []).filter(function (x) { return x.product === 'growth'; })[0];
         if (!g) { badge('Stages: no Dash Growth on this account', s.user.email); return; }
-        firm = g.company; watch(); handoffs(); track(); timing(); rich();
+        firm = g.company; watch(); handoffs(); track(); timing(); rich(); owners();
         return pull().then(function (n) { badge('Stages: shared · ' + s.user.email, n ? n + ' stage(s) read from other devices; reload to see them' : 'In step with the firm record'); });
       });
     });

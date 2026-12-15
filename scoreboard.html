@@ -28,7 +28,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .ta
 <p><button id="bcsv">Download the by-market table (CSV)</button></p>
 </main>
 <footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
-<script src="hl-ops.js?v=20261215i"></script>
+<script src="hl-ops.js?v=20261215j"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -102,6 +102,9 @@ fetch(API+'/api/public-config').then(function(r){return r.json()}).then(function
      var ck={clicked:0,clicks:0,scans:0},byV={};T.forEach(function(d){var c=+d.clicks||0;ck.clicks+=c;ck.scans+=+d.scans||0;if(c)ck.clicked++;if(d.variant){var v=byV[d.variant]=byV[d.variant]||{sent:0,opened:0,clicked:0};v.sent++;if(+d.opens)v.opened++;if(c)v.clicked++}});
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Clicks</h3>'+(T.length?table(['Tracked sent','Clicked by a person','Click rate','Clicks','Scanner clicks set apart'],[{c:[tot.sent,ck.clicked,pct(ck.clicked,tot.sent),ck.clicks,ck.scans]}]):'<div class="mut">No tracked email yet.</div>');
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Subject lines compared</h3>'+(Object.keys(byV).length?table(['Variant','Sent','Opened','Open rate','Clicked','Click rate'],Object.keys(byV).sort().map(function(v){var a=byV[v];return{c:[v,a.sent,a.opened,pct(a.opened,a.sent),a.clicked,pct(a.clicked,a.sent)]}})):'<div class="mut">No round has gone out with two subject lines yet.</div>');
+     /* Item 618 · work by person: rows by owner and stage */
+     var byO={};R.forEach(function(d){var o=d.owner||'No owner set';var a=byO[o]=byO[o]||{rows:0,talking:0,won:0};a.rows++;if(['Reached','Replied','Meeting','Proposal','Handed to Dash CRM'].indexOf(d.stage)>-1)a.talking++;if(d.stage==='Won'||d.stage==='Client')a.won++});
+     h+='<h3 style="font-size:14px;margin:12px 0 4px">Work by person</h3>'+(R.length?table(['Owner','Rows with a shared stage','In conversation','Won or client'],Object.keys(byO).sort().map(function(o){var a=byO[o];return{c:[o,a.rows,a.talking,a.won]}})):'<div class="mut">No row has a shared stage yet.</div>');
      if(!T.length)h+='<div class="mut">No tracked email yet: the first round carrying the open image starts the count.</div>';
      el.innerHTML=h;
     });
