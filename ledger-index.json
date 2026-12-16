@@ -157,10 +157,10 @@
     "iowa-expansion-outreach.json"
    ],
    "verifiedAB": 194,
-   "email": 0,
+   "email": 11,
    "phone": 21,
-   "phoneOnly": 21,
-   "neither": 173,
+   "phoneOnly": 19,
+   "neither": 164,
    "started": 0
   },
   {
@@ -211,10 +211,10 @@
     "indiana-expansion-outreach.json"
    ],
    "verifiedAB": 171,
-   "email": 0,
+   "email": 20,
    "phone": 20,
-   "phoneOnly": 20,
-   "neither": 151,
+   "phoneOnly": 18,
+   "neither": 133,
    "started": 0
   },
   {
@@ -1251,17 +1251,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "24",
-   "company": "Cedar Ridge Distillery",
-   "tier": "A",
-   "dm": "Jeff Quint",
-   "phone": false,
-   "city": "Swisher",
-   "site": "cedarridgedistillery.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "28",
    "company": "Decker Truck Line",
    "tier": "A",
@@ -1269,17 +1258,6 @@
    "phone": false,
    "city": "Fort Dodge",
    "site": "deckertruckline.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa-expansion.html",
-   "key": "29",
-   "company": "Eldon C. Stutsman, Inc.",
-   "tier": "A",
-   "dm": "Scott Stutsman, CEO; Mark Stutsman, COO",
-   "phone": true,
-   "city": "Hills",
-   "site": "stutsmans.com"
   },
   {
    "m": "iowa",
@@ -1503,17 +1481,6 @@
   },
   {
    "m": "indiana",
-   "page": "indiana.html",
-   "key": "11",
-   "company": "Sun King Brewery",
-   "tier": "A",
-   "dm": "Dave Colt",
-   "phone": false,
-   "city": "Indianapolis",
-   "site": "sunkingbrewing.com"
-  },
-  {
-   "m": "indiana",
    "page": "indiana-expansion.html",
    "key": "32",
    "company": "Weaver Furniture Sales / Brandenberry",
@@ -1555,17 +1522,6 @@
    "phone": false,
    "city": "Columbia City",
    "site": "micropulseinc.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "89",
-   "company": "Gaylor Electric",
-   "tier": "A",
-   "dm": "Chuck Goodrich",
-   "phone": false,
-   "city": "Noblesville",
-   "site": "gaylor.com"
   },
   {
    "m": "indiana",
@@ -7092,17 +7048,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "11",
-   "company": "Palmer Group",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "West Des Moines",
-   "site": "thepalmergroup.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "12",
    "company": "Sioux City Foundry",
    "tier": "B",
@@ -7187,28 +7132,6 @@
    "phone": false,
    "city": "Amana",
    "site": "amanameatshop.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa-expansion.html",
-   "key": "22",
-   "company": "Country Maid, Inc. (Butter Braid)",
-   "tier": "B",
-   "dm": "Family/private ownership (confirm principal)",
-   "phone": true,
-   "city": "West Bend",
-   "site": "countrymaid.net"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "23",
-   "company": "Sterzing's Potato Chips",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Burlington",
-   "site": "sterzingchips.com"
   },
   {
    "m": "iowa",
@@ -7322,17 +7245,6 @@
   },
   {
    "m": "iowa",
-   "page": "iowa.html",
-   "key": "36",
-   "company": "CIVCO Medical Solutions",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Coralville",
-   "site": "civco.com"
-  },
-  {
-   "m": "iowa",
    "page": "iowa-expansion.html",
    "key": "36",
    "company": "Amend Packaging Systems",
@@ -7432,17 +7344,6 @@
   },
   {
    "m": "iowa",
-   "page": "iowa.html",
-   "key": "43",
-   "company": "Story Construction",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Ames",
-   "site": "storycon.com"
-  },
-  {
-   "m": "iowa",
    "page": "iowa-expansion.html",
    "key": "43",
    "company": "Vetter Equipment Company",
@@ -7484,17 +7385,6 @@
    "phone": false,
    "city": "—",
    "site": ""
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "46",
-   "company": "Manatt's Inc",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Brooklyn",
-   "site": "manatts.com"
   },
   {
    "m": "iowa",
@@ -7840,17 +7730,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "81",
-   "company": "Conveyor Engineering & Mfg",
-   "tier": "B",
-   "dm": "Cone family",
-   "phone": false,
-   "city": "Cedar Rapids",
-   "site": "conveyoreng.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "82",
    "company": "American Pop Corn Company (Jolly Time)",
    "tier": "B",
@@ -7935,17 +7814,6 @@
    "phone": false,
    "city": "Davenport",
    "site": "permarsecurity.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "104",
-   "company": "Russell Construction",
-   "tier": "B",
-   "dm": "Russell family",
-   "phone": false,
-   "city": "Davenport",
-   "site": "russellco.com"
   },
   {
    "m": "iowa",
@@ -8298,17 +8166,6 @@
    "phone": false,
    "city": "Dubuque",
    "site": "gieseco.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "184",
-   "company": "Conlon Construction",
-   "tier": "B",
-   "dm": "Conlon family",
-   "phone": false,
-   "city": "Dubuque",
-   "site": "conlonco.com"
   },
   {
    "m": "iowa",
@@ -9599,17 +9456,6 @@
   },
   {
    "m": "indiana",
-   "page": "indiana-expansion.html",
-   "key": "5",
-   "company": "Grabill Cabinet Co., Inc.",
-   "tier": "B",
-   "dm": "Family/private ownership (confirm principal)",
-   "phone": true,
-   "city": "Grabill",
-   "site": "grabillcabinets.com"
-  },
-  {
-   "m": "indiana",
    "page": "indiana.html",
    "key": "6",
    "company": "Dewig Meats",
@@ -9640,17 +9486,6 @@
    "phone": true,
    "city": "Borden",
    "site": "koetterwoodworking.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana-expansion.html",
-   "key": "9",
-   "company": "Jasper Chair Company",
-   "tier": "B",
-   "dm": "Family/private ownership (confirm principal)",
-   "phone": true,
-   "city": "Jasper",
-   "site": "jasperchair.com"
   },
   {
    "m": "indiana",
@@ -9765,17 +9600,6 @@
   {
    "m": "indiana",
    "page": "indiana.html",
-   "key": "30",
-   "company": "Miller Poultry",
-   "tier": "B",
-   "dm": "Miller family",
-   "phone": false,
-   "city": "Orland",
-   "site": "millerpoultry.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
    "key": "32",
    "company": "Traders Point Creamery",
    "tier": "B",
@@ -9783,17 +9607,6 @@
    "phone": false,
    "city": "Zionsville",
    "site": "traderspointcreamery.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "33",
-   "company": "Fair Oaks Farms",
-   "tier": "B",
-   "dm": "McCloskey family",
-   "phone": false,
-   "city": "Fair Oaks",
-   "site": "fofarms.com"
   },
   {
    "m": "indiana",
@@ -10172,17 +9985,6 @@
   {
    "m": "indiana",
    "page": "indiana.html",
-   "key": "133",
-   "company": "Frey Farms (IN)",
-   "tier": "B",
-   "dm": "Sarah Frey",
-   "phone": false,
-   "city": "southern IN",
-   "site": "freyfarms.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
    "key": "134",
    "company": "Chateau Thomas Winery",
    "tier": "B",
@@ -10194,17 +9996,6 @@
   {
    "m": "indiana",
    "page": "indiana.html",
-   "key": "135",
-   "company": "Easley Winery",
-   "tier": "B",
-   "dm": "Easley family",
-   "phone": false,
-   "city": "Indianapolis",
-   "site": "easleywinery.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
    "key": "155",
    "company": "Brinly-Hardy",
    "tier": "B",
@@ -10212,17 +10003,6 @@
    "phone": false,
    "city": "Jeffersonville",
    "site": "brinly.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "158",
-   "company": "ITAMCO",
-   "tier": "B",
-   "dm": "Neidig family",
-   "phone": false,
-   "city": "Plymouth",
-   "site": "itamco.com"
   },
   {
    "m": "indiana",
@@ -10256,39 +10036,6 @@
    "phone": false,
    "city": "Indianapolis",
    "site": "bowenengineering.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "166",
-   "company": "Koorsen Fire & Security",
-   "tier": "B",
-   "dm": "Koorsen family",
-   "phone": false,
-   "city": "Indianapolis",
-   "site": "koorsen.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "168",
-   "company": "Maple Leaf Farms",
-   "tier": "B",
-   "dm": "Tucker family",
-   "phone": false,
-   "city": "Leesburg",
-   "site": "mapleleaffarms.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "169",
-   "company": "Culver Duck Farms",
-   "tier": "B",
-   "dm": "Culver family",
-   "phone": false,
-   "city": "Middlebury",
-   "site": "culverduck.com"
   },
   {
    "m": "indiana",
@@ -10355,17 +10102,6 @@
    "phone": false,
    "city": "Evansville",
    "site": "traylor.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "183",
-   "company": "Deig Brothers",
-   "tier": "B",
-   "dm": "Deig family",
-   "phone": false,
-   "city": "Evansville",
-   "site": "deigbros.com"
   },
   {
    "m": "indiana",
@@ -32095,17 +31831,6 @@
   {
    "m": "indiana",
    "page": "indiana.html",
-   "key": "8",
-   "company": "Bee Coffee Roasters",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Indianapolis",
-   "site": "beecoffeeroasters.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
    "key": "9",
    "company": "Tinker Coffee",
    "tier": "B",
@@ -32201,17 +31926,6 @@
    "phone": false,
    "city": "Fort Wayne",
    "site": "auntmillies.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "25",
-   "company": "Rise'n Roll Bakery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Middlebury",
-   "site": "risenroll.com"
   },
   {
    "m": "indiana",
@@ -32326,17 +32040,6 @@
   {
    "m": "indiana",
    "page": "indiana.html",
-   "key": "75",
-   "company": "Hoosier Racing Tire",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Lakeville",
-   "site": "hoosiertire.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
    "key": "82",
    "company": "National Wine & Spirits",
    "tier": "B",
@@ -32410,17 +32113,6 @@
    "phone": false,
    "city": "Evansville",
    "site": "dpat.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "97",
-   "company": "Venture Logistics",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Indianapolis",
-   "site": "venturelogistics.com"
   },
   {
    "m": "indiana",
@@ -32513,17 +32205,6 @@
   {
    "m": "indiana",
    "page": "indiana.html",
-   "key": "115",
-   "company": "Warsaw Chemical",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Warsaw",
-   "site": "warsawchemical.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
    "key": "117",
    "company": "FLEXAUST",
    "tier": "B",
@@ -32586,17 +32267,6 @@
    "phone": false,
    "city": "Fort Wayne",
    "site": ""
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "136",
-   "company": "Mallow Run Winery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Bargersville",
-   "site": "mallowrun.com"
   },
   {
    "m": "indiana",
@@ -32707,17 +32377,6 @@
    "phone": false,
    "city": "Fort Wayne",
    "site": "phdinc.com"
-  },
-  {
-   "m": "indiana",
-   "page": "indiana.html",
-   "key": "149",
-   "company": "Wayne Combustion Systems",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Fort Wayne",
-   "site": "waynecombustion.com"
   },
   {
    "m": "indiana",

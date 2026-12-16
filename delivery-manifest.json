@@ -1,13 +1,17 @@
 {
- "item": "Item 619",
+ "item": "Addresses KY IN IA",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "cee2767",
+ "base": "71d277c",
  "date": "2026-12-15",
- "purpose": "F72 Part 13",
+ "purpose": "31 entered",
  "files": [
-  ".github/workflows/sweep.yml",
   "delivery-manifest.json",
-  "f72seats.py"
+  "index.html",
+  "indiana-expansion.html",
+  "indiana.html",
+  "iowa-expansion.html",
+  "iowa.html",
+  "ledger-index.json"
  ]
 }
