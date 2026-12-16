@@ -157,10 +157,10 @@
     "iowa-expansion-outreach.json"
    ],
    "verifiedAB": 194,
-   "email": 11,
+   "email": 27,
    "phone": 21,
-   "phoneOnly": 19,
-   "neither": 164,
+   "phoneOnly": 18,
+   "neither": 149,
    "started": 0
   },
   {
@@ -175,10 +175,10 @@
     "illinois-expansion-outreach.json"
    ],
    "verifiedAB": 303,
-   "email": 226,
+   "email": 229,
    "phone": 91,
    "phoneOnly": 12,
-   "neither": 65,
+   "neither": 62,
    "started": 159
   },
   {
@@ -229,10 +229,10 @@
     "kentucky-expansion-outreach.json"
    ],
    "verifiedAB": 167,
-   "email": 0,
+   "email": 14,
    "phone": 12,
-   "phoneOnly": 12,
-   "neither": 155,
+   "phoneOnly": 8,
+   "neither": 145,
    "started": 0
   },
   {
@@ -1568,17 +1568,6 @@
    "site": "kytrailer.com"
   },
   {
-   "m": "kentucky",
-   "page": "kentucky-expansion.html",
-   "key": "52",
-   "company": "LandCal Logistics",
-   "tier": "A",
-   "dm": "Joshua Landacre; Evan Calvin",
-   "phone": true,
-   "city": "Georgetown",
-   "site": "shiplandcal.com"
-  },
-  {
    "m": "utah",
    "page": "utah.html",
    "key": "35",
@@ -2864,28 +2853,6 @@
    "phone": false,
    "city": "Springfield",
    "site": "incrediblydelicious.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "252",
-   "company": "Pete’s Fresh Market",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Chicago",
-   "site": "petesfresh.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "368",
-   "company": "Baird & Warner",
-   "tier": "A",
-   "dm": "",
-   "phone": false,
-   "city": "Chicago",
-   "site": "bairdwarner.com"
   },
   {
    "m": "florida",
@@ -7400,17 +7367,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "48",
-   "company": "Winger Contracting",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Ottumwa",
-   "site": "wingercompanies.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "49",
    "company": "Loffredo Fresh Foods",
    "tier": "B",
@@ -7455,17 +7411,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "54",
-   "company": "Barr-Nunn Transportation",
-   "tier": "B",
-   "dm": "—",
-   "phone": true,
-   "city": "Granger",
-   "site": "barr-nunn.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "55",
    "company": "Solar Transport",
    "tier": "B",
@@ -7484,17 +7429,6 @@
    "phone": false,
    "city": "Altoona",
    "site": "ohallorans.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "57",
-   "company": "Vande Rose Farms",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "—",
-   "site": "vanderosefarms.com"
   },
   {
    "m": "iowa",
@@ -7620,17 +7554,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "70",
-   "company": "Theisen's Home Farm Auto",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Dubuque",
-   "site": "theisens.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "71",
    "company": "Rochester Armored Car (Iowa)",
    "tier": "B",
@@ -7697,17 +7620,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "77",
-   "company": "Doerfer Companies",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Waverly",
-   "site": "doerfer.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "78",
    "company": "GreatAmerica Financial",
    "tier": "B",
@@ -7715,17 +7627,6 @@
    "phone": false,
    "city": "Cedar Rapids",
    "site": "greatamerica.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "79",
-   "company": "Life Line Emergency Vehicles",
-   "tier": "B",
-   "dm": "—",
-   "phone": false,
-   "city": "Sumner",
-   "site": "lifelineambulance.com"
   },
   {
    "m": "iowa",
@@ -7759,17 +7660,6 @@
    "phone": false,
    "city": "Muscatine",
    "site": ""
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "97",
-   "company": "Kent Corporation",
-   "tier": "B",
-   "dm": "Kent family",
-   "phone": false,
-   "city": "Muscatine",
-   "site": "kentww.com"
   },
   {
    "m": "iowa",
@@ -8148,17 +8038,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "182",
-   "company": "Klauer Manufacturing",
-   "tier": "B",
-   "dm": "Klauer family",
-   "phone": false,
-   "city": "Dubuque",
-   "site": "klauer.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "183",
    "company": "Giese Companies (Giese Sheet Metal)",
    "tier": "B",
@@ -8518,17 +8397,6 @@
    "phone": false,
    "city": "Elmhurst",
    "site": "larryroesch.com"
-  },
-  {
-   "m": "illinois",
-   "page": "illinois.html",
-   "key": "394",
-   "company": "Elmhurst Ford / Elmhurst CDJR (Kislyansky)",
-   "tier": "B",
-   "dm": "Oleg Kislyansky",
-   "phone": false,
-   "city": "Elmhurst / Bensenville",
-   "site": "fordelmhurst.com"
   },
   {
    "m": "illinois",
@@ -10227,17 +10095,6 @@
   {
    "m": "kentucky",
    "page": "kentucky-expansion.html",
-   "key": "7",
-   "company": "Whip Mix Corporation",
-   "tier": "B",
-   "dm": "Steinbock family ownership",
-   "phone": true,
-   "city": "Louisville",
-   "site": "whipmix.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky-expansion.html",
    "key": "8",
    "company": "Louisville Tile Distributors",
    "tier": "B",
@@ -10289,28 +10146,6 @@
    "phone": false,
    "city": "Nicholasville",
    "site": "alltech.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky-expansion.html",
-   "key": "21",
-   "company": "Commonwealth Tool & Machine, Inc.",
-   "tier": "B",
-   "dm": "Family/private ownership (confirm principal)",
-   "phone": true,
-   "city": "Louisville area",
-   "site": "commonwealthtool.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky-expansion.html",
-   "key": "22",
-   "company": "Marcus Paint Company",
-   "tier": "B",
-   "dm": "Family/private ownership (confirm principal)",
-   "phone": true,
-   "city": "Louisville",
-   "site": "marcuspaint.com"
   },
   {
    "m": "kentucky",
@@ -10370,17 +10205,6 @@
   {
    "m": "kentucky",
    "page": "kentucky.html",
-   "key": "31",
-   "company": "New Riff Distilling",
-   "tier": "B",
-   "dm": "Ken Lewis",
-   "phone": false,
-   "city": "Newport",
-   "site": "newriffdistilling.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
    "key": "32",
    "company": "Neeley Family Distillery",
    "tier": "B",
@@ -10432,17 +10256,6 @@
    "phone": false,
    "city": "Gethsemane",
    "site": "logstilldistillery.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
-   "key": "46",
-   "company": "Weisenberger Mill",
-   "tier": "B",
-   "dm": "Weisenberger family",
-   "phone": false,
-   "city": "Midway",
-   "site": "weisenberger.com"
   },
   {
    "m": "kentucky",
@@ -10986,17 +10799,6 @@
   {
    "m": "kentucky",
    "page": "kentucky.html",
-   "key": "185",
-   "company": "Vendome Copper & Brass Works",
-   "tier": "B",
-   "dm": "Sherman family",
-   "phone": false,
-   "city": "Louisville",
-   "site": "vendomecopper.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
    "key": "188",
    "company": "Cellar Door Chocolates",
    "tier": "B",
@@ -11019,17 +10821,6 @@
   {
    "m": "kentucky",
    "page": "kentucky.html",
-   "key": "196",
-   "company": "Amatrol",
-   "tier": "B",
-   "dm": "Perkins family",
-   "phone": false,
-   "city": "(KY/IN)",
-   "site": "amatrol.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
    "key": "199",
    "company": "Welch Printing",
    "tier": "B",
@@ -11037,17 +10828,6 @@
    "phone": false,
    "city": "Louisville",
    "site": "welchprinting.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
-   "key": "200",
-   "company": "Freeman Corporation",
-   "tier": "B",
-   "dm": "Freeman family",
-   "phone": false,
-   "city": "Winchester",
-   "site": "freemancorp.com"
   },
   {
    "m": "utah",
@@ -29763,17 +29543,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "85",
-   "company": "Blue Grass Enterprises",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Blue Grass",
-   "site": "bgsod.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "86",
    "company": "Cemen Tech",
    "tier": "B",
@@ -29961,17 +29730,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "123",
-   "company": "Missouri Valley Steel",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Sioux City",
-   "site": "mvsmetals.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "124",
    "company": "L&L Builders",
    "tier": "B",
@@ -30005,17 +29763,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "130",
-   "company": "Des Moines: Gateway Market",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Des Moines",
-   "site": "gatewaymarket.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "132",
    "company": "Des Moines: Confluence Brewing",
    "tier": "B",
@@ -30023,17 +29770,6 @@
    "phone": false,
    "city": "Des Moines",
    "site": "confluencebrewing.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "133",
-   "company": "Exile Brewing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Des Moines",
-   "site": "exilebrewing.com"
   },
   {
    "m": "iowa",
@@ -30089,17 +29825,6 @@
    "phone": false,
    "city": "Ankeny",
    "site": "firetrucker.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "139",
-   "company": "Torrent Brewing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Ames",
-   "site": "torrentbrewingco.com"
   },
   {
    "m": "iowa",
@@ -30247,17 +29972,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "171",
-   "company": "Lion Bridge Brewing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Cedar Rapids",
-   "site": "lionbridgebrewing.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "172",
    "company": "Big Grove Brewery",
    "tier": "B",
@@ -30324,17 +30038,6 @@
   {
    "m": "iowa",
    "page": "iowa.html",
-   "key": "187",
-   "company": "Jubeck New World Brewing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Dubuque",
-   "site": "jubeckbrewing.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
    "key": "188",
    "company": "Stone Cliff Winery",
    "tier": "B",
@@ -30386,17 +30089,6 @@
    "phone": false,
    "city": "Clear Lake",
    "site": "cabincoffeecompany.com"
-  },
-  {
-   "m": "iowa",
-   "page": "iowa.html",
-   "key": "198",
-   "company": "Fat Hill Brewing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Mason City",
-   "site": "fathillbrewing.com"
   },
   {
    "m": "iowa",
@@ -32623,17 +32315,6 @@
   {
    "m": "kentucky",
    "page": "kentucky.html",
-   "key": "27",
-   "company": "Michter's",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Louisville",
-   "site": "michters.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
    "key": "28",
    "company": "Preservation Distillery",
    "tier": "B",
@@ -32641,17 +32322,6 @@
    "phone": false,
    "city": "Bardstown",
    "site": "preservationdistillery.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
-   "key": "33",
-   "company": "Casey Jones Distillery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Hopkinsville",
-   "site": "caseyjonesdistillery.com"
   },
   {
    "m": "kentucky",
@@ -32685,17 +32355,6 @@
    "phone": false,
    "city": "Paris",
    "site": "hartfieldandcompany.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
-   "key": "39",
-   "company": "Boundary Oak Distillery",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Radcliff",
-   "site": "boundaryoak.co"
   },
   {
    "m": "kentucky",
@@ -33239,17 +32898,6 @@
   {
    "m": "kentucky",
    "page": "kentucky.html",
-   "key": "143",
-   "company": "Falls City Beer",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Louisville",
-   "site": "fallscitybeer.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
    "key": "144",
    "company": "Blue Stallion Brewing",
    "tier": "B",
@@ -33257,17 +32905,6 @@
    "phone": false,
    "city": "Lexington",
    "site": "bluestallionbrewing.com"
-  },
-  {
-   "m": "kentucky",
-   "page": "kentucky.html",
-   "key": "145",
-   "company": "Mirror Twin Brewing",
-   "tier": "B",
-   "dm": "",
-   "phone": false,
-   "city": "Lexington",
-   "site": "mirrortwinbrewing.com"
   },
   {
    "m": "kentucky",
