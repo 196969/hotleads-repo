@@ -1,20 +1,27 @@
 {
- "item": "Addresses KY IN IA FL IL",
+ "item": "Tracker sync 16 Dec",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "2369e1c",
- "date": "2026-12-15",
- "purpose": "34 entered",
+ "base": "ec09a71",
+ "date": "2026-12-16",
+ "purpose": "Week 2 follow-ups of 16 Dec on 69 rows (Florida 18, Georgia 4, Illinois 38, Texas 9); three Georgia rows read 16 Dec, the day their send is in the mailbox; ledger rebuilt",
  "files": [
   "delivery-manifest.json",
+  "florida-expansion-outreach.json",
+  "florida-expansion.html",
   "florida-outreach.json",
   "florida.html",
+  "georgia-expansion-outreach.json",
+  "georgia-expansion.html",
+  "georgia-outreach.json",
+  "georgia.html",
+  "illinois-expansion-outreach.json",
+  "illinois-expansion.html",
   "illinois-outreach.json",
   "illinois.html",
-  "index.html",
-  "iowa.html",
-  "kentucky-expansion.html",
-  "kentucky.html",
-  "ledger-index.json"
+  "texas-expansion-outreach.json",
+  "texas-expansion.html",
+  "texas-outreach.json",
+  "texas.html"
  ]
 }

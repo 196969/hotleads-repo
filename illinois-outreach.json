@@ -255,21 +255,27 @@
    "status": "Verified"
   },
   "25": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "customercare@mauijim.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "customercare@mauijim.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Maui Jim",
@@ -672,21 +678,27 @@
    "status": "Verified"
   },
   "64": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@bourn-koch.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@bourn-koch.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Bourn & Koch",
@@ -996,21 +1008,27 @@
    "status": "Verified"
   },
   "86": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@precisionplanting.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@precisionplanting.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Precision Planting",
@@ -1023,7 +1041,7 @@
    "status": "Unverified"
   },
   "87": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
@@ -1261,21 +1279,27 @@
    "status": "Verified"
   },
   "97": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@basler.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@basler.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Highland: Basler Electric",
@@ -1458,21 +1482,27 @@
    "status": "Verified"
   },
   "107": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@massbachridge.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@massbachridge.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Elizabeth: Massbach Ridge Winery",
@@ -1650,21 +1680,27 @@
    "status": "Verified"
   },
   "115": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@riggsbeer.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@riggsbeer.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Riggs Beer Company",
@@ -1776,21 +1812,27 @@
    "status": "Verified"
   },
   "119": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "underbrinks@yahoo.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "underbrinks@yahoo.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Underbrink's Bakery",
@@ -1836,21 +1878,27 @@
    "status": "Verified"
   },
   "126": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "support@planooutdoors.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "support@planooutdoors.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Plano Molding",
@@ -2814,21 +2862,27 @@
    "status": "Verified"
   },
   "195": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "office@prairiefruitsfarm.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "office@prairiefruitsfarm.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Prairie Fruits Farm & Creamery",
@@ -2841,21 +2895,27 @@
    "status": "Verified"
   },
   "198": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@raderfamilyfarms.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@raderfamilyfarms.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Rader Family Farms",
@@ -2901,21 +2961,27 @@
    "status": "Verified"
   },
   "200": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": null,
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": null,
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Del's Popcorn Shop",
@@ -2928,21 +2994,27 @@
    "status": "Verified"
   },
   "205": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "nrichardson@tfgrain.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "nrichardson@tfgrain.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Topflight Grain",
@@ -2955,21 +3027,27 @@
    "status": "Unverified"
   },
   "209": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "marketing@commonground.coop",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "marketing@commonground.coop",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Common Ground Food Co-op",
@@ -2982,21 +3060,27 @@
    "status": "Unverified"
   },
   "214": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "sales@jlclark.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "sales@jlclark.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "J.L. Clark",
@@ -3042,21 +3126,27 @@
    "status": "Verified"
   },
   "227": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "contactus@ryerson.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "contactus@ryerson.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Central Steel & Wire",
@@ -3102,21 +3192,27 @@
    "status": "Verified"
   },
   "231": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "customerservice.us@chicagofaucets.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "customerservice.us@chicagofaucets.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Chicago Faucets",
@@ -3129,21 +3225,27 @@
    "status": "Unverified"
   },
   "235": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "customer.service@uline.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "customer.service@uline.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Uline",
@@ -3255,21 +3357,27 @@
    "status": "Verified"
   },
   "257": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "comments@binnys.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "comments@binnys.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Binny’s Beverage Depot",
@@ -3546,21 +3654,27 @@
    "status": "Verified"
   },
   "277": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@epsteinglobal.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@epsteinglobal.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Epstein",
@@ -3705,21 +3819,27 @@
    "status": "Verified"
   },
   "286": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "rpearlstein@millercooper.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "rpearlstein@millercooper.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Miller Cooper & Co.",
@@ -3732,21 +3852,27 @@
    "status": "Reclassified"
   },
   "290": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "dfortman@weisscpa.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "dfortman@weisscpa.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Weiss & Company",
@@ -3792,21 +3918,27 @@
    "status": "Reclassified"
   },
   "292": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "JMowery@msllc.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "JMowery@msllc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Mowery & Schoenfeld",
@@ -3984,21 +4116,27 @@
    "status": "Verified"
   },
   "311": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "USA@lundbeck.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "USA@lundbeck.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Lundbeck US",
@@ -4011,21 +4149,27 @@
    "status": "Unverified"
   },
   "318": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "contact@ryancompanies.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "contact@ryancompanies.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Ryan Companies (Chicago)",
@@ -4038,21 +4182,27 @@
    "status": "Unverified"
   },
   "320": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@theljc.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@theljc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Lamar Johnson Collaborative",
@@ -4098,21 +4248,27 @@
    "status": "Verified"
   },
   "323": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "andyf@interfaceeng.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "andyf@interfaceeng.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Interface Engineering (Chicago)",
@@ -4421,21 +4577,27 @@
    "status": "Verified"
   },
   "344": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@shermanmech.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@shermanmech.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Sherman Mechanical",
@@ -4481,21 +4643,27 @@
    "status": "Verified"
   },
   "351": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@waterton.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@waterton.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Waterton",
@@ -4672,21 +4840,27 @@
    "status": "Verified"
   },
   "369": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@echo.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@echo.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Echo Global Logistics",
@@ -4699,21 +4873,27 @@
    "status": "Unverified"
   },
   "370": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "feedback@arrivelogistics.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "feedback@arrivelogistics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Arrive Logistics (Chicago)",
@@ -4726,21 +4906,27 @@
    "status": "Unverified"
   },
   "372": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@its4logistics.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@its4logistics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "ITS Logistics (Chicago)",
@@ -4852,21 +5038,27 @@
    "status": "Verified"
   },
   "384": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@wardkraft.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@wardkraft.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Ward/Kraft (Chicago)",
@@ -4945,21 +5137,27 @@
    "status": "Verified"
   },
   "396": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "jlang@garylangauto.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "jlang@garylangauto.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Gary Lang Auto Group",
@@ -5038,21 +5236,27 @@
    "status": "Verified"
   },
   "410": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "Steve.Orzech.Jr@lci1.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "Steve.Orzech.Jr@lci1.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Freedman Seating",

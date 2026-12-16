@@ -585,21 +585,27 @@
    "status": "Reclassified"
   },
   "97": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "CustomerService@Averitt.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "CustomerService@Averitt.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Averitt Express Texas",
@@ -744,21 +750,27 @@
    "status": "Verified"
   },
   "112": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "stacivoll@texasaromatics.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "stacivoll@texasaromatics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Texas Aromatics",
@@ -771,21 +783,27 @@
    "status": "Verified"
   },
   "133": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "partnerships@racetrac.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "partnerships@racetrac.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Racetrac Texas",
@@ -798,21 +816,27 @@
    "status": "Unverified"
   },
   "144": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "customerservice@sgproof.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "customerservice@sgproof.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Southern Glazer’s Texas",
@@ -825,21 +849,27 @@
    "status": "Unverified"
   },
   "153": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "sales_info@encorewire.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "sales_info@encorewire.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Encore Wire",
@@ -852,21 +882,27 @@
    "status": "Unverified"
   },
   "160": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "pricing@gwii.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "pricing@gwii.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Gulf Winds International",
@@ -879,21 +915,27 @@
    "status": "Unverified"
   },
   "174": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "corporatecoordinators@parkplace.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "corporatecoordinators@parkplace.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Park Place Dealerships",

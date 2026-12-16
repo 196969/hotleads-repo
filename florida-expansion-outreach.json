@@ -336,11 +336,17 @@
    "status": "Unverified"
   },
   "12": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
+     "address": "admin@chanceymetals.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
      "address": "admin@chanceymetals.com",
      "by": "tracker"
     }
@@ -348,10 +354,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "none on file",
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Chancey Metals",

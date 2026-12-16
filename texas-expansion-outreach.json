@@ -288,21 +288,27 @@
    "status": "Verified"
   },
   "57": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "hello@daxeyewear.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "hello@daxeyewear.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "DAX Eyewear",
@@ -909,21 +915,27 @@
    "status": "Unverified"
   },
   "78": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "woof@k9corporation.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "woof@k9corporation.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Yak9 Chews",

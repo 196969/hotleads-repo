@@ -90,21 +90,27 @@
    "status": "Verified"
   },
   "10": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@nudo.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@nudo.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Nudo Products, Inc.",
@@ -935,21 +941,27 @@
    "status": "Verified"
   },
   "81": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "admin@peachbarkwinery.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "admin@peachbarkwinery.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "The Peachbark Winery",
@@ -962,21 +974,27 @@
    "status": "Unverified"
   },
   "82": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "info@bitco.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-16",
+     "address": "info@bitco.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-23",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "BITCO Insurance Companies (Old Republic Bitco)",
