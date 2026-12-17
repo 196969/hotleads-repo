@@ -24,21 +24,33 @@
  "built": "ledger.py build from the rows of florida-expansion.html; zero web reads",
  "rows": {
   "1": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
      "address": "jeffjr@globetrailers.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jeffjr@globetrailers.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jeffjr@globetrailers.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Globe Trailers",
@@ -119,11 +131,23 @@
    "status": "Downgraded"
   },
   "4": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "samarledge@mdisales.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "samarledge@mdisales.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "samarledge@mdisales.com",
      "by": "tracker"
     }
@@ -131,10 +155,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Manufacturers Distributor, Inc. (mdi)",
@@ -147,11 +171,23 @@
    "status": "Unverified"
   },
   "5": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "mike@cfdflooring.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mike@cfdflooring.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "mike@cfdflooring.com",
      "by": "tracker"
     }
@@ -159,10 +195,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Commercial Flooring Distributors (CFD)",
@@ -175,11 +211,23 @@
    "status": "Unverified"
   },
   "6": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "dpenland@cypresstruck.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "dpenland@cypresstruck.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "dpenland@cypresstruck.com",
      "by": "tracker"
     }
@@ -187,10 +235,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Cypress Truck Lines",
@@ -252,11 +300,23 @@
    "status": "Unverified"
   },
   "9": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "charlie@doudney.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "charlie@doudney.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "charlie@doudney.com",
      "by": "tracker"
     }
@@ -264,10 +324,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Doudney Sheet Metal Works",
@@ -280,11 +340,23 @@
    "status": "Unverified"
   },
   "10": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "sking@fabcometal.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "sking@fabcometal.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "sking@fabcometal.com",
      "by": "tracker"
     }
@@ -292,10 +364,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fabco Metal Products",
@@ -308,11 +380,23 @@
    "status": "Unverified"
   },
   "11": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "aj@floridametalcraft.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "aj@floridametalcraft.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "aj@floridametalcraft.com",
      "by": "tracker"
     }
@@ -320,10 +404,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Florida Metal Craft",
@@ -370,11 +454,23 @@
    "status": "Unverified"
   },
   "13": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "daymon@eastcoastmetals.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "daymon@eastcoastmetals.net",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "daymon@eastcoastmetals.net",
      "by": "tracker"
     }
@@ -382,10 +478,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "East Coast Metal Structures",
@@ -496,21 +592,33 @@
    "status": "Unverified"
   },
   "20": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
      "address": "nwhitney@transphos.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "nwhitney@transphos.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "nwhitney@transphos.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Trans-Phos",
@@ -585,11 +693,23 @@
    "status": "Verified"
   },
   "23": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "iyad@gfcus.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "iyad@gfcus.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "iyad@gfcus.com",
      "by": "tracker"
     }
@@ -597,10 +717,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Global Food Corp.",
@@ -647,11 +767,23 @@
    "status": "Downgraded"
   },
   "25": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "thoversen@comarco.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "thoversen@comarco.net",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "thoversen@comarco.net",
      "by": "tracker"
     }
@@ -659,10 +791,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "none on file",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Comarco Products",
@@ -675,11 +807,23 @@
    "status": "Unverified"
   },
   "26": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "morris@hhproductscompany.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "morris@hhproductscompany.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "morris@hhproductscompany.com",
      "by": "tracker"
     }
@@ -687,10 +831,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "H&H Products Company",
@@ -718,11 +862,23 @@
    "status": "Unverified"
   },
   "28": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "joe@contenderboats.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "joe@contenderboats.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "joe@contenderboats.com",
      "by": "tracker"
     }
@@ -730,10 +886,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Contender Boats",
@@ -776,11 +932,23 @@
    "status": "Unverified"
   },
   "33": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "jeffd@southernspring.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jeffd@southernspring.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "jeffd@southernspring.com",
      "by": "tracker"
     }
@@ -788,10 +956,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Southern Spring & Stamping",
@@ -804,11 +972,23 @@
    "status": "Verified"
   },
   "34": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "faldun@solutionsmfg.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "faldun@solutionsmfg.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "faldun@solutionsmfg.com",
      "by": "tracker"
     }
@@ -816,10 +996,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Solutions Manufacturing",
@@ -862,11 +1042,23 @@
    "status": "Unverified"
   },
   "37": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "rob.metzger@brandlabelinc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rob.metzger@brandlabelinc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "rob.metzger@brandlabelinc.com",
      "by": "tracker"
     }
@@ -874,10 +1066,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "none on file",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Brand Label Inc.",
@@ -890,11 +1082,23 @@
    "status": "Unverified"
   },
   "38": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "steve@rittersprinting.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "steve@rittersprinting.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "steve@rittersprinting.com",
      "by": "tracker"
     }
@@ -902,10 +1106,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "none on file",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Ritter's Printing & Packaging",
@@ -918,11 +1122,23 @@
    "status": "Unverified"
   },
   "39": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "peter@tagsandlabels.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "peter@tagsandlabels.net",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "peter@tagsandlabels.net",
      "by": "tracker"
     }
@@ -930,10 +1146,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "none on file",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Tags & Labels Printing",
@@ -995,11 +1211,23 @@
    "status": "Unverified"
   },
   "42": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "tmingus@quantum-distributors.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "tmingus@quantum-distributors.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
      "address": "tmingus@quantum-distributors.com",
      "by": "tracker"
     }
@@ -1007,10 +1235,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Quantum Distributors",

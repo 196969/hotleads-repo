@@ -1,7 +1,7 @@
 {
  "list": "DashRite Advisory — outreach suppression list, hashed route",
  "format": "entries[] carry only the SHA-256 of the lower-case, trimmed address (scope address) or domain (scope domain). No readable address or domain is published. Every send page reads this file before an address becomes actionable; if it cannot be read, every address is held.",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "entries": [
   {
    "scope": "address",
@@ -182,6 +182,12 @@
    "sha256": "50079b737e4dc3bd6f2dd8ada9fe6de1d1b95b1ec30c95f2c5a46f549595924b",
    "reason": "Bounced (non-delivery, 15 Dec)",
    "added": "2026-12-15"
+  },
+  {
+   "scope": "address",
+   "sha256": "84098018934bb6d0a3a6029299853020d6d70c681c159b2f859802b2046a96c2",
+   "reason": "Bounced (non-delivery, 17 Dec)",
+   "added": "2026-12-17"
   }
  ]
 }

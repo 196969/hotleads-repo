@@ -156,7 +156,7 @@
    "status": "Verified"
   },
   "8": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -169,14 +169,20 @@
      "date": "2026-12-15",
      "address": "sales@blandfarms.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "sales@blandfarms.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Bland Farms",
@@ -189,7 +195,7 @@
    "status": "Verified"
   },
   "9": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -202,14 +208,20 @@
      "date": "2026-12-15",
      "address": "john@shumanfarmsga.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "john@shumanfarmsga.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Shuman Farms / RealSweet",
@@ -222,7 +234,7 @@
    "status": "Verified"
   },
   "10": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -235,14 +247,20 @@
      "date": "2026-12-15",
      "address": "jworn@georgiapecan.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jworn@georgiapecan.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "South Georgia Pecan Company",

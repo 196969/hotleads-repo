@@ -122,6 +122,123 @@
    "tier": "B",
    "status": "Verified"
   },
+  "8": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "dougrenfro@renfrofoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "dougrenfro@renfrofoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "dougrenfro@renfrofoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Mrs Renfro's (Renfro Foods, Inc.)",
+   "ground": "Food & Beverage Processing",
+   "dm": "Renfro family (3rd/4th gen)",
+   "city": "Fort Worth",
+   "phone": "817-336-3849",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "13": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jason@kasparcompanies.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jason@kasparcompanies.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jason@kasparcompanies.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Kaspar Companies",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Kaspar family (5th/6th gen)",
+   "city": "Shiner",
+   "phone": "361-594-3327",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "14": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jackl@missionrs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jackl@missionrs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jackl@missionrs.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Mission Restaurant Supply",
+   "ground": "Distribution & Wholesale",
+   "dm": "Cortez/family ownership (confirm principal)",
+   "city": "San Antonio",
+   "phone": "210-357-2050",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "51": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -284,6 +401,45 @@
    "city": "Conroe",
    "phone": "409-248-1657",
    "checked": "2026-11-25",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "56": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "ccrosby@compassdatacenters.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "ccrosby@compassdatacenters.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "ccrosby@compassdatacenters.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Compass Datacenters",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Chris Crosby",
+   "city": "Dallas",
+   "phone": "877-289-7577",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },

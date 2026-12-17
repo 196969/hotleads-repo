@@ -287,6 +287,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "26": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jacobson.chrissy@alcastcompany.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jacobson.chrissy@alcastcompany.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jacobson.chrissy@alcastcompany.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Alcast Company",
+   "ground": "Aluminum foundry · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "27": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -413,6 +452,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "46": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "bkellner@mjkellner.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "bkellner@mjkellner.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "bkellner@mjkellner.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "MJ Kellner Foodservice",
+   "ground": "Foodservice distribution · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "47": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -476,6 +554,45 @@
    "city": "Springfield",
    "phone": "",
    "checked": "2026-11-25",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "53": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "matte@kohlwholesale.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "matte@kohlwholesale.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "matte@kohlwholesale.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Kohl Wholesale",
+   "ground": "Foodservice distribution · Quincy",
+   "dm": "Kohl family",
+   "city": "Quincy",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -609,6 +726,45 @@
    "phone": "",
    "checked": "2026-11-25",
    "tier": "B",
+   "status": "Verified"
+  },
+  "59": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "fyoung@forestcitygear.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "fyoung@forestcitygear.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "fyoung@forestcitygear.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Forest City Gear",
+   "ground": "Precision gears mfg · Roscoe",
+   "dm": "",
+   "city": "Roscoe",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "61": {
@@ -809,6 +965,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "69": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "r.buchsbaum@dickblick.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "r.buchsbaum@dickblick.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "r.buchsbaum@dickblick.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Blick Art Materials",
+   "ground": "Art supplies retail/dist · Galesburg",
+   "dm": "",
+   "city": "Galesburg",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "72": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -842,6 +1037,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "75": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jeffrey.elmer@bernerfoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jeffrey.elmer@bernerfoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jeffrey.elmer@bernerfoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Berner Food & Beverage",
+   "ground": "Food/beverage co-mfg · Dakota",
+   "dm": "",
+   "city": "Dakota",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "76": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -872,6 +1106,45 @@
    "city": "Freeport",
    "phone": "",
    "checked": "",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "77": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rhahn@scotforge.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rhahn@scotforge.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rhahn@scotforge.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Scot Forge",
+   "ground": "Open-die forging mfg · Spring Grove",
+   "dm": "",
+   "city": "Spring Grove",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -1481,6 +1754,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "106": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mbwenzel@augusthillwinery.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mbwenzel@augusthillwinery.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mbwenzel@augusthillwinery.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "August Hill Winery",
+   "ground": "Winery · Utica",
+   "dm": "",
+   "city": "Utica",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "107": {
    "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
@@ -1844,6 +2156,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "123": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "andy.johnston@carusllc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "andy.johnston@carusllc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "andy.johnston@carusllc.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Carus Corporation (LaSalle)",
+   "ground": "Specialty chemicals mfg · Peru",
+   "dm": "Carus family",
+   "city": "Peru",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "124": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -1940,6 +2291,45 @@
    "city": "Oregon",
    "phone": "",
    "checked": "",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "131": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jamesj@rantoulfoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jamesj@rantoulfoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jamesj@rantoulfoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Rantoul Foods",
+   "ground": "Pork processing · Rantoul",
+   "dm": "",
+   "city": "Rantoul",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -2141,6 +2531,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "151": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jreichard@ar-mech.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jreichard@ar-mech.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jreichard@ar-mech.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "A&R Mechanical",
+   "ground": "Mechanical contractor · Urbana",
+   "dm": "",
+   "city": "Urbana",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "152": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -2204,6 +2633,45 @@
    "city": "Springfield",
    "phone": "",
    "checked": "2026-11-25",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "155": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "aburns@cmtengr.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "aburns@cmtengr.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "aburns@cmtengr.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Crawford, Murphy & Tilly (CMT)",
+   "ground": "Civil engineering · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -2271,6 +2739,45 @@
    "phone": "",
    "checked": "2026-11-25",
    "tier": "A",
+   "status": "Verified"
+  },
+  "160": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rick.curia@kennelsonauto.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rick.curia@kennelsonauto.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rick.curia@kennelsonauto.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Ken Nelson Auto Group",
+   "ground": "Auto dealer group · Dixon",
+   "dm": "Nelson family",
+   "city": "Dixon",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
    "status": "Verified"
   },
   "162": {
@@ -2372,6 +2879,84 @@
    "tier": "B",
    "status": "Verified"
   },
+  "165": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "shashekl@cassens.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "shashekl@cassens.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "shashekl@cassens.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Cassens Transport",
+   "ground": "Vehicle hauling/logistics · Edwardsville",
+   "dm": "",
+   "city": "Edwardsville",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "166": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "bholland@hollandcs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "bholland@hollandcs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "bholland@hollandcs.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Holland Construction",
+   "ground": "General contractor · Swansea",
+   "dm": "Holland family",
+   "city": "Swansea",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "167": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -2439,21 +3024,33 @@
    "status": "Verified"
   },
   "170": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-09",
      "address": "dadamski@demoulin.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "dadamski@demoulin.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "dadamski@demoulin.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-16",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "DeMoulin Bros. & Company",
@@ -2463,6 +3060,45 @@
    "phone": "",
    "checked": "2026-12-16",
    "tier": "B",
+   "status": "Verified"
+  },
+  "171": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "robertn@martin-eng.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "robertn@martin-eng.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "robertn@martin-eng.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Martin Engineering",
+   "ground": "Bulk-material handling mfg · Neponset",
+   "dm": "",
+   "city": "Neponset",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "172": {
@@ -2696,6 +3332,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "187": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rroberts@coilcraft.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rroberts@coilcraft.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rroberts@coilcraft.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Coilcraft",
+   "ground": "Electronic components mfg · Cary",
+   "dm": "",
+   "city": "Cary",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "188": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -2759,6 +3434,45 @@
    "city": "Speer",
    "phone": "",
    "checked": "2026-11-25",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "190": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "kim@kuipersfamilyfarm.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "kim@kuipersfamilyfarm.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "kim@kuipersfamilyfarm.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Kuipers Family Farm",
+   "ground": "Orchard/agritourism · Maple Park",
+   "dm": "Kuipers family",
+   "city": "Maple Park",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -3092,6 +3806,45 @@
    "tier": "B",
    "status": "Unverified"
   },
+  "225": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "creyes@reyesholdings.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "creyes@reyesholdings.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "creyes@reyesholdings.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Reyes Holdings",
+   "ground": "Distribution & Wholesale",
+   "dm": "Chris & Jude Reyes",
+   "city": "Rosemont",
+   "phone": "(847) 227-6600",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "226": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -3257,6 +4010,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "240": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jimbo@viennabeef.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jimbo@viennabeef.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jimbo@viennabeef.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Vienna Beef",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Jim Bodman",
+   "city": "Chicago",
+   "phone": "(773) 278-7800",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "241": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -3321,6 +4113,84 @@
    "phone": "(708) 385-1234",
    "checked": "2026-11-25",
    "tier": "B",
+   "status": "Verified"
+  },
+  "252": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "stephanie@petesfresh.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "stephanie@petesfresh.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "stephanie@petesfresh.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Pete’s Fresh Market",
+   "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-16",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "254": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mikeb@cermakfreshmarket.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mikeb@cermakfreshmarket.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mikeb@cermakfreshmarket.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Cermak Fresh Market",
+   "ground": "Multi-Site Retail",
+   "dm": "Michael \"Mike\" Bousis",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "256": {
@@ -3421,6 +4291,279 @@
    "checked": "",
    "tier": "B",
    "status": "Unverified"
+  },
+  "260": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "lukekotara@berkot.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "lukekotara@berkot.net",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "lukekotara@berkot.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Berkot’s Super Foods",
+   "ground": "Multi-Site Retail",
+   "dm": "Luke Kotara",
+   "city": "Mokena",
+   "phone": "(708) 337-1334",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "261": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jcortesi@sunsetfoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jcortesi@sunsetfoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jcortesi@sunsetfoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Sunset Foods",
+   "ground": "Multi-Site Retail",
+   "dm": "John E. Cortesi",
+   "city": "Highland Park",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "263": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "spepper@pepperconstruction.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "spepper@pepperconstruction.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "spepper@pepperconstruction.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Pepper Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Stan Pepper",
+   "city": "Chicago",
+   "phone": "(312) 266-4700",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "264": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "pmchugh@mchughconstruction.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "pmchugh@mchughconstruction.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "pmchugh@mchughconstruction.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "McHugh Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Patricia H. McHugh",
+   "city": "Chicago",
+   "phone": "(312) 986-8000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "265": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "abulley@bulley.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "abulley@bulley.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "abulley@bulley.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bulley & Andrews",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Allan E. Bulley III",
+   "city": "Chicago",
+   "phone": "(773) 235-2433",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "266": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jgpacini@leopardo.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jgpacini@leopardo.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jgpacini@leopardo.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Leopardo Companies",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Giancarlo Pacini",
+   "city": "Hoffman Estates",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "267": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "deallonardo@weoneil.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "deallonardo@weoneil.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "deallonardo@weoneil.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "W.E. O’Neil Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Damian Eallonardo",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
   },
   "269": {
    "source": "BD Tracker V3 line read 2026-11-25",
@@ -3719,6 +4862,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "279": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jsandberg@legat.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jsandberg@legat.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jsandberg@legat.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Legat Architects",
+   "ground": "Professional Services",
+   "dm": "Jeff Sandberg",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "280": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -3816,6 +4998,45 @@
    "phone": "",
    "checked": "2026-11-25",
    "tier": "B",
+   "status": "Verified"
+  },
+  "283": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "pkennedy@v3co.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "pkennedy@v3co.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "pkennedy@v3co.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "V3 Companies",
+   "ground": "Professional Services",
+   "dm": "Patrick Kennedy",
+   "city": "Woodridge",
+   "phone": "(630) 724-9200",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "286": {
@@ -3948,6 +5169,45 @@
    "phone": "",
    "checked": "",
    "tier": "B",
+   "status": "Reclassified"
+  },
+  "293": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jeff@cjbs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jeff@cjbs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jeff@cjbs.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "CJBS",
+   "ground": "Professional Services",
+   "dm": "",
+   "city": "Northbrook",
+   "phone": "(847) 945-2888",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Reclassified"
   },
   "295": {
@@ -4115,6 +5375,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "309": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "ablom@ibji.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "ablom@ibji.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "ablom@ibji.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Illinois Bone & Joint Institute",
+   "ground": "Professional Services",
+   "dm": "Andre Blom",
+   "city": "Des Plaines",
+   "phone": "(847) 375-3000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "311": {
    "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
@@ -4180,6 +5479,45 @@
    "checked": "",
    "tier": "B",
    "status": "Unverified"
+  },
+  "319": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jball@skender.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jball@skender.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jball@skender.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Skender",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Jerry Ball",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
   },
   "320": {
    "source": "BD Tracker V3 line read 2026-12-16",
@@ -4378,6 +5716,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "330": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "dplote@plote.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "dplote@plote.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "dplote@plote.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Plote Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Dan Plote",
+   "city": "Hoffman Estates",
+   "phone": "(847) 695-9300",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "331": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -4441,6 +5818,45 @@
    "city": "Lake Bluff",
    "phone": "(847) 362-3663",
    "checked": "2026-11-25",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "333": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "fal@meade100.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "fal@meade100.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "fal@meade100.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Meade Inc.",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Frank Lizzadro",
+   "city": "Rockdale",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -4543,6 +5959,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "340": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "brian.moran@femoran.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "brian.moran@femoran.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "brian.moran@femoran.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "F.E. Moran",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Brian Moran",
+   "city": "Northbrook",
+   "phone": "(847) 498-4800",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "341": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -4576,6 +6031,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "342": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "bcampbell@ams-pmt.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "bcampbell@ams-pmt.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "bcampbell@ams-pmt.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "AMS Mechanical Systems",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Ben Campbell",
+   "city": "Alsip",
+   "phone": "(630) 887-7700",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "344": {
    "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
@@ -4606,6 +6100,84 @@
    "city": "Cary",
    "phone": "(847) 462-1000",
    "checked": "",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "346": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "lgies@madison.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "lgies@madison.net",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "lgies@madison.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Madison Industries",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Larry Gies",
+   "city": "Lake Forest",
+   "phone": "(312) 277-0156",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Reclassified"
+  },
+  "347": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "tryan@marquettecompanies.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "tryan@marquettecompanies.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "tryan@marquettecompanies.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Marquette Companies",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Trevor Ryan",
+   "city": "Naperville",
+   "phone": "(630) 420-4730",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -4674,6 +6246,123 @@
    "checked": "",
    "tier": "B",
    "status": "Unverified"
+  },
+  "353": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "todd.bancroft@draperandkramer.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "todd.bancroft@draperandkramer.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "todd.bancroft@draperandkramer.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Draper and Kramer",
+   "ground": "Professional Services",
+   "dm": "Todd Bancroft",
+   "city": "Chicago",
+   "phone": "(312) 346-8600",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "354": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jcunningham@marqnet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jcunningham@marqnet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jcunningham@marqnet.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Marquette Management",
+   "ground": "Professional Services",
+   "dm": "Jim Cunningham",
+   "city": "Naperville",
+   "phone": "(630) 320-0550",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "356": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jbernstein@bradfordallen.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jbernstein@bradfordallen.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jbernstein@bradfordallen.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bradford Allen",
+   "ground": "Professional Services",
+   "dm": "Jeffrey A. Bernstein & Laurence B. Elbaum",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
   },
   "357": {
    "source": "BD Tracker V3 line read 2026-11-25",
@@ -4836,6 +6525,45 @@
    "city": "Yorkville",
    "phone": "(630) 892-2323",
    "checked": "2026-11-25",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "368": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "steve.baird@bairdwarner.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "steve.baird@bairdwarner.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "steve.baird@bairdwarner.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Baird & Warner",
+   "ground": "Professional Services",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "",
+   "checked": "2026-12-16",
    "tier": "A",
    "status": "Verified"
   },
@@ -5070,6 +6798,45 @@
    "tier": "B",
    "status": "Unverified"
   },
+  "386": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jason.puga@billjacobs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jason.puga@billjacobs.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jason.puga@billjacobs.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bill Jacobs Auto Group",
+   "ground": "Multi-Site Retail",
+   "dm": "Jacobs family (Linda Jacobs)",
+   "city": "Naperville",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "388": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -5100,6 +6867,45 @@
    "city": "Westmont",
    "phone": "(630) 530-3955",
    "checked": "",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "391": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rscarpelli@raychevrolet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rscarpelli@raychevrolet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rscarpelli@raychevrolet.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Ray Chevrolet",
+   "ground": "Multi-Site Retail",
+   "dm": "Ray Scarpelli Jr. & Ray Scarpelli III",
+   "city": "Fox Lake",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -5134,6 +6940,84 @@
    "phone": "",
    "checked": "",
    "tier": "B",
+   "status": "Verified"
+  },
+  "394": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "oleg@fordelmhurst.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "oleg@fordelmhurst.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "oleg@fordelmhurst.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Elmhurst Ford / Elmhurst CDJR (Kislyansky)",
+   "ground": "Auto Retail — NEW ROW added per Tim 2026-08-23",
+   "dm": "Oleg Kislyansky",
+   "city": "Elmhurst / Bensenville",
+   "phone": "",
+   "checked": "2026-12-16",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "395": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jcrane@hawkauto.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jcrane@hawkauto.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jcrane@hawkauto.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Hawk Auto Group",
+   "ground": "Multi-Site Retail",
+   "dm": "John Crane",
+   "city": "Joliet",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "396": {
@@ -5199,6 +7083,84 @@
    "city": "Bolingbrook",
    "phone": "",
    "checked": "",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "402": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "hdawson@patrickcars.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "hdawson@patrickcars.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "hdawson@patrickcars.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Patrick Dealer Group",
+   "ground": "Multi-Site Retail",
+   "dm": "Hanley Dawson IV",
+   "city": "Schaumburg",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "407": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "brad.webb@packeywebbford.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "brad.webb@packeywebbford.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "brad.webb@packeywebbford.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Packey Webb Ford",
+   "ground": "Multi-Site Retail",
+   "dm": "Webb family (\"Webb Boys\" dealerships)",
+   "city": "Downers Grove",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },

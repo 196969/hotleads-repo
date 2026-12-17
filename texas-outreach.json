@@ -23,6 +23,201 @@
  },
  "built": "ledger.py build from the rows of texas.html; zero web reads",
  "rows": {
+  "2": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "tim.mitchell@silvereaglebev.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "tim.mitchell@silvereaglebev.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "tim.mitchell@silvereaglebev.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Silver Eagle Beverages",
+   "ground": "Distribution & Wholesale",
+   "dm": "Tim Mitchell (CEO) & Greg Mitchell (President)",
+   "city": "San Antonio",
+   "phone": "(210) 225-3044",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "3": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mmcguire@andrewsdistributing.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mmcguire@andrewsdistributing.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mmcguire@andrewsdistributing.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Andrews Distributing",
+   "ground": "Distribution & Wholesale",
+   "dm": "Mike & Natalie McGuire",
+   "city": "Dallas",
+   "phone": "214-424-2337",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "5": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "bennett.glazer@glazersbeer.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "bennett.glazer@glazersbeer.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "bennett.glazer@glazersbeer.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Glazer’s Beer & Beverage",
+   "ground": "Distribution & Wholesale",
+   "dm": "Bennett Glazer",
+   "city": "Dallas",
+   "phone": "214-360-5900",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "7": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "billelliott@elliottelectric.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "billelliott@elliottelectric.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "billelliott@elliottelectric.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Elliott Electric Supply",
+   "ground": "Distribution & Wholesale",
+   "dm": "Bill Elliott (founder-President, ~50+ yrs in) & Billy Elliott (President per BBB)",
+   "city": "Nacogdoches",
+   "phone": "936-560-1500",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "12": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "pjmaloney@coburns.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "pjmaloney@coburns.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "pjmaloney@coburns.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Coburn Supply Company",
+   "ground": "Distribution & Wholesale",
+   "dm": "Patrick Maloney",
+   "city": "Beaumont",
+   "phone": "409-838-1341",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "19": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -122,6 +317,162 @@
    "tier": "B",
    "status": "Verified"
   },
+  "23": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "benjaminrosenthal@standardmeat.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "benjaminrosenthal@standardmeat.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "benjaminrosenthal@standardmeat.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Standard Meat Company",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Ben Rosenthal (Co-Pres/CEO) & Ashli Rosenthal Blumenfeld (Co-Pres)",
+   "city": "Dallas",
+   "phone": "214-421-4747",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "25": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jimmy.lawhorn@bluebell.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jimmy.lawhorn@bluebell.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jimmy.lawhorn@bluebell.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Blue Bell Creameries",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Jimmy Lawhorn",
+   "city": "Brenham",
+   "phone": "(979) 836-7977",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Reclassified"
+  },
+  "30": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "bkent@kentoil.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "bkent@kentoil.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "bkent@kentoil.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Kent Companies",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Bill Kent",
+   "city": "Midland",
+   "phone": "432-570-4900",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "32": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "dwalls@austin-ind.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "dwalls@austin-ind.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "dwalls@austin-ind.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Austin Industries",
+   "ground": "Construction & Specialty Trades",
+   "dm": "David Walls",
+   "city": "Dallas",
+   "phone": "(214) 443-5500",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "33": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -152,6 +503,357 @@
    "city": "Dallas",
    "phone": "214-962-3000",
    "checked": "",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "34": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "weston.voss@spawglass.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "weston.voss@spawglass.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "weston.voss@spawglass.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "SpawGlass",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Weston Voss",
+   "city": "Selma",
+   "phone": "(210) 651-9000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "40": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "lbellows@wsbellows.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "lbellows@wsbellows.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "lbellows@wsbellows.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "W.S. Bellows Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Laura Bellows (Chair/President) & Jack Bellows (4th gen)",
+   "city": "Houston",
+   "phone": "713-680-2132",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "41": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "leo3@linbeck.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "leo3@linbeck.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "leo3@linbeck.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Linbeck Group",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Leo Linbeck III",
+   "city": "Houston",
+   "phone": "713-621-6000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "42": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mreed@eereed.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mreed@eereed.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mreed@eereed.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "E.E. Reed Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Reed family line (founder Gene Reed, 1977) — current principals to confirm at dial (Epstein rule)",
+   "city": "Sugar Land",
+   "phone": "(281) 933-4000",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "44": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "jkafka@chamberlinltd.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "jkafka@chamberlinltd.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jkafka@chamberlinltd.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Chamberlin Roofing & Waterproofing",
+   "ground": "Construction & Specialty Trades",
+   "dm": "John Kafka (founder, 1978)",
+   "city": "Houston",
+   "phone": "(877) 428-1000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "45": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "stanmarek@marekbros.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "stanmarek@marekbros.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "stanmarek@marekbros.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Marek Brothers Systems",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Stan Marek (CEO), Bruce & Paul Marek (EVPs)",
+   "city": "Houston",
+   "phone": "713-681-5561",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "49": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "cbradley@capitalexcavation.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "cbradley@capitalexcavation.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "cbradley@capitalexcavation.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Capital Excavation",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Chris [surname unpublished] — President",
+   "city": "Austin",
+   "phone": "(512) 440-1717",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "50": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "javila@tsbyrne.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "javila@tsbyrne.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "javila@tsbyrne.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Byrne Construction Services",
+   "ground": "Construction & Specialty Trades",
+   "dm": "John Avila Jr.",
+   "city": "Fort Worth",
+   "phone": "817-335-3394",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "51": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rfreeman@steelefreeman.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rfreeman@steelefreeman.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rfreeman@steelefreeman.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Steele & Freeman",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Reilly Freeman",
+   "city": "Fort Worth",
+   "phone": "(817) 232-4742",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -254,6 +956,84 @@
    "tier": "B",
    "status": "Unverified"
   },
+  "57": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "patrick.terry@pterrys.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "patrick.terry@pterrys.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "patrick.terry@pterrys.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "P. Terry’s Burger Stand",
+   "ground": "Multi-Site Retail",
+   "dm": "Patrick & Kathy Terry",
+   "city": "Austin",
+   "phone": "512-473-2217",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "61": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "kevin@txbstores.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "kevin@txbstores.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "kevin@txbstores.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Kwik Chek Food Stores",
+   "ground": "Multi-Site Retail",
+   "dm": "Kevin Smartt",
+   "city": "Sherman",
+   "phone": "903-893-8071",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "65": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -351,6 +1131,45 @@
    "phone": "830-895-1122",
    "checked": "",
    "tier": "B",
+   "status": "Verified"
+  },
+  "69": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "sanderson@halfpricebooks.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "sanderson@halfpricebooks.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "sanderson@halfpricebooks.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Half Price Books",
+   "ground": "Multi-Site Retail",
+   "dm": "Sharon Anderson Wright",
+   "city": "Dallas",
+   "phone": "214-379-8000",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "70": {
@@ -518,6 +1337,162 @@
    "tier": "B",
    "status": "Reclassified"
   },
+  "85": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "robert.duncan@transwestern.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "robert.duncan@transwestern.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "robert.duncan@transwestern.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Transwestern",
+   "ground": "Professional Services",
+   "dm": "Robert Duncan",
+   "city": "Houston",
+   "phone": "713-270-7700",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "86": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mmcvean@streamrealty.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mmcvean@streamrealty.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mmcvean@streamrealty.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Stream Realty Partners",
+   "ground": "Professional Services",
+   "dm": "Mike McVean & Lee Belland",
+   "city": "Dallas",
+   "phone": "(214) 267-0400",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "87": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "rossperotjr@hillwood.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "rossperotjr@hillwood.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rossperotjr@hillwood.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Hillwood",
+   "ground": "Professional Services",
+   "dm": "Ross Perot Jr.",
+   "city": "Fort Worth",
+   "phone": "817-224-6000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Reclassified"
+  },
+  "90": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mdardick@graniteprop.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mdardick@graniteprop.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mdardick@graniteprop.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Granite Properties",
+   "ground": "Professional Services",
+   "dm": "Michael Dardick (founding partner, now Exec Chairman; CEO Will Hendrickson since Jan 2024 — professional, 20-yr internal)",
+   "city": "Plano",
+   "phone": "(972) 731-2300",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Reclassified"
+  },
   "91": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -683,6 +1658,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "101": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "tony.lamantia@lnfdist.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "tony.lamantia@lnfdist.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "tony.lamantia@lnfdist.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "L&F Distributors",
+   "ground": "Distribution & Wholesale",
+   "dm": "LaMantia family — founder Joe LaMantia Jr. (bought the distributorship w/ partner Fred Farias, Dec 3, 1978); five children Val, Joe III, Tony, Greg & Steve; 3rd gen active (Nick, partner w/ Val in McAllen)",
+   "city": "McAllen",
+   "phone": "956-687-8531",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "103": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -714,6 +1728,84 @@
    "phone": "817-877-5700",
    "checked": "",
    "tier": "B",
+   "status": "Verified"
+  },
+  "104": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "timbolner@fiestaspices.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "timbolner@fiestaspices.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "timbolner@fiestaspices.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bolner’s Fiesta Products",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Bolner family — 3rd generation active (Chris Bolner VP Sales, in since 1985; 2nd-gen Tim & Mike Bolner; founder Clif Bolner d. Jan 2023 at 94)",
+   "city": "San Antonio",
+   "phone": "210-734-6363",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "109": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "mark.wieser@jelly.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "mark.wieser@jelly.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mark.wieser@jelly.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Fischer & Wieser Specialty Foods",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Mark Wieser (co-founder, Chairman) & Case Fischer (co-founder/CEO); Fischer & Wieser families in ops",
+   "city": "Fredericksburg",
+   "phone": "830-997-7194",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "111": {
@@ -782,6 +1874,201 @@
    "tier": "B",
    "status": "Verified"
   },
+  "113": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "michaelr@poly-america.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "michaelr@poly-america.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "michaelr@poly-america.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Poly-America",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Michael Ross",
+   "city": "Grand Prairie",
+   "phone": "972-337-3000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "114": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "sosterling@texasinjectionmolding.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "sosterling@texasinjectionmolding.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "sosterling@texasinjectionmolding.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Texas Injection Molding",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Scott Osterling",
+   "city": "Houston",
+   "phone": "713-869-3200",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "125": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "tom@classicchevrolet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "tom@classicchevrolet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "tom@classicchevrolet.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Classic Chevrolet",
+   "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "Grapevine",
+   "phone": "817-421-3600",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Downgraded"
+  },
+  "126": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "natashadb@bertogden.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "natashadb@bertogden.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "natashadb@bertogden.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bert Ogden Auto Group",
+   "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "Edinburg",
+   "phone": "956-687-6000",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Downgraded"
+  },
+  "130": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "ray.huffines@huffines.net",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "ray.huffines@huffines.net",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "ray.huffines@huffines.net",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Huffines Auto Dealerships",
+   "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "Lewisville",
+   "phone": "972-538-8000",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Downgraded"
+  },
   "133": {
    "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
@@ -814,6 +2101,123 @@
    "checked": "",
    "tier": "B",
    "status": "Unverified"
+  },
+  "136": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "cweekley@dwhomes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "cweekley@dwhomes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "cweekley@dwhomes.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "David Weekley Homes",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Chris Weekley",
+   "city": "Houston",
+   "phone": "(844) 777-3717",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "139": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "frank@sitterlehomes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "frank@sitterlehomes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "frank@sitterlehomes.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Sitterle Homes",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Frank J. Sitterle Jr.",
+   "city": "San Antonio",
+   "phone": "210-402-0505",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "140": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "wayne@monticellohomes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "wayne@monticellohomes.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "wayne@monticellohomes.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Monticello Homes",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Wayne Moravits",
+   "city": "San Antonio",
+   "phone": "210-267-8888",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
   },
   "144": {
    "source": "BD Tracker V3 line read 2026-12-16",

@@ -122,6 +122,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "12": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "johng@kw-oil.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "johng@kw-oil.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "johng@kw-oil.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Kelley Williamson Company",
+   "ground": "Petroleum / lubricants distribution · distribution",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "815-962-5091",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "18": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -511,6 +550,84 @@
    "tier": "A",
    "status": "Verified"
   },
+  "54": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "dano@vvsupremo.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "dano@vvsupremo.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "dano@vvsupremo.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "V&V Supremo Foods, Inc.",
+   "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "312-421-3441",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "55": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "andrewvanee@vaneefoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "andrewvanee@vaneefoods.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "andrewvanee@vaneefoods.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Vanee Foods Company",
+   "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Berkeley",
+   "phone": "708-449-5000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "59": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -808,6 +925,45 @@
    "tier": "B",
    "status": "Unverified"
   },
+  "75": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "s@formic.co",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "s@formic.co",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "s@formic.co",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Formic",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Saman Farid",
+   "city": "Bolingbrook",
+   "phone": "855-394-5464",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "76": {
    "source": "BD Tracker V3 line read 2026-12-14",
    "touches": [
@@ -873,6 +1029,45 @@
    "checked": "",
    "tier": "B",
    "status": "Unverified"
+  },
+  "78": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "roman@jetfreightservices.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "roman@jetfreightservices.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "roman@jetfreightservices.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Jet Freight Services",
+   "ground": "Transportation & Logistics",
+   "dm": "Andrey Kuzn",
+   "city": "Hodgkins",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
   },
   "79": {
    "source": "BD Tracker V3 line read 2026-12-14",
