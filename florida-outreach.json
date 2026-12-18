@@ -262,7 +262,7 @@
    "status": "Verified"
   },
   "7": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -273,6 +273,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@mdist.us",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@mdist.us",
      "by": "tracker"
     }
@@ -294,10 +300,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Martinez Distributors",
@@ -350,7 +356,7 @@
    "status": "Verified"
   },
   "9": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -361,6 +367,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "sales@riverdalefarms.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "sales@riverdalefarms.com",
      "by": "tracker"
     }
@@ -377,10 +389,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Riverdale Farms",
@@ -521,7 +533,7 @@
    "status": "Unverified"
   },
   "15": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -532,6 +544,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "media@sgws.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "media@sgws.com",
      "by": "tracker"
     }
@@ -548,10 +566,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Southern Glazer's Wine & Spirits",
@@ -564,7 +582,7 @@
    "status": "Verified"
   },
   "16": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -575,6 +593,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "Media@NationalBeverage.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "Media@NationalBeverage.com",
      "by": "tracker"
     }
@@ -591,10 +615,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "National Beverage (LaCroix)",
@@ -622,7 +646,7 @@
    "status": "Unverified"
   },
   "18": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -633,6 +657,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@watsco.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@watsco.com",
      "by": "tracker"
     }
@@ -654,10 +684,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Watsco",
@@ -713,7 +743,7 @@
    "status": "Verified"
   },
   "20": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -724,6 +754,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "parts@truckmax.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "parts@truckmax.com",
      "by": "tracker"
     }
@@ -740,10 +776,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "TruckMax",
@@ -977,7 +1013,7 @@
    "status": "Verified"
   },
   "28": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -988,6 +1024,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "sales@heico.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "sales@heico.com",
      "by": "tracker"
     }
@@ -1009,10 +1051,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "HEICO",
@@ -1025,7 +1067,7 @@
    "status": "Verified"
   },
   "29": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -1036,6 +1078,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "bneff@sintavia.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "bneff@sintavia.com",
      "by": "tracker"
     }
@@ -1052,10 +1100,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sintavia",
@@ -1199,7 +1247,7 @@
    "status": "Verified"
   },
   "35": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -1210,6 +1258,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "rgazitua@wtdc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "rgazitua@wtdc.com",
      "by": "tracker"
     }
@@ -1226,10 +1280,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "WTDC Logistics",
@@ -1426,7 +1480,7 @@
    "status": "Verified"
   },
   "42": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -1437,6 +1491,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@teampepin.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@teampepin.com",
      "by": "tracker"
     }
@@ -1453,10 +1513,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Pepin Distributing",
@@ -1658,7 +1718,7 @@
    "status": "Unverified"
   },
   "51": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -1669,6 +1729,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "tania.almond@HLIO.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "tania.almond@HLIO.com",
      "by": "tracker"
     }
@@ -1685,10 +1751,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Helios Technologies (Sun Hydraulics)",
@@ -1832,7 +1898,7 @@
    "status": "Unverified"
   },
   "57": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -1843,6 +1909,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "products@teakdecking.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "products@teakdecking.com",
      "by": "tracker"
     }
@@ -1859,10 +1931,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Teakdecking Systems",
@@ -2246,7 +2318,7 @@
    "status": "Unverified"
   },
   "72": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2257,6 +2329,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "sales@montereyboats.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "sales@montereyboats.com",
      "by": "tracker"
     }
@@ -2273,10 +2351,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Monterey Boats",
@@ -2336,7 +2414,7 @@
    "status": "Verified"
   },
   "74": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2347,6 +2425,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@ringpower.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@ringpower.com",
      "by": "tracker"
     }
@@ -2363,10 +2447,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Ring Power (CAT)",
@@ -2487,7 +2571,7 @@
    "status": "Unverified"
   },
   "79": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2498,6 +2582,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@reidtransportationgroup.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@reidtransportationgroup.com",
      "by": "tracker"
     }
@@ -2514,10 +2604,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Reid Transportation Group",
@@ -2664,7 +2754,7 @@
    "status": "Verified"
   },
   "84": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2677,14 +2767,20 @@
      "date": "2026-12-06",
      "address": "dispatch@sunshinegasoline.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "dispatch@sunshinegasoline.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sunshine Gasoline Distributors",
@@ -2712,7 +2808,7 @@
    "status": "Unverified"
   },
   "86": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2723,6 +2819,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "sales@miamibeef.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "sales@miamibeef.com",
      "by": "tracker"
     }
@@ -2739,10 +2841,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Miami Beef Company",
@@ -2884,7 +2986,7 @@
    "status": "Unverified"
   },
   "90": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2895,6 +2997,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@starbrite.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@starbrite.com",
      "by": "tracker"
     }
@@ -2911,10 +3019,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Ocean Bio-Chem (Star brite)",
@@ -2927,7 +3035,7 @@
    "status": "Unverified"
   },
   "91": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2938,6 +3046,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "customerservice@sheltairaviation.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "customerservice@sheltairaviation.com",
      "by": "tracker"
     }
@@ -2954,10 +3068,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sheltair Aviation",
@@ -3000,7 +3114,7 @@
    "status": "Verified"
   },
   "94": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3011,6 +3125,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "travislakam@rickcase.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "travislakam@rickcase.com",
      "by": "tracker"
     }
@@ -3027,10 +3147,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Rick Case Automotive Group",
@@ -3198,7 +3318,7 @@
    "status": "Unverified"
   },
   "99": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3209,6 +3329,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "carriers@lipmanfamilyfarms.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "carriers@lipmanfamilyfarms.com",
      "by": "tracker"
     }
@@ -3225,10 +3351,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Lipman Family Farms",
@@ -3467,7 +3593,7 @@
    "status": "Unverified"
   },
   "107": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3478,6 +3604,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "information@plasmatherm.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "information@plasmatherm.com",
      "by": "tracker"
     }
@@ -3494,10 +3626,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Plasma-Therm",
@@ -3510,7 +3642,7 @@
    "status": "Verified"
   },
   "108": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3521,6 +3653,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@superiorgroupofcompanies.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@superiorgroupofcompanies.com",
      "by": "tracker"
     }
@@ -3537,10 +3675,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Superior Group of Companies",
@@ -3828,7 +3966,7 @@
    "status": "Unverified"
   },
   "118": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3839,6 +3977,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@srperrott.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@srperrott.com",
      "by": "tracker"
     }
@@ -3855,10 +3999,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "S.R. Perrott",
@@ -3911,7 +4055,7 @@
    "status": "Unverified"
   },
   "120": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3924,14 +4068,20 @@
      "date": "2026-12-06",
      "address": "esales@mears.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "esales@mears.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Mears Transportation",
@@ -3944,7 +4094,7 @@
    "status": "Unverified"
   },
   "121": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3955,6 +4105,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "rhubler@rosenhotels.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "rhubler@rosenhotels.com",
      "by": "tracker"
     }
@@ -3971,10 +4127,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Rosen Hotels & Resorts",
@@ -3987,7 +4143,7 @@
    "status": "Verified"
   },
   "122": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -3998,6 +4154,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "general_accounting@wgresorts.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "general_accounting@wgresorts.com",
      "by": "tracker"
     }
@@ -4014,10 +4176,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Westgate Resorts",
@@ -4064,7 +4226,7 @@
    "status": "Unverified"
   },
   "124": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4075,6 +4237,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "press@sonnysbbq.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "press@sonnysbbq.com",
      "by": "tracker"
     }
@@ -4091,10 +4259,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sonny’s BBQ",
@@ -4140,7 +4308,7 @@
    "status": "Verified"
   },
   "126": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4151,6 +4319,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "customer.service@piper.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "customer.service@piper.com",
      "by": "tracker"
     }
@@ -4167,10 +4341,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Piper Aircraft",
@@ -4310,7 +4484,7 @@
    "status": "Unverified"
   },
   "132": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4321,6 +4495,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@vac-con.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@vac-con.com",
      "by": "tracker"
     }
@@ -4337,10 +4517,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Vac-Con",
@@ -4353,7 +4533,7 @@
    "status": "Unverified"
   },
   "133": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4364,6 +4544,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "lweaver@sallydarkrides.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "lweaver@sallydarkrides.com",
      "by": "tracker"
     }
@@ -4380,10 +4566,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sally Dark Rides",
@@ -4618,7 +4804,7 @@
    "status": "Unverified"
   },
   "142": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4631,14 +4817,20 @@
      "date": "2026-12-06",
      "address": "info@icihomes.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "info@icihomes.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "ICI Homes",
@@ -4651,7 +4843,7 @@
    "status": "Verified"
   },
   "143": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4662,6 +4854,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@trailerbridge.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "info@trailerbridge.com",
      "by": "tracker"
     }
@@ -4678,10 +4876,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Trailer Bridge",
@@ -4783,7 +4981,7 @@
    "status": "Unverified"
   },
   "147": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4796,15 +4994,21 @@
      "date": "2026-12-06",
      "address": "maxm@milamsmarkets.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "maxm@milamsmarkets.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Milam’s Markets",
@@ -4886,7 +5090,7 @@
    "status": "Unverified"
   },
   "151": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4899,15 +5103,21 @@
      "date": "2026-12-06",
      "address": "joe.costigan@ibcairways.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "joe.costigan@ibcairways.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "IBC Airways",
@@ -4935,7 +5145,7 @@
    "status": "Unverified"
   },
   "153": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4946,6 +5156,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "dino_riggio@kellytractor.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
      "address": "dino_riggio@kellytractor.com",
      "by": "tracker"
     }
@@ -4962,10 +5178,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Kelly Tractor Co.",
@@ -4978,7 +5194,7 @@
    "status": "Unverified"
   },
   "154": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -4991,14 +5207,20 @@
      "date": "2026-12-06",
      "address": "sales@hernon.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "sales@hernon.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Hernon Manufacturing, Inc.",
@@ -5011,7 +5233,7 @@
    "status": "Unverified"
   },
   "155": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -5024,15 +5246,21 @@
      "date": "2026-12-06",
      "address": "billvogel@shoremfgllc.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "billvogel@shoremfgllc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Shore Manufacturing, LLC",
@@ -5045,7 +5273,7 @@
    "status": "Unverified"
   },
   "156": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -5058,15 +5286,21 @@
      "date": "2026-12-06",
      "address": "raquel@mannysseafood.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "raquel@mannysseafood.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Manny’s Seafood",
@@ -5180,7 +5414,7 @@
    "status": "Unverified"
   },
   "160": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -5193,15 +5427,21 @@
      "date": "2026-12-06",
      "address": "ecerf@polypack.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "ecerf@polypack.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Polypack, Inc.",
@@ -5328,7 +5568,7 @@
    "status": "Unverified"
   },
   "164": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -5341,15 +5581,21 @@
      "date": "2026-12-06",
      "address": "eugene@raffieldfisheries.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "eugene@raffieldfisheries.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Raffield Fisheries, Inc.",
@@ -21487,7 +21733,7 @@
    "status": "Unverified"
   },
   "668": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -21500,14 +21746,20 @@
      "date": "2026-12-03",
      "address": "christian.beyerlein@everwellparts.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "christian.beyerlein@everwellparts.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Everwell Parts, Inc.",
@@ -21934,7 +22186,7 @@
    "status": "Unverified"
   },
   "681": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -21947,14 +22199,20 @@
      "date": "2026-12-03",
      "address": "shayan@anuva.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "shayan@anuva.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Anuva Manufacturing",
@@ -21967,7 +22225,7 @@
    "status": "Unverified"
   },
   "682": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -21980,14 +22238,20 @@
      "date": "2026-12-03",
      "address": "cboyd@antebellummfg.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "cboyd@antebellummfg.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Antebellum Manufacturing",
@@ -22117,7 +22381,7 @@
    "status": "Unverified"
   },
   "686": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -22130,14 +22394,20 @@
      "date": "2026-12-03",
      "address": "jrussell@espinc1.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "jrussell@espinc1.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "ESP, Inc.",
@@ -22228,7 +22498,7 @@
    "status": "Unverified"
   },
   "689": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -22241,14 +22511,20 @@
      "date": "2026-12-03",
      "address": "palessi@alessibakeries.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "palessi@alessibakeries.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Alessi Bakeries Food Market",
@@ -22378,7 +22654,7 @@
    "status": "Unverified"
   },
   "693": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -22391,14 +22667,20 @@
      "date": "2026-12-03",
      "address": "aaron@boarderie.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "aaron@boarderie.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Boarderie",
@@ -22717,7 +22999,7 @@
    "status": "Unverified"
   },
   "702": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -22730,14 +23012,20 @@
      "date": "2026-12-03",
      "address": "squinn@allpointretail.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "squinn@allpointretail.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "All Point Retail",
@@ -23077,7 +23365,7 @@
    "status": "Unverified"
   },
   "712": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -23090,14 +23378,20 @@
      "date": "2026-12-03",
      "address": "cboswell@gobfw.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "cboswell@gobfw.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "bfw Advertising",
@@ -23443,7 +23737,7 @@
    "status": "Unverified"
   },
   "722": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -23456,14 +23750,20 @@
      "date": "2026-12-03",
      "address": "richard@securityinflorida.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-18",
+     "address": "richard@securityinflorida.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "All Florida Security Services",
