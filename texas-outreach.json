@@ -2109,7 +2109,7 @@
    "status": "Verified"
   },
   "114": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-18",
    "touches": [
     {
      "n": 1,
@@ -2130,13 +2130,24 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-18",
+     "by": "tracker",
+     "note": "non-delivery"
+    },
+    {
+     "code": "suppressed",
+     "date": "2026-12-18",
+     "by": "tracker",
+     "note": "address on the hashed suppression list: Bounced (recipient domain not found in DNS, 18 Dec)"
+    }
+   ],
+   "terminal": {
+    "state": "suppressed",
+    "reason": "Bounced (recipient domain not found in DNS, 18 Dec)",
+    "date": "2026-12-18"
    },
    "company": "Texas Injection Molding",
    "ground": "Manufacturing & Industrial",
