@@ -140,6 +140,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "6": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "contact@delpapabud.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "contact@delpapabud.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "contact@delpapabud.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Del Papa Distributing",
+   "ground": "Distribution & Wholesale",
+   "dm": "Larry Del Papa",
+   "city": "Texas City",
+   "phone": "(888) 433-5727",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "7": {
    "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
@@ -214,6 +253,45 @@
    "dm": "Patrick Maloney",
    "city": "Beaumont",
    "phone": "409-838-1341",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "16": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "customerservice@texaspipe.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "customerservice@texaspipe.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "customerservice@texaspipe.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Texas Pipe & Supply",
+   "ground": "Distribution & Wholesale",
+   "dm": "Keith Rubenstein",
+   "city": "Houston",
+   "phone": "713-956-0100",
    "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
@@ -541,6 +619,84 @@
    "dm": "Weston Voss",
    "city": "Selma",
    "phone": "(210) 651-9000",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "37": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "joerisinfo@joeris.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "joerisinfo@joeris.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "joerisinfo@joeris.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Joeris General Contractors",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Gary Joeris",
+   "city": "San Antonio",
+   "phone": "(210) 494-1638",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "39": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "buildersinfo@tellepsen.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "buildersinfo@tellepsen.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "buildersinfo@tellepsen.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Tellepsen Builders",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Howard Tellepsen Jr.",
+   "city": "Houston",
+   "phone": "713-951-0111",
    "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
@@ -1204,6 +1360,45 @@
    "checked": "2026-11-25",
    "tier": "A",
    "status": "Reclassified"
+  },
+  "77": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "sales@improving.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "sales@improving.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "sales@improving.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Improving",
+   "ground": "Professional Services",
+   "dm": "Curtis Hite (CEO/Chairman, co-founder 2007) — but Trinity Hunt Partners holds MAJORITY interest since Jul 2018",
+   "city": "Dallas",
+   "phone": "214-273-9448",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
   },
   "80": {
    "source": "BD Tracker V3 line read 2026-12-14",

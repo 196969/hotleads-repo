@@ -56,6 +56,84 @@
    "tier": "A",
    "status": "Verified"
   },
+  "2": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "infobc@bergstrominc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "infobc@bergstrominc.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "infobc@bergstrominc.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bergstrom Inc.",
+   "ground": "Climate systems mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "3": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "customerservice@rockfordsystems.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "customerservice@rockfordsystems.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "customerservice@rockfordsystems.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Rockford Systems",
+   "ground": "Machine safety mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "4": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -87,6 +165,45 @@
    "phone": "",
    "checked": "2026-11-25",
    "tier": "B",
+   "status": "Verified"
+  },
+  "10": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@mortonbuildings.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@mortonbuildings.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@mortonbuildings.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Morton Buildings",
+   "ground": "Post-frame building mfg · Morton",
+   "dm": "",
+   "city": "Morton",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "11": {
@@ -359,6 +476,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "29": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@enerconpower.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@enerconpower.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@enerconpower.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Enercon Engineering",
+   "ground": "Power systems mfg · Peoria",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "32": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -627,6 +783,45 @@
    "phone": "",
    "checked": "2026-11-25",
    "tier": "B",
+   "status": "Verified"
+  },
+  "55": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@ingersoll.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@ingersoll.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@ingersoll.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Ingersoll Machine Tools",
+   "ground": "Machine tools mfg · Rockford",
+   "dm": "",
+   "city": "Rockford",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "56": {
@@ -1148,6 +1343,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "78": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "contactus@idealindustries.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "contactus@idealindustries.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "contactus@idealindustries.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Ideal Industries",
+   "ground": "Electrical tools/products mfg · Sycamore",
+   "dm": "",
+   "city": "Sycamore",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
+   "status": "Verified"
+  },
   "79": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -1615,6 +1849,45 @@
    "phone": "",
    "checked": "2026-11-25",
    "tier": "B",
+   "status": "Verified"
+  },
+  "99": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "custserv@pepsimidamerica.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "custserv@pepsimidamerica.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "custserv@pepsimidamerica.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Pepsi MidAmerica",
+   "ground": "Beverage bottling/dist · Marion",
+   "dm": "",
+   "city": "Marion",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "100": {
@@ -2705,6 +2978,45 @@
    "city": "Quincy",
    "phone": "",
    "checked": "",
+   "tier": "B",
+   "status": "Verified"
+  },
+  "157": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "contact@gullyicx.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "contact@gullyicx.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "contact@gullyicx.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Gully Transportation",
+   "ground": "Trucking · Quincy",
+   "dm": "",
+   "city": "Quincy",
+   "phone": "",
+   "checked": "2026-12-15",
    "tier": "B",
    "status": "Verified"
   },
@@ -4010,6 +4322,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "239": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@turano.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@turano.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@turano.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Turano Baking Company",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Joe Turano",
+   "city": "Berwyn",
+   "phone": "(708) 788-7222",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "240": {
    "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
@@ -4080,6 +4431,45 @@
    "phone": "(773) 205-3800",
    "checked": "2026-11-25",
    "tier": "A",
+   "status": "Verified"
+  },
+  "245": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@homeruninn.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@homeruninn.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@homeruninn.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Home Run Inn",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Dan Costello",
+   "city": "Woodridge",
+   "phone": "708-598-0700",
+   "checked": "2026-12-15",
+   "tier": "B",
    "status": "Verified"
   },
   "248": {
@@ -4191,6 +4581,45 @@
    "phone": "",
    "checked": "2026-12-15",
    "tier": "A",
+   "status": "Verified"
+  },
+  "255": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "contactus@shopcaputos.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "contactus@shopcaputos.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "contactus@shopcaputos.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Angelo Caputo’s Fresh Markets",
+   "ground": "Multi-Site Retail",
+   "dm": "Robertino Presta",
+   "city": "Addison",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
    "status": "Verified"
   },
   "256": {
@@ -4563,6 +4992,45 @@
    "phone": "",
    "checked": "2026-12-15",
    "tier": "B",
+   "status": "Verified"
+  },
+  "268": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@berglundco.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@berglundco.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@berglundco.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Berglund Construction",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Fred Berglund",
+   "city": "Chicago",
+   "phone": "(773) 374-1000",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "269": {
@@ -5244,6 +5712,45 @@
    "tier": "B",
    "status": "Reclassified"
   },
+  "297": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "customerservice@abt.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "customerservice@abt.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "customerservice@abt.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "ABT Electronics",
+   "ground": "Multi-Site Retail",
+   "dm": "",
+   "city": "Glenview",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "298": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -5860,6 +6367,45 @@
    "tier": "A",
    "status": "Verified"
   },
+  "334": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@aldridgegroup.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@aldridgegroup.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@aldridgegroup.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Aldridge Electric",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Alex Aldridge",
+   "city": "Libertyville",
+   "phone": "(847) 680-5200",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "336": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -6179,6 +6725,45 @@
    "phone": "(630) 420-4730",
    "checked": "2026-12-15",
    "tier": "A",
+   "status": "Verified"
+  },
+  "348": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "contact@workwithfocus.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "contact@workwithfocus.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "contact@workwithfocus.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Focus Development",
+   "ground": "Construction & Specialty Trades",
+   "dm": "Tim Anderson",
+   "city": "Northfield",
+   "phone": "",
+   "checked": "2026-12-15",
+   "tier": "B",
    "status": "Verified"
   },
   "350": {

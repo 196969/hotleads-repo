@@ -122,6 +122,45 @@
    "tier": "B",
    "status": "Verified"
   },
+  "11": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@bipetro.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@bipetro.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@bipetro.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Bi-Petro, Inc.",
+   "ground": "Petroleum distribution · distribution",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "217-753-1900",
+   "checked": "2026-12-15",
+   "tier": "A",
+   "status": "Verified"
+  },
   "12": {
    "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
@@ -382,6 +421,45 @@
    "city": "East Peoria",
    "phone": "309-698-3333",
    "checked": "",
+   "tier": "A",
+   "status": "Verified"
+  },
+  "39": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "info@standardsheet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "info@standardsheet.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "info@standardsheet.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "Standard Sheet Metal Works, Inc.",
+   "ground": "Sheet metal / HVAC fabrication · manufacturing",
+   "dm": "",
+   "city": "Peoria",
+   "phone": "309-676-3711",
+   "checked": "2026-12-15",
    "tier": "A",
    "status": "Verified"
   },
@@ -824,6 +902,45 @@
    "phone": "312-521-8000",
    "checked": "",
    "tier": "B",
+   "status": "Verified"
+  },
+  "66": {
+   "source": "BD Tracker V3 line read 2026-12-17",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": "orders@lapreferida.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": "orders@lapreferida.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "orders@lapreferida.com",
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-24",
+   "nextTouch": {
+    "n": 4,
+    "label": "A short, direct ask",
+    "channel": "email"
+   },
+   "company": "La Preferida, Inc.",
+   "ground": "Food & Beverage Processing",
+   "dm": "",
+   "city": "Chicago",
+   "phone": "773-254-7200",
+   "checked": "2026-12-15",
+   "tier": "A",
    "status": "Verified"
   },
   "68": {
