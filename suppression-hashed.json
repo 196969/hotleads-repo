@@ -212,6 +212,12 @@
    "sha256": "e660c25ad1911ee1c847008986e66de5d91427e6c0414681a3a4fb4cad4f960c",
    "reason": "Bounced (recipient domain not found in DNS, 18 Dec)",
    "added": "2026-12-18"
+  },
+  {
+   "scope": "address",
+   "sha256": "0fc5bac1cff99f520209b4b614498d541dbd31c051e53a3f4feb1b831e36c98c",
+   "reason": "Bounced (undeliverable notice held in quarantine, 18 Dec)",
+   "added": "2026-12-18"
   }
  ]
 }
