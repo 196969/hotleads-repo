@@ -19510,7 +19510,7 @@
    "status": "Unverified"
   },
   "630": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19523,15 +19523,32 @@
      "date": "2026-12-06",
      "address": "tim@uballanywhere.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "tim@uballanywhere.com",
+     "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "next": "2026-12-07",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "non-delivery"
+    },
+    {
+     "code": "suppressed",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "address on the hashed suppression list: Bounced (refused by Google, sending-domain reputation, 17 Dec)"
+    }
+   ],
+   "terminal": {
+    "state": "suppressed",
+    "reason": "Bounced (refused by Google, sending-domain reputation, 17 Dec)",
+    "date": "2026-12-17"
    },
    "company": "UBALL",
    "ground": "Multi-Site Retail, Field Operations & Large Events",
@@ -19576,7 +19593,7 @@
    "status": "Unverified"
   },
   "632": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19589,15 +19606,32 @@
      "date": "2026-12-06",
      "address": "russell.black@ustci.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "russell.black@ustci.com",
+     "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "next": "2026-12-07",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "non-delivery"
+    },
+    {
+     "code": "suppressed",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "address on the hashed suppression list: Bounced (refused by Google, sending-domain reputation, 17 Dec)"
+    }
+   ],
+   "terminal": {
+    "state": "suppressed",
+    "reason": "Bounced (refused by Google, sending-domain reputation, 17 Dec)",
+    "date": "2026-12-17"
    },
    "company": "US Telecommunications, Inc. (USTCi)",
    "ground": "Sales Organizations",
@@ -19642,7 +19676,7 @@
    "status": "Unverified"
   },
   "634": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19655,14 +19689,20 @@
      "date": "2026-12-06",
      "address": "dgarcia@wrklab.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "dgarcia@wrklab.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Wrk Lab Inc",
@@ -19708,7 +19748,7 @@
    "status": "Unverified"
   },
   "636": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19721,14 +19761,20 @@
      "date": "2026-12-06",
      "address": "jparraga@zgrowth.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jparraga@zgrowth.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "ZGrowth Partners, LLC",
@@ -19807,7 +19853,7 @@
    "status": "Unverified"
   },
   "639": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19820,15 +19866,32 @@
      "date": "2026-12-06",
      "address": "jeremy@jeremiahsice.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jeremy@jeremiahsice.com",
+     "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "next": "2026-12-07",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "non-delivery"
+    },
+    {
+     "code": "suppressed",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "address on the hashed suppression list: Bounced (refused by Google, sending-domain reputation, 17 Dec)"
+    }
+   ],
+   "terminal": {
+    "state": "suppressed",
+    "reason": "Bounced (refused by Google, sending-domain reputation, 17 Dec)",
+    "date": "2026-12-17"
    },
    "company": "Jeremiah's Italian Ice",
    "ground": "Food & Beverage Processing",
@@ -19906,7 +19969,7 @@
    "status": "Unverified"
   },
   "642": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19919,14 +19982,20 @@
      "date": "2026-12-06",
      "address": "gfernandez@linkconstructiongroup.net",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "gfernandez@linkconstructiongroup.net",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Link Construction Group",
@@ -19972,7 +20041,7 @@
    "status": "Unverified"
   },
   "644": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -19985,14 +20054,20 @@
      "date": "2026-12-06",
      "address": "mortega@ortegacc.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "mortega@ortegacc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Ortega Construction Company",
@@ -20071,7 +20146,7 @@
    "status": "Unverified"
   },
   "647": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20084,14 +20159,20 @@
      "date": "2026-12-06",
      "address": "jimr@hgrconstruction.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jimr@hgrconstruction.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "HGR Construction, Inc.",
@@ -20203,7 +20284,7 @@
    "status": "Unverified"
   },
   "651": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20216,14 +20297,20 @@
      "date": "2026-12-06",
      "address": "aruth@sacaseyconstruction.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "aruth@sacaseyconstruction.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "S.A. Casey Construction",
@@ -20236,7 +20323,7 @@
    "status": "Unverified"
   },
   "652": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20249,14 +20336,20 @@
      "date": "2026-12-06",
      "address": "rboueri@southeastgc.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "rboueri@southeastgc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Southeast General Construction",
@@ -20308,7 +20401,7 @@
    "status": "Unverified"
   },
   "654": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20321,14 +20414,20 @@
      "date": "2026-12-06",
      "address": "per.folkesson@horizonautologistics.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "per.folkesson@horizonautologistics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Horizon Auto Logistics",
@@ -20494,7 +20593,7 @@
    "status": "Unverified"
   },
   "660": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20507,14 +20606,20 @@
      "date": "2026-12-06",
      "address": "jdelaroche@goglt.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jdelaroche@goglt.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "GLT Logistics",
@@ -20632,7 +20737,7 @@
    "status": "Unverified"
   },
   "664": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20645,14 +20750,20 @@
      "date": "2026-12-06",
      "address": "jerry@qmlogistics.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jerry@qmlogistics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Quartermaster Logistics",
@@ -20737,7 +20848,7 @@
    "status": "Unverified"
   },
   "667": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20750,14 +20861,20 @@
      "date": "2026-12-06",
      "address": "m.scalora@robertssupply.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "m.scalora@robertssupply.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Roberts Supply",
@@ -20842,7 +20959,7 @@
    "status": "Unverified"
   },
   "670": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-17",
    "touches": [
     {
      "n": 1,
@@ -20855,14 +20972,20 @@
      "date": "2026-12-06",
      "address": "jeffw@sdcd.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-17",
+     "address": "jeffw@sdcd.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Super D",

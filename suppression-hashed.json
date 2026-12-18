@@ -188,6 +188,24 @@
    "sha256": "84098018934bb6d0a3a6029299853020d6d70c681c159b2f859802b2046a96c2",
    "reason": "Bounced (non-delivery, 17 Dec)",
    "added": "2026-12-17"
+  },
+  {
+   "scope": "address",
+   "sha256": "79c51ed0eda187bd45e473511988381ac08330954774590cd3b08be07def82a7",
+   "reason": "Bounced (refused by Google, sending-domain reputation, 17 Dec)",
+   "added": "2026-12-17"
+  },
+  {
+   "scope": "address",
+   "sha256": "99e7e9f015ec970f60f654f0f6293e86974a32e5aa39f9f4b345ea27d56aa0cf",
+   "reason": "Bounced (refused by Google, sending-domain reputation, 17 Dec)",
+   "added": "2026-12-17"
+  },
+  {
+   "scope": "address",
+   "sha256": "e7c1533fed5e55df5db2ee0f652836eaea479220a38d0ac5ddec4260db3d9f6f",
+   "reason": "Bounced (refused by Google, sending-domain reputation, 17 Dec)",
+   "added": "2026-12-17"
   }
  ]
 }
