@@ -12,7 +12,7 @@ The Chair's brief of 19 December 2026 took every line that explains how HOT Lead
 
 ## Text moved off every market page
 
-Each market page carries its own version of these blocks in its source (classes `operating-instruction`, `access-class`, `practice-basis`, the `.meta` line in the header, and the summaries after the table). Florida, as recorded:
+These blocks were cut from the pages on 19 December 2026 and are kept word for word, page by page, in METHODS-TEXT.md (classes `operating-instruction`, `access-class`, `practice-basis`, the `.meta` line in the header, and the summaries after the table). Florida, as recorded:
 
 - **Header census line:** Florida — working list · 718 rows · Verified 83 · Downgraded 1 · Reclassified 0 · Unverified 634 · Tier A 451 · B 267 · C 0 · measured 2026-11-22
 - The phone opens; email follows a connected call.
