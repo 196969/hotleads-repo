@@ -474,7 +474,8 @@ try{
     "#tb tr.hl-face-hide{display:none!important}.hl-raw{display:none!important}td.flags{min-width:240px;max-width:360px}",
     ".hl-k{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 14px}.hl-k div{background:#161c2e;border:1px solid #2c3049;border-radius:8px;padding:10px 14px;min-width:140px}.hl-k b{display:block;font-size:22px;color:#fff}.hl-k span{font-size:12px;color:#9397ab}",
     ".hl-pane ol li,.hl-pane ul li{margin:4px 0;color:#d6d8e2}",
-    "@media (max-width:760px){#hlFace{grid-template-columns:1fr}#hlRef{justify-self:start}#hlTabs button{padding:8px 10px}td.flags{min-width:0}}"
+    ".hl-pane a[href^=\"tel:\"]{white-space:nowrap}",
+    "@media (max-width:760px){.hl-pane td:nth-child(5),.hl-pane th:nth-child(5){display:none}#hlFace{grid-template-columns:1fr}#hlRef{justify-self:start}#hlTabs button{padding:8px 10px}td.flags{min-width:0}}"
   ].join('');
   document.head.appendChild(css);
 
@@ -602,6 +603,8 @@ try{
   var tabs = el('div', { id: 'hlTabs', role: 'tablist' }); face.appendChild(tabs);
   if (h1 && h1.nextSibling) header.insertBefore(face, h1.nextSibling); else header.appendChild(face);
   if (bar) header.appendChild(bar);
+  /* the two "This week" buttons opened a mailto link, which does nothing in a browser that uses Outlook on the web: removed; Today and Follow-ups carry the same lists, and Follow-ups copies the week for pasting into Outlook */
+  if (bar) [].forEach.call(bar.querySelectorAll('button'), function (b) { if (/^This week \u2192 (email me|my inbox)$/.test(txt(b))) b.style.display = 'none'; });
   /* saved views: a name for a set of filters on this market, kept in this browser (and in Tools backups) */
   if (bar && !bar.querySelector('#hlViews')) {
     var VK = 'dr-views-' + page; var vsel = el('select', { id: 'hlViews', 'aria-label': 'Saved views' }); var vsave = el('button', { type: 'button', 'class': 'hl-cp', text: 'Save view', style: 'margin:0' });
@@ -650,7 +653,10 @@ try{
       var T = today(), wk = addD(T, 7), wa = addD(T, -7), od = [], dt = [], soon = [], done = [];
       var st = store();
       rows.forEach(function (r) { var d = merged(co(r)); var nx = nextLine(r); var due = d.next || nx.due; if (!nx.stopped && due) { if (due < T) od.push([due, r, nx]); else if (due === T) dt.push([due, r, nx]); else if (due <= wk) soon.push([due, r, nx]); } var at = (st[co(r)] || {}).at || ''; var last = d.last || ''; if ((at && at.slice(0, 10) >= wa) || (last && last >= wa)) done.push([at.slice(0, 10) || last, r, { label: d.stage || 'Touched' }]); });
-      p.appendChild(el('h2', { text: 'Follow-ups' })); p.appendChild(el('div', { 'class': 'hl-k' }, [[od.length, 'Overdue'], [dt.length, 'Due today'], [soon.length, 'Due this week'], [done.length, 'Done this week']].map(function (x) { return el('div', {}, [el('b', { text: String(x[0]) }), el('span', { text: x[1] })]); })));
+      p.appendChild(el('h2', { text: 'Follow-ups' }));
+      var cw = el('button', { type: 'button', 'class': 'hl-cp', text: 'Copy this week\u2019s list', title: 'Puts the overdue, due-today and due-this-week rows on the clipboard, to paste into a note or an email to yourself in Outlook' });
+      cw.onclick = function () { var L = []; [['OVERDUE', od], ['DUE TODAY', dt], ['DUE THIS WEEK', soon]].forEach(function (g) { if (!g[1].length) return; L.push(g[0]); g[1].forEach(function (x) { L.push(x[0] + '  ' + co(x[1]) + ' \u2014 ' + dmName(x[1]) + ' \u2014 ' + (phone(x[1]) || 'no phone') + ' \u2014 ' + x[2].label); }); L.push(''); }); toClip(L.join('\n') || 'Nothing due this week.').then(function () { flash(cw, 'Copied \u2713'); }); };
+      p.appendChild(cw); p.appendChild(el('div', { 'class': 'hl-k' }, [[od.length, 'Overdue'], [dt.length, 'Due today'], [soon.length, 'Due this week'], [done.length, 'Done this week']].map(function (x) { return el('div', {}, [el('b', { text: String(x[0]) }), el('span', { text: x[1] })]); })));
       [['Overdue', od], ['Due today', dt], ['Due this week', soon], ['Done this week', done]].forEach(function (g) { if (!g[1].length) return; g[1].sort(function (a, b) { return a[0] < b[0] ? -1 : 1; }); p.appendChild(el('h3', { text: g[0] + ' (' + g[1].length + ')', style: 'font-size:15px;margin:16px 0 6px' })); p.appendChild(tbl(['Date', 'Company', 'Phone', 'Step'], g[1].slice(0, 200).map(function (x) { return [x[0], rowLink(x[1]), tel(x[1]), x[2].label]; }))); });
     },
     results: function (p) {

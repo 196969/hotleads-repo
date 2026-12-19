@@ -6,7 +6,7 @@ const base = process.argv[2] || 'http://localhost:8624/';
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
 const markets0 = [...new Set(fs.readdirSync(__dirname).filter(f => /-expansion\.html$/.test(f)).map(f => f.replace(/-expansion\.html$/, '')))].sort();
 const markets = ONLY ? markets0.filter(m => ONLY.includes(m)) : markets0;
-const METHOD = [/Registry access class/i, /Access class \(step zero/i, /Practice reads from a dated/i, /Suppression list: read/i, /Operator panel/i, /Retirements recorded/i, /Filter self-census/i, /measured 20\d\d-/i, /Item 371/i, /Stated alternative/i, /Do not read dialable/i, /Hashed list \(stops/i, /saved in this browser only/i, /VERIFICATION PASS/i, /Pre-Check & Verification/i, /working list · \d+ rows/i, /The day’s queue/i];
+const METHOD = [/Registry access class/i, /Access class \(step zero/i, /Practice reads from a dated/i, /Suppression list: read/i, /Operator panel/i, /Retirements recorded/i, /Filter self-census/i, /measured 20\d\d-/i, /Item 371/i, /Stated alternative/i, /Do not read dialable/i, /This week → email me/i, /This week → my inbox/i, /Hashed list \(stops/i, /saved in this browser only/i, /VERIFICATION PASS/i, /Pre-Check & Verification/i, /working list · \d+ rows/i, /The day’s queue/i];
 function staticRows(f) { const t = fs.readFileSync(path.join(__dirname, f), 'utf8'); const i = t.indexOf('<tbody id="tb">'); return (t.slice(i, t.indexOf('</tbody>', i)).match(/<tr[\s>][\s\S]*?<\/tr>/g) || []).filter(x => !/colspan/.test(x)).length; }
 (async () => {
   const br = await chromium.launch(); let bad = 0; const lines = [];
