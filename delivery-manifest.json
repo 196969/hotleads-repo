@@ -1,10 +1,10 @@
 {
- "item": "Item 639 tools",
+ "item": "Item 639 withdrawn",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "69e9cb9",
+ "base": "222c6fe",
  "date": "2026-12-19",
- "purpose": "HOT Leads behind the firm's sign-in (Chair, 19 Dec 2026): the sign-in stand-in (hl-gate.js), the vault rules, the publisher and the public-site builder, and the private repository's Vault workflow (runs only in 196969/hotleads-private). No page changes yet.",
+ "purpose": "The Chair kept HOT Leads public and asked for the unused move to be removed: the Vault workflow, the sign-in stand-in and the three move programs are deleted. No page changes.",
  "files": [
   ".github/workflows/vault.yml",
   "delivery-manifest.json",
