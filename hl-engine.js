@@ -435,3 +435,271 @@ try{
 try{(function(){/* Item 613: shared stages. Loads hl-sync.js, which stays silent until a member of the firm signs in. */if(!document.querySelector('#tb')||document.getElementById('hlSyncJs'))return;var s=document.createElement('script');s.id='hlSyncJs';s.src='hl-sync.js?v=20261215j';s.defer=true;document.head.appendChild(s);})();
 }catch(__e){try{console.error("HOT Leads engine, section cloud:",__e)}catch(_){}}
 /*@@ end cloud @@*/
+/*@@ section dr-face @@*/
+try{
+/* 19 Dec 2026 (Chair's brief, market page rebuild): the face of every market page. One section, shared by all 26 markets
+   and their expansion pages. It changes what the page shows, never what it holds: the rows, the notes as stored, the
+   suppression and hashed-list checks, the tracker lines and every other section keep running exactly as before. Method,
+   build and audit text is taken off the screen (it stays in the page source and in METHODS.md); the page opens on a clean
+   header with three plain numbers, a Refresh control and working tabs. Notes show a short summary with See more; the full
+   note is laid out in a fixed order (role and company, why they matter, source and date, contact status, next step) with
+   repeated sentences dropped and every fact kept. Nothing here sends anything. */
+(function () {
+  var tb = document.getElementById('tb'); if (!tb || document.getElementById('hlFace')) return;
+  var page = (location.pathname.split('/').pop() || '').replace('.html', '') || 'florida';
+  var BASE = page.replace(/-expansion$/, ''); var KEY = 'dr-pipe-' + page; var SS = 'hl-face-' + page;
+  var table = tb.closest('table'); var header = document.querySelector('header');
+  function el(t, a, kids) { var e = document.createElement(t); if (a) for (var k in a) { if (k === 'style') e.style.cssText = a[k]; else if (k === 'text') e.textContent = a[k]; else if (k === 'html') e.innerHTML = a[k]; else if (k.slice(0, 2) === 'on') e[k] = a[k]; else e.setAttribute(k, a[k]); } (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); }); return e; }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function addD(d, n) { var x = new Date(d + 'T12:00:00Z'); if (isNaN(x)) return ''; x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  function txt(n) { return n ? n.textContent.replace(/\s+/g, ' ').trim() : ''; }
+  function words(s, n) { var w = String(s || '').split(/\s+/).filter(Boolean); return w.length > n ? w.slice(0, n).join(' ').replace(/[,;:\u2014-]+$/, '') + '\u2026' : w.join(' '); }
+
+  /* ---------- 1. style: one small step up in size, one grid, the house look ---------- */
+  var css = el('style', { id: 'hlFaceCss' });
+  css.textContent = [
+    "body{font-size:15px;font-family:Poppins,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}",
+    "header{padding:12px 20px 0!important}header h1{font-size:21px!important;margin:0!important}",
+    "header .meta,body>p.operating-instruction,body>p.access-class,body>p.practice-basis,#dr-suppression,#dr370q,#dr-retirements,#dr-instruments,body>.hl-face-hide{display:none!important}",
+    "th{font-size:12px!important;padding:10px 10px!important}td{padding:10px 10px!important;font-size:14px}.sub{font-size:12px!important}header .bar input,header .bar select{font-size:14px!important}.dr-st,.dr-dt{font-size:12px!important}#tb a[href^=\"tel:\"]{white-space:nowrap}select.hl-cp{padding:3px 4px}",
+    "#hlFace{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 16px;margin:6px 0 0}",
+    "#hlStrip{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:#c3c6d4}#hlStrip b{font-size:18px;color:#fff;margin-right:5px}",
+    "#hlRef{display:flex;gap:10px;align-items:center;justify-self:end}#hlRef button{background:#18599A;border:1px solid #2f6fb3;color:#fff;border-radius:6px;padding:6px 14px;font:600 13px/1 inherit;cursor:pointer}#hlUpd{font-size:12px;color:#9397ab}",
+    "#hlTabs{grid-column:1/-1;display:flex;gap:2px;margin-top:6px;border-bottom:1px solid #2c3049;flex-wrap:wrap}#hlTabs button{background:none;border:0;border-bottom:3px solid transparent;color:#c3c6d4;padding:8px 14px;font:600 14px/1 inherit;cursor:pointer}#hlTabs button[aria-selected=true]{color:#fff;border-bottom-color:#e0304a}",
+    "header .bar{margin:10px 0 10px!important}#hl-program-bar{margin:0 0 8px!important}",
+    ".hl-pane{padding:16px 20px;max-width:1200px}.hl-pane h2{font-size:18px;margin:0 0 4px}.hl-pane p{color:#c3c6d4;margin:4px 0 12px}.hl-pane table{width:100%;border-collapse:collapse}.hl-pane td,.hl-pane th{border-bottom:1px solid #1c2338;text-align:left;vertical-align:top}",
+    ".hl-sum{line-height:1.45}.hl-more{background:none;border:0;color:#6fb4ff;cursor:pointer;padding:2px 0;font:600 12px inherit}.hl-full{margin-top:6px;border-left:2px solid #2c3049;padding-left:9px;font-size:13px;line-height:1.5}.hl-full dt{color:#9397ab;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:6px}.hl-full dd{margin:2px 0 0}",
+    ".hl-tag{display:inline-block;font-size:11px;color:#9397ab;border:1px solid #2c3049;border-radius:999px;padding:0 7px;margin:3px 4px 0 0;white-space:nowrap}",
+    ".hl-cp{background:transparent;border:1px solid #2c3049;color:#c3c6d4;border-radius:6px;padding:3px 8px;font:12px inherit;cursor:pointer;margin:4px 4px 0 0}.hl-cp:hover{border-color:#6fb4ff;color:#fff}",
+    "#tb tr.hl-face-hide{display:none!important}.hl-raw{display:none!important}td.flags{min-width:240px;max-width:360px}",
+    ".hl-k{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 14px}.hl-k div{background:#161c2e;border:1px solid #2c3049;border-radius:8px;padding:10px 14px;min-width:140px}.hl-k b{display:block;font-size:22px;color:#fff}.hl-k span{font-size:12px;color:#9397ab}",
+    ".hl-pane ol li,.hl-pane ul li{margin:4px 0;color:#d6d8e2}",
+    "@media (max-width:760px){#hlFace{grid-template-columns:1fr}#hlRef{justify-self:start}#hlTabs button{padding:8px 10px}td.flags{min-width:0}}"
+  ].join('');
+  document.head.appendChild(css);
+
+  /* ---------- 2. method and audit text off the screen (kept in the source) ---------- */
+  var bar0 = document.querySelector('.bar'); if (bar0 && header && bar0.parentNode !== header) header.appendChild(bar0);
+  function sweepOff() {
+    [].forEach.call(document.body.children, function (c) {
+      if (c === header || c === table || c.id === 'hlPanes' || /^(SCRIPT|STYLE|LINK)$/.test(c.tagName)) return;
+      if (c.classList.contains('dr-sheet') || c.id === 'hlCloud' || /apollo/i.test(c.id || '') || getComputedStyle(c).position === 'fixed') return;
+      if (c.querySelector && c.querySelector('#tb')) return;
+      c.classList.add('hl-face-hide');
+    });
+  }
+  sweepOff(); new MutationObserver(sweepOff).observe(document.body, { childList: true });
+  var pth = [].filter.call(table.querySelectorAll('th'), function (t) { return /^Practice$/.test(txt(t)); })[0]; if (pth) pth.removeAttribute('title');
+
+  /* ---------- 3. columns ---------- */
+  var H = {}; [].forEach.call((table.querySelector('thead tr') || {}).children || [], function (c, i) { H[txt(c)] = i; });
+  function cell(tr, n) { return H.hasOwnProperty(n) ? tr.children[H[n]] : null; }
+  var rows = [].slice.call(tb.querySelectorAll('tr')).filter(function (tr) { if (tr.querySelector('td[colspan]')) { tr.classList.add('hl-face-hide'); tr.style.display = 'none'; return false; } return true; });
+  function co(tr) { var s = (cell(tr, 'Company') || tr.children[1] || {}).querySelector ? (cell(tr, 'Company') || tr.children[1]).querySelector('strong') : null; return txt(s); }
+  function ground(tr) { var c = cell(tr, 'Company'); return txt(c && c.querySelector('.sub')); }
+  function dmName(tr) { var c = cell(tr, 'Decision maker'); if (!c) return ''; var s = c.querySelector('strong'); if (s) return txt(s); var t = [].filter.call(c.childNodes, function (n) { return n.nodeType === 3; }).map(function (n) { return n.textContent; }).join(' ').replace(/\s+/g, ' ').trim(); return /^[\u2014-]?$/.test(t) ? '' : t.split(/,\s*/)[0]; }
+  function dmTitle(tr) { var c = cell(tr, 'Decision maker'); if (!c) return ''; var own = [].filter.call(c.childNodes, function (n) { return n.nodeType === 3; }).map(function (n) { return n.textContent; }).join(' ').replace(/\s+/g, ' ').trim(); var t = c.querySelector('strong') ? txt(c.querySelector('.sub')) : own.split(/,\s*/).slice(1).join(', '); return /^[\u2014-]?$/.test(t) ? '' : t; }
+  function emailOf(tr) { var e = cell(tr, 'Email'); var m = e ? (e.textContent.match(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/) || [])[0] : ''; return m || ''; }
+  function phone(tr) { var a = tr.querySelector('a[href^="tel:"]'); return a ? txt(a) : ''; }
+  function tier(tr) { return txt(tr.querySelector('.tier')) || 'C'; }
+  function status(tr) { return txt(tr.querySelector('.v')); }
+  function practiceFull(tr) { var c = cell(tr, 'Practice'); return c ? (c.dataset.hlp ? c.title : txt(c)) : ''; }
+  function practice(tr) { var p = practiceFull(tr); return (p.split(/\s+\u2014\s+/)[0] || '').trim(); }
+  function rowKey(tr) { return txt(tr.children[0]); }
+  function store() { try { var v = JSON.parse(localStorage.getItem(KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } }
+
+  /* the outreach ledger, read the way the pipeline section reads it: the later touch wins; a stop parks the row */
+  var STOP = ['Reached', 'Meeting', 'Proposal', 'Won', 'Client', 'Lost', 'Parked'];
+  var CAD = [[0, 'First approach', 'email'], [7, 'A second angle', 'email'], [14, 'The one-page proof', 'email'], [21, 'A short, direct ask', 'email'], [28, 'The call, from the published number', 'call'], [35, 'Close the loop', 'email']];
+  var LED = {};
+  function merged(name) { var d = store()[name] || {}, L = LED[name], r = {}, k; for (k in d) r[k] = d[k]; if (!L) return r; var dseq = (r.seq && r.seq < 99) ? r.seq : 0; if (L.first && (!r.first || L.first < r.first)) r.first = L.first; if ((L.seq || 0) > dseq) { r.seq = L.seq; r.last = L.last; } if (L.stop && STOP.indexOf(r.stage) < 0) { r.stage = 'Parked'; r.why = L.stop; } else if (L.stage && (!r.stage || r.stage === 'New' || r.stage === 'Attempted')) r.stage = L.stage; else if (r.seq && (!r.stage || r.stage === 'New')) r.stage = 'Attempted'; return r; }
+  function plan(d) { if (STOP.indexOf(d.stage) > -1) return { stopped: d.stage }; var f = d.first || d.touched || ''; if (!f) return null; var n = d.seq && d.seq < 99 ? d.seq : 1; if (n >= CAD.length) return { complete: true }; var c = CAD[n]; return { n: n + 1, label: c[1], ch: c[2], due: addD(f, c[0]) }; }
+  function nextLine(tr) { var d = merged(co(tr)); if (d.next) return { due: d.next, label: 'Next step set by you', ch: '' }; var p = plan(d); if (!p) return { label: 'First touch: call the published number', ch: 'call', due: '' }; if (p.stopped) return { label: 'Sequence stopped \u2014 ' + p.stopped, stopped: true }; if (p.complete) return { label: 'Six touches complete', stopped: true }; return { label: 'Touch ' + p.n + ': ' + p.label, ch: p.ch, due: p.due }; }
+
+  /* ---------- 4. notes: summary on the row, the full note in a fixed order on See more ---------- */
+  var SIG = /family|owned|founded|founder|generation|largest|revenue|employ|acquir|exit|\bsale\b|sponsor|private equity|portfolio|vacan|hiring|succession|tier reason|ownership|size|headquarter|subsidiar|parent|award|growth|expan/i;
+  var CON = /phone|address|e-?mail|@|\(\d{3}\)|\btel\b|unsourced|not actionable|contact/i;
+  var SRC = /\bsrc\b|source|\bread\b|re-read|readers?\b|registry|sunbiz|trading|checked|verified|confirmed/i;
+  var NXT = /required before|next step|follow-?up due|book|ask for|call back|meeting/i;
+  function clean(s) { return s.replace(/^Item\s+\d+[A-Za-z]?(?:\s+(?:Part|Step)\s+[\w.]+)?\s*(?:\([\d-]+\))?[,:]?\s*(?:Route\s+\d+[:,]?\s*)?/i, '').replace(/\btrading_check:\s*site;\s*/i, 'Trading checked on the site; ').replace(/\s+/g, ' ').trim(); }
+  function split(s) { return s.replace(/([.])\s+(?=[A-Z(\u201c"])/g, '$1\u0001').split('\u0001').map(clean).filter(function (x) { return x.length > 2; }); }
+  function dedupe(list) { var seen = {}, out = []; list.forEach(function (s) { var k = s.toLowerCase().replace(/[^a-z0-9@]+/g, ''); if (!k || seen[k]) return; seen[k] = 1; out.push(s); }); return out.filter(function (s, i) { var k = s.toLowerCase().replace(/[^a-z0-9@]+/g, ''); return !out.some(function (o, j) { return j !== i && o.length > s.length + 8 && o.toLowerCase().replace(/[^a-z0-9@]+/g, '').indexOf(k) > -1; }); }); }
+  function shape(tr, td) {
+    var raw = td.cloneNode(true); var trk = []; [].forEach.call(raw.querySelectorAll('.dr-tracker'), function (s) { trk = trk.concat(split(txt(s))); s.parentNode.removeChild(s); }); var lr = [].map.call(raw.querySelectorAll('[data-last-read]'), function (s) { var d = s.getAttribute('data-last-read'); s.parentNode.removeChild(s); return d ? 'Last dated read of ours: ' + d + '.' : 'No dated read of ours on this row.'; }); var ret = [].map.call(raw.querySelectorAll('[data-retired]'), function (s) { var t = txt(s); s.parentNode.removeChild(s); return t; });
+    var sents = dedupe(split(txt(raw)));
+    var B = { sig: [], src: [], con: [], nxt: [] };
+    sents.forEach(function (s) { if (NXT.test(s) && !CON.test(s)) B.nxt.push(s); else if (CON.test(s)) B.con.push(s); else if (SIG.test(s)) B.sig.push(s); else if (SRC.test(s)) B.src.push(s); else B.sig.push(s); });
+    var pf = practiceFull(tr); var asrc = txt(cell(tr, 'Address source'));
+    var role = [dmName(tr), dmTitle(tr)].filter(Boolean).join(', ') + (co(tr) ? ' \u2014 ' + co(tr) : '') + (ground(tr) ? ' (' + ground(tr) + (txt(cell(tr, 'City')) ? ', ' + txt(cell(tr, 'City')) : '') + ')' : '');
+    var why = ['Tier ' + tier(tr) + (status(tr) ? ', ' + status(tr) : '') + '.'].concat(pf ? ['Practice: ' + pf + '.'] : []).concat(B.sig);
+    var src = (asrc ? ['Address: ' + asrc + '.'] : []).concat(B.src).concat(lr);
+    var con = dedupe(B.con.concat(trk)).concat(ret);
+    var nx = nextLine(tr); var nxt = [nx.label + (nx.due ? ', due ' + nx.due : '') + '.'].concat(B.nxt);
+    return { role: role, why: why, src: src, con: con, nxt: nxt, nx: nx };
+  }
+  function summary(tr, S) {
+    var sig = S.why.slice(1).filter(function (s) { return !/^Practice: (None|Blind)/.test(s); })[0] || ground(tr) || '';
+    sig = sig.replace(/^Practice:\s*/, '').replace(/\s*\(derived[^)]*\)/, '');
+    var who = [dmTitle(tr) || dmName(tr), co(tr)].filter(Boolean).join(', ');
+    return words(who, 9) + '. ' + words(sig, 9) + (/[.\u2026]$/.test(words(sig, 9)) ? '' : '.') + ' Next: ' + words(S.nx.label.replace(/^Touch \d+: /, ''), 6) + (S.nx.due ? ' (' + S.nx.due + ')' : '') + '.';
+  }
+  var OPEN = {}; try { OPEN = JSON.parse(sessionStorage.getItem(SS + '-open') || '{}') || {}; } catch (e) {}
+  function dl(S) { var d = el('dl', { 'class': 'hl-full' }); [['Role and company', [S.role]], ['Why they matter', S.why], ['Source and date', S.src], ['Contact status', S.con], ['Next step', S.nxt]].forEach(function (p) { if (!p[1].length || !p[1].join('').trim()) return; d.appendChild(el('dt', { text: p[0] })); p[1].forEach(function (s) { d.appendChild(el('dd', { text: s })); }); }); return d; }
+  function noteCell(tr) {
+    var td = tr.querySelector('td.flags'); if (!td || td.querySelector('.hl-sum')) return;
+    var S = shape(tr, td); var k = rowKey(tr);
+    var raw = el('div', { 'class': 'hl-raw' }); while (td.firstChild) raw.appendChild(td.firstChild);
+    var sum = el('div', { 'class': 'hl-sum', text: summary(tr, S) });
+    var full = null; var b = el('button', { type: 'button', 'class': 'hl-more', text: 'See more' });
+    function setOpen(o) { if (o) { full = full || dl(shape(tr, raw)); td.insertBefore(full, b); b.textContent = 'See less'; OPEN[k] = 1; } else { if (full && full.parentNode) full.parentNode.removeChild(full); b.textContent = 'See more'; delete OPEN[k]; } try { sessionStorage.setItem(SS + '-open', JSON.stringify(OPEN)); } catch (e) {} }
+    b.onclick = function () { setOpen(b.textContent === 'See more'); };
+    td.appendChild(sum); td.appendChild(b); td.appendChild(raw); if (OPEN[k]) setOpen(true);
+  }
+  function practiceCell(tr) { var c = cell(tr, 'Practice'); if (!c || c.dataset.hlp) return; var full = practiceFull(tr); c.dataset.hlp = '1'; c.title = full; var lab = practice(tr) || '\u2014'; var m = full.match(/(\d{4}-\d\d-\d\d|\d{1,2} [A-Z][a-z]{2} \d{4})/); c.title = full; c.innerHTML = ''; c.appendChild(el('span', { text: lab })); if (m) c.appendChild(el('div', {}, [el('span', { 'class': 'hl-tag', text: 'signal read ' + m[1] })])); }
+  function freshTag(tr) { var a = cell(tr, 'Address source'); if (!a || a.dataset.hlf) return; a.dataset.hlf = '1'; var m = txt(a).match(/(\d{4}-\d\d-\d\d)/g); if (!m) return; var last = m.sort().pop(); var e = cell(tr, 'Email'); if (e) e.appendChild(el('div', {}, [el('span', { 'class': 'hl-tag', text: 'checked ' + last })])); }
+
+  /* ---------- 5. Copy email, Copy message (never a withheld address) ---------- */
+  function heldWhy(tr, addr) { if (!addr) return 'no address on this row'; if (tr.dataset.suppressed) return 'withheld: ' + tr.dataset.suppressed; var sp = document.getElementById('dr-suppression'); if (!sp || sp.dataset.state !== 'read') return 'the suppression list has not read yet'; if (!window.__drHash || !window.__drHash.ok) return 'the hashed list has not read'; if (window.__drHashHit && window.__drHashHit(addr)) return 'withheld by the hashed list'; return ''; }
+  var SIGN = '\n\nTimothy A. Edick\nFounder and CEO, DashRite Advisory\nTEdick@dashriteadvisory.com \u00b7 (786) 972-1252 \u00b7 dashriteadvisory.com';
+  var OPENERS = {
+    'Acquisitions': 'Owners who are thinking about what comes next usually find the same thing: the business is worth what its numbers can prove.',
+    'Fractionals': 'A growing company often needs senior finance or operations leadership before it needs a full-time hire.',
+    'Private Equity': 'An add-on or a platform close puts every number under a new kind of light.',
+    'Executive Recruiting': 'The right senior hire changes what the next three years look like.',
+    '': 'Most owners have one number they would like to be certain about.'
+  };
+  function message(tr, kind) {
+    var first = (dmName(tr).split(/\s+/)[0] || '').replace(/[^A-Za-z\u00c0-\u024f'-]/g, '') || 'there'; var company = co(tr); var p = practice(tr); if (/^(None|Blind)$/.test(p)) p = '';
+    var op = OPENERS[p] || OPENERS['']; var g = ground(tr).split(' \u00b7 ')[0];
+    var S, B;
+    if (kind === 'after') { S = company + ': as promised on our call'; B = 'Hi ' + first + ',\n\nThank you for the time on the phone today. As promised, here is how the free evaluation works: you name the one number you would most like to be certain about, we measure it from records you already have, and you keep the written findings whether or not we work together.\n\nWould a short follow-up next week suit you? Reply with a day that works.'; }
+    else if (kind === 'follow') { S = company + ': one number, no obligation'; B = 'Hi ' + first + ',\n\n' + op + ' At ' + company + ', which figure would you most like to trust completely' + (g ? ' in ' + g.toLowerCase() : '') + '?\n\nOur evaluation is free, takes days rather than weeks, and runs mostly on our side. You keep the findings either way.\n\nIs a 15-minute call this week worth it?'; }
+    else { S = company + ': a free first look at one number'; B = 'Hi ' + first + ',\n\n' + op + ' DashRite Advisory starts every engagement with a free evaluation: real findings, a scope in writing and a fixed number, before a dollar changes hands.\n\nIf there is one figure at ' + company + ' you would like to be certain about, I would welcome 15 minutes to hear what it is.'; }
+    return { subject: S, body: B + SIGN };
+  }
+  function toClip(plain, html) { if (navigator.clipboard && window.ClipboardItem && html) { return navigator.clipboard.write([new ClipboardItem({ 'text/plain': new Blob([plain], { type: 'text/plain' }), 'text/html': new Blob([html], { type: 'text/html' }) })]).catch(function () { return navigator.clipboard.writeText(plain); }); } if (navigator.clipboard) return navigator.clipboard.writeText(plain); var t = el('textarea', { style: 'position:fixed;opacity:0' }); t.value = plain; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); return Promise.resolve(); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function flash(b, t) { var o = b.textContent; b.textContent = t; setTimeout(function () { b.textContent = o; }, 1800); }
+  function copyCtl(tr) {
+    var host = cell(tr, 'Email'); if (!host || host.querySelector('.hl-cp')) return; var addr = emailOf(tr);
+    var ce = el('button', { type: 'button', 'class': 'hl-cp', text: 'Copy email', title: 'Puts the address on the clipboard. A withheld address is never copied.' });
+    var sel = el('select', { 'class': 'hl-cp', 'aria-label': 'Which message', onchange: function () { sel.dataset.touched = '1'; } }); [['first', 'First touch'], ['follow', 'Follow-up'], ['after', 'After a call']].forEach(function (o) { var x = el('option', { value: o[0], text: o[1] }); sel.appendChild(x); });
+    var d = merged(co(tr)); if (d.stage === 'Reached' || d.stage === 'Meeting') sel.value = 'after'; else if (d.seq) sel.value = 'follow';
+    var cm = el('button', { type: 'button', 'class': 'hl-cp', text: 'Copy message', title: 'Puts a ready message (subject and body) on the clipboard to paste into Outlook. Nothing is sent.' });
+    function guard(b, fn) { (window.__drHashP || Promise.resolve()).then(function () { var w = heldWhy(tr, emailOf(tr)); if (w) { b.title = w; flash(b, 'Held \u2014 ' + w.split(':')[0]); return; } fn(); }); }
+    ce.onclick = function () { guard(ce, function () { toClip(emailOf(tr)).then(function () { flash(ce, 'Copied \u2713'); }); }); };
+    cm.onclick = function () { guard(cm, function () { var m = message(tr, sel.value); var plain = 'To: ' + emailOf(tr) + '\nSubject: ' + m.subject + '\n\n' + m.body; var html = '<p><b>Subject:</b> ' + esc(m.subject) + '</p>' + m.body.split('\n\n').map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); toClip(plain, html).then(function () { flash(cm, 'Copied \u2713'); }); }); };
+    host.appendChild(el('div', {}, [ce, cm, sel]));
+    if (!addr) { ce.disabled = true; cm.disabled = true; ce.title = cm.title = 'No address on this row'; }
+  }
+  rows.forEach(function (tr) { try { noteCell(tr); practiceCell(tr); freshTag(tr); copyCtl(tr); } catch (e) { try { console.error('HOT Leads face, row', e); } catch (_) {} } });
+
+  /* ---------- 6. the header: name, three numbers, Refresh, tabs ---------- */
+  var h1 = header.querySelector('h1'); var bar = header.querySelector('.bar');
+  var face = el('div', { id: 'hlFace' }); var strip = el('div', { id: 'hlStrip' });
+  var upd = el('span', { id: 'hlUpd' }); var refBtn = el('button', { type: 'button', text: 'Refresh', title: 'Reads this market again and keeps your place, filters and open notes' });
+  face.appendChild(strip); face.appendChild(el('div', { id: 'hlRef' }, [upd, refBtn]));
+  var tabs = el('div', { id: 'hlTabs', role: 'tablist' }); face.appendChild(tabs);
+  if (h1 && h1.nextSibling) header.insertBefore(face, h1.nextSibling); else header.appendChild(face);
+  if (bar) header.appendChild(bar);
+  /* saved views: a name for a set of filters on this market, kept in this browser (and in Tools backups) */
+  if (bar && !bar.querySelector('#hlViews')) {
+    var VK = 'dr-views-' + page; var vsel = el('select', { id: 'hlViews', 'aria-label': 'Saved views' }); var vsave = el('button', { type: 'button', 'class': 'hl-cp', text: 'Save view', style: 'margin:0' });
+    var views = function () { try { return JSON.parse(localStorage.getItem(VK) || '{}') || {}; } catch (e) { return {}; } };
+    var fill = function () { var V = views(); vsel.innerHTML = ''; vsel.appendChild(el('option', { value: '', text: 'Saved views' })); Object.keys(V).sort().forEach(function (k) { vsel.appendChild(el('option', { value: k, text: k })); }); if (Object.keys(V).length) vsel.appendChild(el('option', { value: '__del', text: 'Remove a saved view\u2026' })); };
+    vsel.onchange = function () { var k = vsel.value, V = views(); if (k === '__del') { var d = prompt('Name of the view to remove:'); if (d && V[d]) { delete V[d]; localStorage.setItem(VK, JSON.stringify(V)); } fill(); return; } var f = V[k]; if (!f) return; ['q', 't', 'p', 's'].forEach(function (id) { var e = document.getElementById(id); if (e && f[id] != null) { e.value = f[id]; e.dispatchEvent(new Event(e.tagName === 'INPUT' ? 'input' : 'change')); } }); };
+    vsave.onclick = function () { var f = {}; ['q', 't', 'p', 's'].forEach(function (id) { var e = document.getElementById(id); if (e) f[id] = e.value; }); var lab = [f.t, f.p, f.s, f.q].filter(Boolean).join(', ') || 'All prospects'; var n = prompt('Name this view:', lab); if (!n) return; var V = views(); V[n] = f; try { localStorage.setItem(VK, JSON.stringify(V)); } catch (e) {} fill(); vsel.value = n; };
+    fill(); var cnt = bar.querySelector('.count'); bar.insertBefore(vsel, cnt || null); bar.insertBefore(vsave, cnt || null);
+  }
+  function numbers() {
+    var n = rows.length, v = rows.filter(function (r) { return status(r) === 'Verified'; }).length;
+    var cr = rows.filter(function (r) { return emailOf(r) && !r.dataset.suppressed; }).length;
+    strip.innerHTML = ''; [[n, 'Prospects'], [v, 'Verified'], [cr, 'Call-ready']].forEach(function (x) { strip.appendChild(el('span', {}, [el('b', { text: x[0].toLocaleString() }), x[1]])); });
+  }
+  numbers(); setTimeout(numbers, 2500); setTimeout(numbers, 8000);
+  var t0 = new Date(); upd.textContent = 'Updated ' + t0.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+  function keep() { var f = {}; ['q', 't', 'p', 's'].forEach(function (id) { var e = document.getElementById(id); if (e) f[id] = e.value; }); try { sessionStorage.setItem(SS, JSON.stringify({ y: window.scrollY, f: f, tab: CUR })); } catch (e) {} }
+  refBtn.onclick = function () { keep(); var u = location.pathname + '?r=' + Date.now() + location.hash; location.replace(u); };
+
+  /* ---------- 7. panes: Prospects (the table), Today, Follow-ups, Results, Tools, Help ---------- */
+  var panes = el('div', { id: 'hlPanes' }); table.parentNode.insertBefore(panes, table);
+  var P = {}, CUR = 'prospects';
+  var TABS = [['prospects', 'Prospects'], ['today', 'Today'], ['follow', 'Follow-ups'], ['results', 'Results'], ['tools', 'Tools'], ['help', 'Help']];
+  function show(k) {
+    CUR = k; [].forEach.call(tabs.children, function (b) { b.setAttribute('aria-selected', b.dataset.k === k ? 'true' : 'false'); });
+    table.style.display = k === 'prospects' ? '' : 'none'; if (bar) bar.style.display = k === 'prospects' ? '' : 'none';
+    Object.keys(P).forEach(function (x) { P[x].style.display = x === k ? '' : 'none'; });
+    if (k !== 'prospects') { P[k].innerHTML = ''; BUILD[k](P[k]); }
+    try { var s = JSON.parse(sessionStorage.getItem(SS) || '{}'); s.tab = k; sessionStorage.setItem(SS, JSON.stringify(s)); } catch (e) {}
+  }
+  TABS.forEach(function (t) { var b = el('button', { type: 'button', role: 'tab', 'data-k': t[0], text: t[1] }); b.onclick = function () { show(t[0]); window.scrollTo(0, 0); }; tabs.appendChild(b); if (t[0] !== 'prospects') { P[t[0]] = el('div', { 'class': 'hl-pane', style: 'display:none' }); panes.appendChild(P[t[0]]); } });
+  function open(tr) { show('prospects'); var e = document.getElementById('q'); tr.style.display = ''; tr.scrollIntoView({ block: 'center' }); tr.style.outline = '2px solid #e0a45c'; setTimeout(function () { tr.style.outline = ''; }, 2500); }
+  function rowLink(tr) { return el('a', { href: '#row-' + encodeURIComponent(rowKey(tr)), text: co(tr), onclick: function (e) { e.preventDefault(); open(tr); } }); }
+  function tbl(head, list) { var t = el('table'); var hr = el('tr'); head.forEach(function (h) { hr.appendChild(el('th', { text: h })); }); t.appendChild(el('thead', {}, [hr])); var b = el('tbody'); list.forEach(function (r) { var x = el('tr'); r.forEach(function (c) { x.appendChild(el('td', {}, [c == null ? '' : (typeof c === 'string' || typeof c === 'number') ? String(c) : c])); }); b.appendChild(x); }); t.appendChild(b); return t; }
+  function tel(tr) { var a = tr.querySelector('a[href^="tel:"]'); return a ? el('a', { href: a.getAttribute('href'), text: txt(a) }) : '\u2014'; }
+  function live(tr) { var d = merged(co(tr)); return !tr.dataset.suppressed && STOP.indexOf(d.stage) < 0 && (phone(tr) || emailOf(tr)); }
+  function score(tr) { var d = merged(co(tr)); var p = plan(d) || {}; var s = { A: 30, B: 20, C: 10 }[tier(tr)] || 0; if (status(tr) === 'Verified') s += 5; if (!/^(None|Blind|)$/.test(practice(tr))) s += 4; if (phone(tr)) s += 3; if (p.due && p.due <= today()) s += 8; if (!d.seq && !d.first) s += 2; if (d.next && d.next <= today()) s += 9; return s; }
+  var BUILD = {
+    today: function (p) {
+      var list = rows.filter(live).map(function (r) { return [score(r), r]; }).sort(function (a, b) { return b[0] - a[0] || (+rowKey(a[1]) - +rowKey(b[1])); }).slice(0, 20).map(function (x) { return x[1]; });
+      p.appendChild(el('h2', { text: 'Today \u2014 ' + list.length + ' calls, best first' }));
+      p.appendChild(el('p', { text: 'Ranked by tier, Verified, a practice signal, a touch that is due and time since the last touch. Withheld and stopped rows are left out.' }));
+      p.appendChild(tbl(['#', 'Company', 'Decision maker', 'Phone', 'Why', 'Next'], list.map(function (r, i) { var nx = nextLine(r); return [i + 1, rowLink(r), [dmName(r), dmTitle(r)].filter(Boolean).join(', '), tel(r), txt(r.querySelector('.hl-sum')).replace(/ Next:.*$/, ''), nx.label + (nx.due ? ' \u00b7 ' + nx.due : '')]; })));
+    },
+    follow: function (p) {
+      var T = today(), wk = addD(T, 7), wa = addD(T, -7), od = [], dt = [], soon = [], done = [];
+      var st = store();
+      rows.forEach(function (r) { var d = merged(co(r)); var nx = nextLine(r); var due = d.next || nx.due; if (!nx.stopped && due) { if (due < T) od.push([due, r, nx]); else if (due === T) dt.push([due, r, nx]); else if (due <= wk) soon.push([due, r, nx]); } var at = (st[co(r)] || {}).at || ''; var last = d.last || ''; if ((at && at.slice(0, 10) >= wa) || (last && last >= wa)) done.push([at.slice(0, 10) || last, r, { label: d.stage || 'Touched' }]); });
+      p.appendChild(el('h2', { text: 'Follow-ups' })); p.appendChild(el('div', { 'class': 'hl-k' }, [[od.length, 'Overdue'], [dt.length, 'Due today'], [soon.length, 'Due this week'], [done.length, 'Done this week']].map(function (x) { return el('div', {}, [el('b', { text: String(x[0]) }), el('span', { text: x[1] })]); })));
+      [['Overdue', od], ['Due today', dt], ['Due this week', soon], ['Done this week', done]].forEach(function (g) { if (!g[1].length) return; g[1].sort(function (a, b) { return a[0] < b[0] ? -1 : 1; }); p.appendChild(el('h3', { text: g[0] + ' (' + g[1].length + ')', style: 'font-size:15px;margin:16px 0 6px' })); p.appendChild(tbl(['Date', 'Company', 'Phone', 'Step'], g[1].slice(0, 200).map(function (x) { return [x[0], rowLink(x[1]), tel(x[1]), x[2].label]; }))); });
+    },
+    results: function (p) {
+      var c = { touched: 0, calls: 0, reached: 0, meeting: 0, opp: 0, won: 0, parked: 0 };
+      rows.forEach(function (r) { var d = merged(co(r)); if (d.seq || d.first || (d.stage && d.stage !== 'New')) c.touched++; if (d.seq && d.seq >= 5 && d.seq < 99) c.calls++; if (['Reached', 'Meeting', 'Proposal', 'Won', 'Client'].indexOf(d.stage) > -1) c.reached++; if (['Meeting', 'Proposal', 'Won', 'Client'].indexOf(d.stage) > -1) c.meeting++; if (['Proposal', 'Won', 'Client'].indexOf(d.stage) > -1) c.opp++; if (['Won', 'Client'].indexOf(d.stage) > -1) c.won++; if (d.stage === 'Parked' || d.stage === 'Lost') c.parked++; });
+      p.appendChild(el('h2', { text: 'Results \u2014 ' + (h1 ? txt(h1).replace(/^.*\u2014\s*/, '') : BASE) }));
+      p.appendChild(el('p', { text: 'Counted from the stages and touches on this market, in this browser and from the outreach ledger.' }));
+      p.appendChild(el('div', { 'class': 'hl-k' }, [[c.touched, 'Prospects touched'], [c.calls, 'Reached the call touch'], [c.reached, 'Connects'], [c.meeting, 'Meetings set'], [c.opp, 'Opportunities opened'], [c.won, 'Won'], [c.parked, 'Stopped or lost']].map(function (x) { return el('div', {}, [el('b', { text: String(x[0]) }), el('span', { text: x[1] })]); })));
+    },
+    tools: function (p) {
+      p.appendChild(el('h2', { text: 'Tools' }));
+      p.appendChild(el('h3', { text: 'Back up your work on this market', style: 'font-size:15px;margin:12px 0 4px' }));
+      p.appendChild(el('p', { text: 'Stages, dates, notes and touches are kept in this browser. Download them to a file, and load the file on another computer or browser so nothing is lost.' }));
+      var dlb = el('button', { type: 'button', 'class': 'hl-cp', text: 'Download my saved work' }), inp = el('input', { type: 'file', accept: '.json,application/json' }), msg = el('div', { 'class': 'sub' });
+      dlb.onclick = function () { var out = {}; for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (/^dr-/.test(k) && (k.indexOf(page) > -1 || k === 'dr-pipe-all' || k === 'dr-callable')) out[k] = localStorage.getItem(k); } var b = new Blob([JSON.stringify({ page: page, saved: new Date().toISOString(), keys: out }, null, 1)], { type: 'application/json' }); var a = el('a', { href: URL.createObjectURL(b), download: 'hotleads-' + page + '-' + today() + '.json' }); document.body.appendChild(a); a.click(); a.remove(); msg.textContent = Object.keys(out).length + ' saved item(s) downloaded.'; };
+      inp.onchange = function () { var f = inp.files[0]; if (!f) return; var r = new FileReader(); r.onload = function () { try { var j = JSON.parse(r.result); if (!j || !j.keys) throw new Error('not a HOT Leads backup'); var n = 0; Object.keys(j.keys).forEach(function (k) { if (!/^dr-/.test(k)) return; if (k === KEY) { var cur = store(), inc = JSON.parse(j.keys[k] || '{}'); Object.keys(inc).forEach(function (c) { var a = cur[c], b = inc[c]; if (!a || ((b && b.at || '') > (a.at || ''))) { cur[c] = b; n++; } }); localStorage.setItem(k, JSON.stringify(cur)); } else if (!localStorage.getItem(k)) { localStorage.setItem(k, j.keys[k]); n++; } }); msg.textContent = n + ' item(s) loaded; the newer of two copies is kept. Press Refresh to see them.'; } catch (e) { msg.textContent = 'That file could not be read: ' + e.message; } }; r.readAsText(f); };
+      p.appendChild(el('div', { style: 'display:flex;gap:12px;align-items:center;flex-wrap:wrap' }, [dlb, el('label', { 'class': 'sub' }, ['Load a backup: ', inp])])); p.appendChild(msg);
+      var sp = document.getElementById('dr-suppression'); var fi = sp && sp.querySelector('input[type=file]');
+      if (fi) { p.appendChild(el('h3', { text: 'Suppression list', style: 'font-size:15px;margin:18px 0 4px' })); p.appendChild(el('p', { text: 'The published list is read automatically. Load an updated copy from this computer if you have one.' })); p.appendChild(fi); }
+    },
+    help: function (p) { p.innerHTML = HELP; }
+  };
+  var HELP = '<h2>How to use HOT Leads</h2><p>From opening a market to logging the call, in eight steps.</p><ol>' +
+    '<li><b>Open your market.</b> Pick it on the Market index. The numbers at the top are the prospects, how many are Verified and how many carry an address.</li>' +
+    '<li><b>Start on Today.</b> The Today tab lists the best 20 calls for the day: tier, Verified, a signal and any touch that is due come first. Stopped and withheld rows are left out.</li>' +
+    '<li><b>Read the row.</b> The note shows one line: who they are, the signal and the next step. Press See more for the full note: role and company, why they matter, source and date, contact status, next step.</li>' +
+    '<li><b>Call first.</b> Tap the phone number. The phone opens; email follows a connected call.</li>' +
+    '<li><b>Log what happened.</b> Press Log touch for an attempt, or Reached when you speak to them. Set the stage and the next date in Stage \u00b7 next.</li>' +
+    '<li><b>Send the follow-up from Outlook.</b> Press Copy message (choose First touch, Follow-up or After a call), then paste into a new message in Outlook on the web. Copy email puts the address on the clipboard. A withheld address is never copied, and nothing is sent from this page.</li>' +
+    '<li><b>Work your follow-ups.</b> The Follow-ups tab shows what is overdue, due today, due this week and done this week.</li>' +
+    '<li><b>Check your results, keep your work.</b> Results counts touches, connects, meetings and opportunities for the market. Tools downloads your saved work, so you can load it on another computer.</li></ol>' +
+    '<h3 style="font-size:15px;margin:16px 0 4px">Good to know</h3><ul><li><b>Refresh</b> reads the market again and keeps your place, filters and open notes.</li><li><b>Search all markets</b> in the top bar finds a company or person in any of the 26 markets.</li><li>Stages follow you once you sign in with the button at the bottom left. Notes, dates and touches stay in this browser; back them up in Tools.</li><li>A row at Proposal or Won can be handed to Dash CRM from the same button, after you sign in.</li></ul>';
+
+  /* program bar: one search across every market */
+  var pb = document.getElementById('hl-program-bar'); if (pb && !pb.querySelector('#hlAll')) { var f = el('form', { id: 'hlAll', style: 'margin-left:auto;display:flex;gap:6px', action: 'search.html' }, [el('input', { name: 'q', placeholder: 'Search all markets', 'aria-label': 'Search all markets', style: 'min-width:200px;padding:4px 9px;font-size:13px!important' })]); pb.appendChild(f); }
+
+  /* the ledger, then restore the place */
+  function relabel() { rows.forEach(function (tr) { var td = tr.querySelector('td.flags'); var sm = td && td.querySelector('.hl-sum'); var raw = td && td.querySelector('.hl-raw'); if (sm && raw) { try { sm.textContent = summary(tr, shape(tr, raw)); } catch (e) {} } var sel = tr.querySelector('select.hl-cp'); if (sel && !sel.dataset.touched) { var d = merged(co(tr)); sel.value = (d.stage === 'Reached' || d.stage === 'Meeting') ? 'after' : (d.seq ? 'follow' : 'first'); } }); if (CUR !== 'prospects') show(CUR); }
+  fetch(page + '-outreach.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    if (!j || !j.rows) return; Object.keys(j.rows).forEach(function (k) { var R = j.rows[k]; if (!R || !R.company || R.notOnPage) return; var ts = (R.touches || []).filter(function (t) { return t && t.date && t.n; }); if (!ts.length && !R.terminal && !R.stage) return; var f = null, n = 0, l = null; ts.forEach(function (t) { if (t.n === 1 && (!f || t.date < f)) f = t.date; if (t.n > n) { n = t.n; l = t.date; } }); LED[R.company] = { first: f, seq: n, last: l, stop: R.terminal ? (R.terminal.state + (R.terminal.reason ? ': ' + R.terminal.reason : '')) : '', stage: R.stage || '' }; });
+    relabel();
+  }).catch(function () {});
+  var st = {}; try { st = JSON.parse(sessionStorage.getItem(SS) || '{}') || {}; } catch (e) {}
+  if (st.f) Object.keys(st.f).forEach(function (id) { var e = document.getElementById(id); if (e && st.f[id] != null && st.f[id] !== '') { e.value = st.f[id]; e.dispatchEvent(new Event(e.tagName === 'INPUT' ? 'input' : 'change')); } });
+  show(st.tab && P[st.tab] ? st.tab : 'prospects');
+  if (st.y && /[?&]r=/.test(location.search)) setTimeout(function () { window.scrollTo(0, st.y); }, 150);
+  window.addEventListener('pagehide', keep);
+  window.__hlFace = { show: show, rows: rows.length, version: '2026-12-19' };
+})();
+
+}catch(__e){try{console.error("HOT Leads engine, section dr-face:",__e)}catch(_){}}
+/*@@ end dr-face @@*/

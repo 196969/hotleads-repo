@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DashRite HOT Leads — Search all markets</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d1526;color:#e9e9ed;font:15px/1.5 Poppins,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:16px 20px}
+.pb{display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding:7px 12px;margin:0 0 12px;background:#18599A;border-radius:8px;font-size:13px}
+.pb a{color:#fff}.pb b{color:#fff}
+h1{margin:0 0 10px;font-size:21px;color:#ff5a6e}
+form{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+input,select{background:#161c2e;border:1px solid #2c3049;color:#e9e9ed;border-radius:6px;padding:8px 12px;font:14px inherit}
+input[name=q]{flex:1;min-width:260px}
+button{background:#18599A;border:1px solid #2f6fb3;color:#fff;border-radius:6px;padding:8px 16px;font:600 14px inherit;cursor:pointer}
+#st{font-size:13px;color:#9397ab;margin:4px 0 12px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#9397ab;padding:9px 10px;border-bottom:1px solid #2c3049;background:#161c2e}
+td{padding:10px;border-bottom:1px solid #1c2338;vertical-align:top}
+td .sub{font-size:12px;color:#9397ab}
+a{color:#6fb4ff}
+.tier{display:inline-block;border:1px solid #2c3049;border-radius:999px;padding:0 8px;font-size:12px}
+@media (max-width:760px){td:nth-child(4),th:nth-child(4){display:none}}
+</style></head>
+<body><div class="wrap">
+<div class="pb"><b>HOT Leads</b><a href="today.html">Today — every market, one queue</a><a href="scoreboard.html">Scoreboard</a><a href="capture.html">Capture replies, stops and bounces</a><a href="index.html">Market index</a></div>
+<h1>Search all markets</h1>
+<form id="f"><input name="q" id="q" placeholder="Company, person, city or phone" autofocus><select id="m"><option value="">All 26 markets</option></select><button type="submit">Search</button></form>
+<div id="st">Type at least two letters.</div>
+<table><thead><tr><th>Company</th><th>Decision maker</th><th>Market</th><th>City</th><th>Tier</th><th>Status</th></tr></thead><tbody id="out"></tbody></table>
+</div>
+<script>
+/* 19 Dec 2026: one search across every market. It reads the market pages themselves (working and expansion), so it is never out
+   of step with them, and opens the matching row on its own page. It reads only; nothing is stored or sent. */
+(function(){
+var M=['florida','georgia','north-carolina','south-carolina','tennessee','texas','illinois','california','new-york','new-jersey','pennsylvania','ohio','michigan','indiana','kentucky','virginia','wisconsin','minnesota','iowa','missouri','colorado','arizona','utah','las-vegas','oregon','washington'];
+function nice(s){return s.split('-').map(function(w){return w==='las'?'Las':w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+var sel=document.getElementById('m');M.forEach(function(m){var o=document.createElement('option');o.value=m;o.textContent=nice(m);sel.appendChild(o)});
+var IDX=[],loaded={},st=document.getElementById('st'),out=document.getElementById('out');
+function T(n){return n?n.textContent.replace(/\s+/g,' ').trim():''}
+function load(m){if(loaded[m])return loaded[m];loaded[m]=Promise.all([m+'.html',m+'-expansion.html'].map(function(f){return fetch(f,{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;var d=new DOMParser().parseFromString(h,'text/html');var H={};[].forEach.call((d.querySelector('thead tr')||{}).children||[],function(c,i){H[T(c)]=i});
+ [].forEach.call(d.querySelectorAll('#tb tr'),function(tr){function C(n){return H.hasOwnProperty(n)?tr.children[H[n]]:null}var c=C('Company'),dm=C('Decision maker');IDX.push({m:m,f:f,k:T(tr.children[0]),co:T(c&&c.querySelector('strong')),g:T(c&&c.querySelector('.sub')),dm:T(dm&&dm.querySelector('strong')),ti:T(dm&&dm.querySelector('.sub')),city:T(C('City')),tier:T(tr.querySelector('.tier')),st:T(tr.querySelector('.v')),ph:T(C('Phone'))});});}).catch(function(){})}));return loaded[m]}
+function run(){var q=document.getElementById('q').value.trim().toLowerCase(),only=sel.value;history.replaceState(null,'','?q='+encodeURIComponent(q)+(only?'&m='+only:''));
+ if(q.length<2){st.textContent='Type at least two letters.';out.innerHTML='';return}
+ var list=only?[only]:M;st.textContent='Reading '+list.length+' market'+(list.length>1?'s':'')+'\u2026';
+ Promise.all(list.map(load)).then(function(){var qd=q.replace(/\D/g,'');var hits=IDX.filter(function(r){if(only&&r.m!==only)return false;var hay=(r.co+' '+r.dm+' '+r.city+' '+r.g+' '+r.ti).toLowerCase();return hay.indexOf(q)>-1||(qd.length>=4&&r.ph.replace(/\D/g,'').indexOf(qd)>-1)});
+  st.textContent=hits.length+' match'+(hits.length===1?'':'es')+(hits.length>300?' \u2014 the first 300 are shown; add a word to narrow it':'');out.innerHTML='';
+  hits.slice(0,300).forEach(function(r){var tr=document.createElement('tr');function td(x){var c=document.createElement('td');if(typeof x==='string')c.textContent=x;else c.appendChild(x);tr.appendChild(c);return c}
+   var a=document.createElement('a');a.href=r.f+'#row-'+encodeURIComponent(r.k);a.textContent=r.co;var c1=td(a);var s=document.createElement('div');s.className='sub';s.textContent=r.g;c1.appendChild(s);
+   var c2=td(r.dm);if(r.ti){var s2=document.createElement('div');s2.className='sub';s2.textContent=r.ti;c2.appendChild(s2)}
+   td(nice(r.m)+(/-expansion/.test(r.f)?' \u00b7 expansion':''));td(r.city);var t=document.createElement('span');t.className='tier';t.textContent=r.tier||'\u2014';td(t);td(r.st);out.appendChild(tr)});});}
+document.getElementById('f').onsubmit=function(e){e.preventDefault();run()};
+var p=new URLSearchParams(location.search);if(p.get('m'))sel.value=p.get('m');if(p.get('q')){document.getElementById('q').value=p.get('q');run()}
+})();
+</script>
+</body></html>
