@@ -1,10 +1,10 @@
 {
- "item": "Market pages, 19 Dec (7)",
+ "item": "Market pages, 19 Dec (8)",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "5df6679",
+ "base": "76ff6cf",
  "date": "2026-12-19",
- "purpose": "Chair, 1:25 PM ET: Phone to Email gap closed on wide screens (the table no longer stretches to the window; each capped column's content sits in a capped wrapper); column headers stand out: red, bold, a step larger, with a red rule under them.",
+ "purpose": "Chair, 1:50 PM ET: a state opens straight on the working screen. Each page stays hidden (an Opening line shows) until the engine has drawn the working screen; if the engine cannot run, the page shows after 8 seconds.",
  "files": [
   "arizona-expansion.html",
   "arizona.html",

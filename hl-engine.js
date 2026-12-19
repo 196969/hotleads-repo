@@ -710,6 +710,7 @@ try{
   if (st.y && /[?&]r=/.test(location.search)) setTimeout(function () { window.scrollTo(0, st.y); }, 150);
   window.addEventListener('pagehide', keep);
   window.__hlFace = { show: show, rows: rows.length, version: '2026-12-19' };
+  document.documentElement.classList.add('hl-ready');   /* the page shows only once the working screen is drawn */
 })();
 
 }catch(__e){try{console.error("HOT Leads engine, section dr-face:",__e)}catch(_){}}
