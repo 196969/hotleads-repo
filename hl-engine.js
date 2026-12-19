@@ -471,7 +471,7 @@ try{
     ".hl-sum{line-height:1.45}.hl-more{background:none;border:0;color:#6fb4ff;cursor:pointer;padding:2px 0;font:600 12px inherit}.hl-full{margin-top:6px;border-left:2px solid #2c3049;padding-left:9px;font-size:13px;line-height:1.5}.hl-full dt{color:#9397ab;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:6px}.hl-full dd{margin:2px 0 0}",
     ".hl-tag{display:inline-block;font-size:11px;color:#9397ab;border:1px solid #2c3049;border-radius:999px;padding:0 7px;margin:3px 4px 0 0;white-space:nowrap}",
     ".hl-cp{background:transparent;border:1px solid #2c3049;color:#c3c6d4;border-radius:6px;padding:3px 8px;font:12px inherit;cursor:pointer;margin:4px 4px 0 0}.hl-cp:hover{border-color:#6fb4ff;color:#fff}",
-    "#tb tr.hl-face-hide{display:none!important}.hl-raw{display:none!important}td.flags{min-width:240px;max-width:360px}",
+    "#hlCloud{display:none!important}#tb tr.hl-face-hide{display:none!important}.hl-raw{display:none!important}td.flags{min-width:240px;max-width:360px}",
     ".hl-k{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 14px}.hl-k div{background:#161c2e;border:1px solid #2c3049;border-radius:8px;padding:10px 14px;min-width:140px}.hl-k b{display:block;font-size:22px;color:#fff}.hl-k span{font-size:12px;color:#9397ab}",
     ".hl-pane ol li,.hl-pane ul li{margin:4px 0;color:#d6d8e2}",
     ".hl-pane a[href^=\"tel:\"]{white-space:nowrap}",
@@ -646,7 +646,6 @@ try{
     today: function (p) {
       var list = rows.filter(live).map(function (r) { return [score(r), r]; }).sort(function (a, b) { return b[0] - a[0] || (+rowKey(a[1]) - +rowKey(b[1])); }).slice(0, 20).map(function (x) { return x[1]; });
       p.appendChild(el('h2', { text: 'Today \u2014 ' + list.length + ' calls, best first' }));
-      p.appendChild(el('p', { text: 'Ranked by tier, Verified, a practice signal, a touch that is due and time since the last touch. Withheld and stopped rows are left out.' }));
       p.appendChild(tbl(['#', 'Company', 'Decision maker', 'Phone', 'Why', 'Next'], list.map(function (r, i) { var nx = nextLine(r); return [i + 1, rowLink(r), [dmName(r), dmTitle(r)].filter(Boolean).join(', '), tel(r), txt(r.querySelector('.hl-sum')).replace(/ Next:.*$/, ''), nx.label + (nx.due ? ' \u00b7 ' + nx.due : '')]; })));
     },
     follow: function (p) {
@@ -663,32 +662,32 @@ try{
       var c = { touched: 0, calls: 0, reached: 0, meeting: 0, opp: 0, won: 0, parked: 0 };
       rows.forEach(function (r) { var d = merged(co(r)); if (d.seq || d.first || (d.stage && d.stage !== 'New')) c.touched++; if (d.seq && d.seq >= 5 && d.seq < 99) c.calls++; if (['Reached', 'Meeting', 'Proposal', 'Won', 'Client'].indexOf(d.stage) > -1) c.reached++; if (['Meeting', 'Proposal', 'Won', 'Client'].indexOf(d.stage) > -1) c.meeting++; if (['Proposal', 'Won', 'Client'].indexOf(d.stage) > -1) c.opp++; if (['Won', 'Client'].indexOf(d.stage) > -1) c.won++; if (d.stage === 'Parked' || d.stage === 'Lost') c.parked++; });
       p.appendChild(el('h2', { text: 'Results \u2014 ' + (h1 ? txt(h1).replace(/^.*\u2014\s*/, '') : BASE) }));
-      p.appendChild(el('p', { text: 'Counted from the stages and touches on this market, in this browser and from the outreach ledger.' }));
       p.appendChild(el('div', { 'class': 'hl-k' }, [[c.touched, 'Prospects touched'], [c.calls, 'Reached the call touch'], [c.reached, 'Connects'], [c.meeting, 'Meetings set'], [c.opp, 'Opportunities opened'], [c.won, 'Won'], [c.parked, 'Stopped or lost']].map(function (x) { return el('div', {}, [el('b', { text: String(x[0]) }), el('span', { text: x[1] })]); })));
     },
     tools: function (p) {
       p.appendChild(el('h2', { text: 'Tools' }));
       p.appendChild(el('h3', { text: 'Back up your work on this market', style: 'font-size:15px;margin:12px 0 4px' }));
-      p.appendChild(el('p', { text: 'Stages, dates, notes and touches are kept in this browser. Download them to a file, and load the file on another computer or browser so nothing is lost.' }));
+      p.appendChild(el('p', { text: 'Download your saved work, or load it on another computer.' }));
+      var cl = document.getElementById('hlCloud'); if (cl) { var sb = el('button', { type: 'button', 'class': 'hl-cp', text: 'Sign in to share stages across devices', onclick: function () { cl.click(); } }); p.appendChild(el('div', { style: 'margin:0 0 12px' }, [sb])); }
       var dlb = el('button', { type: 'button', 'class': 'hl-cp', text: 'Download my saved work' }), inp = el('input', { type: 'file', accept: '.json,application/json' }), msg = el('div', { 'class': 'sub' });
       dlb.onclick = function () { var out = {}; for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (/^dr-/.test(k) && (k.indexOf(page) > -1 || k === 'dr-pipe-all' || k === 'dr-callable')) out[k] = localStorage.getItem(k); } var b = new Blob([JSON.stringify({ page: page, saved: new Date().toISOString(), keys: out }, null, 1)], { type: 'application/json' }); var a = el('a', { href: URL.createObjectURL(b), download: 'hotleads-' + page + '-' + today() + '.json' }); document.body.appendChild(a); a.click(); a.remove(); msg.textContent = Object.keys(out).length + ' saved item(s) downloaded.'; };
       inp.onchange = function () { var f = inp.files[0]; if (!f) return; var r = new FileReader(); r.onload = function () { try { var j = JSON.parse(r.result); if (!j || !j.keys) throw new Error('not a HOT Leads backup'); var n = 0; Object.keys(j.keys).forEach(function (k) { if (!/^dr-/.test(k)) return; if (k === KEY) { var cur = store(), inc = JSON.parse(j.keys[k] || '{}'); Object.keys(inc).forEach(function (c) { var a = cur[c], b = inc[c]; if (!a || ((b && b.at || '') > (a.at || ''))) { cur[c] = b; n++; } }); localStorage.setItem(k, JSON.stringify(cur)); } else if (!localStorage.getItem(k)) { localStorage.setItem(k, j.keys[k]); n++; } }); msg.textContent = n + ' item(s) loaded; the newer of two copies is kept. Press Refresh to see them.'; } catch (e) { msg.textContent = 'That file could not be read: ' + e.message; } }; r.readAsText(f); };
       p.appendChild(el('div', { style: 'display:flex;gap:12px;align-items:center;flex-wrap:wrap' }, [dlb, el('label', { 'class': 'sub' }, ['Load a backup: ', inp])])); p.appendChild(msg);
       var sp = document.getElementById('dr-suppression'); var fi = sp && sp.querySelector('input[type=file]');
-      if (fi) { p.appendChild(el('h3', { text: 'Suppression list', style: 'font-size:15px;margin:18px 0 4px' })); p.appendChild(el('p', { text: 'The published list is read automatically. Load an updated copy from this computer if you have one.' })); p.appendChild(fi); }
+      if (fi) { p.appendChild(el('h3', { text: 'Suppression list', style: 'font-size:15px;margin:18px 0 4px' })); p.appendChild(fi); }
     },
     help: function (p) { p.innerHTML = HELP; }
   };
   var HELP = '<h2>How to use HOT Leads</h2><p>From opening a market to logging the call, in eight steps.</p><ol>' +
     '<li><b>Open your market.</b> Pick it on the Market index. The numbers at the top are the prospects, how many are Verified and how many carry an address.</li>' +
-    '<li><b>Start on Today.</b> The Today tab lists the best 20 calls for the day: tier, Verified, a signal and any touch that is due come first. Stopped and withheld rows are left out.</li>' +
+    '<li><b>Start on Today.</b> The Today tab lists the best 20 calls for the day.</li>' +
     '<li><b>Read the row.</b> The note shows one line: who they are, the signal and the next step. Press See more for the full note: role and company, why they matter, source and date, contact status, next step.</li>' +
     '<li><b>Call first.</b> Tap the phone number. The phone opens; email follows a connected call.</li>' +
     '<li><b>Log what happened.</b> Press Log touch for an attempt, or Reached when you speak to them. Set the stage and the next date in Stage \u00b7 next.</li>' +
     '<li><b>Send the follow-up from Outlook.</b> Press Copy message (choose First touch, Follow-up or After a call), then paste into a new message in Outlook on the web. Copy email puts the address on the clipboard. A withheld address is never copied, and nothing is sent from this page.</li>' +
     '<li><b>Work your follow-ups.</b> The Follow-ups tab shows what is overdue, due today, due this week and done this week.</li>' +
-    '<li><b>Check your results, keep your work.</b> Results counts touches, connects, meetings and opportunities for the market. Tools downloads your saved work, so you can load it on another computer.</li></ol>' +
-    '<h3 style="font-size:15px;margin:16px 0 4px">Good to know</h3><ul><li><b>Refresh</b> reads the market again and keeps your place, filters and open notes.</li><li><b>Search all markets</b> in the top bar finds a company or person in any of the 26 markets.</li><li>Stages follow you once you sign in with the button at the bottom left. Notes, dates and touches stay in this browser; back them up in Tools.</li><li>A row at Proposal or Won can be handed to Dash CRM from the same button, after you sign in.</li></ul>';
+    '<li><b>Check your results.</b> Results counts touches, connects, meetings and opportunities for the market.</li></ol>' +
+    '<h3 style="font-size:15px;margin:16px 0 4px">Good to know</h3><ul><li><b>Refresh</b> reads the market again and keeps your place, filters and open notes.</li><li><b>Search all markets</b> in the top bar finds a company or person in any of the 26 markets.</li><li>Tools keeps a copy of your saved work for another computer.</li></ul>';
 
   /* program bar: one search across every market */
   var pb = document.getElementById('hl-program-bar'); if (pb && !pb.querySelector('#hlAll')) { var f = el('form', { id: 'hlAll', style: 'margin-left:auto;display:flex;gap:6px', action: 'search.html' }, [el('input', { name: 'q', placeholder: 'Search all markets', 'aria-label': 'Search all markets', style: 'min-width:200px;padding:4px 9px;font-size:13px!important' })]); pb.appendChild(f); }
