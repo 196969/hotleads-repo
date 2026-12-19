@@ -1,10 +1,10 @@
 {
- "item": "Market pages, 19 Dec (6)",
+ "item": "Market pages, 19 Dec (7)",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "cecbf42",
+ "base": "5df6679",
  "date": "2026-12-19",
- "purpose": "Chair, 1:10 PM ET: less dead space between columns on every state. Each column carries a class; Email, Address source, Links, Practice, City, Decision maker and Stage are capped; cell padding 7px; Copy buttons smaller; no cell spills into its neighbour (0 overflowing cells on Florida).",
+ "purpose": "Chair, 1:25 PM ET: Phone to Email gap closed on wide screens (the table no longer stretches to the window; each capped column's content sits in a capped wrapper); column headers stand out: red, bold, a step larger, with a red rule under them.",
  "files": [
   "arizona-expansion.html",
   "arizona.html",
