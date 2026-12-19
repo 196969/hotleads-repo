@@ -471,7 +471,7 @@ try{
     ".hl-sum{line-height:1.45}.hl-more{background:none;border:0;color:#6fb4ff;cursor:pointer;padding:2px 0;font:600 12px inherit}.hl-full{margin-top:6px;border-left:2px solid #2c3049;padding-left:9px;font-size:13px;line-height:1.5}.hl-full dt{color:#9397ab;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:6px}.hl-full dd{margin:2px 0 0}",
     ".hl-tag{display:inline-block;font-size:11px;color:#9397ab;border:1px solid #2c3049;border-radius:999px;padding:0 7px;margin:3px 4px 0 0;white-space:nowrap}",
     ".hl-cp{background:transparent;border:1px solid #2c3049;color:#c3c6d4;border-radius:6px;padding:3px 8px;font:12px inherit;cursor:pointer;margin:4px 4px 0 0}.hl-cp:hover{border-color:#6fb4ff;color:#fff}",
-    "#hlCloud{display:none!important}#tb tr.hl-face-hide{display:none!important}.hl-raw{display:none!important}td.flags{min-width:240px;max-width:360px}",
+    "#tb td,table:has(#tb) th{padding-left:7px!important;padding-right:7px!important}.hl-c-email{max-width:235px;font-size:13px;overflow-wrap:break-word}.hl-c-asrc{max-width:160px;overflow-wrap:anywhere;font-size:13px}td.hl-c-links{min-width:140px;max-width:160px;font-size:13px;white-space:normal!important}.hl-c-prac{max-width:120px}.hl-c-prac .hl-tag{white-space:normal}.hl-c-stage{max-width:200px}.hl-c-stage .dr-dt,.hl-c-stage .dr-note{width:180px!important;min-width:0!important;max-width:180px!important;box-sizing:border-box}.hl-c-city{max-width:110px}.hl-c-dm{max-width:230px}.hl-cp{padding:2px 7px!important;margin:3px 3px 0 0!important}select.hl-cp{max-width:110px}#hlCloud{display:none!important}#tb tr.hl-face-hide{display:none!important}.hl-raw{display:none!important}td.flags{min-width:240px;max-width:360px}",
     ".hl-k{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 14px}.hl-k div{background:#161c2e;border:1px solid #2c3049;border-radius:8px;padding:10px 14px;min-width:140px}.hl-k b{display:block;font-size:22px;color:#fff}.hl-k span{font-size:12px;color:#9397ab}",
     ".hl-pane ol li,.hl-pane ul li{margin:4px 0;color:#d6d8e2}",
     ".hl-pane a[href^=\"tel:\"]{white-space:nowrap}",
@@ -495,6 +495,10 @@ try{
   /* ---------- 3. columns ---------- */
   var H = {}; [].forEach.call((table.querySelector('thead tr') || {}).children || [], function (c, i) { H[txt(c)] = i; });
   function cell(tr, n) { return H.hasOwnProperty(n) ? tr.children[H[n]] : null; }
+  /* 19 Dec 2026 (Chair): columns closer together — each column carries a class, and the wide ones are capped */
+  var COLC = { 'Company': 'co', 'City': 'city', 'Stage \u00b7 next': 'stage', 'Decision maker': 'dm', 'Phone': 'ph', 'Email': 'email', 'Address source': 'asrc', 'Links': 'links', 'Practice': 'prac', 'Notes': 'notes' };
+  function tagCols(tr) { Object.keys(COLC).forEach(function (n) { var c = cell(tr, n); if (c) c.classList.add('hl-c-' + COLC[n]); }); }
+  [].forEach.call((table.querySelector('thead tr') || {}).children || [], function (th) { var k = COLC[txt(th)]; if (k) th.classList.add('hl-c-' + k); });
   var rows = [].slice.call(tb.querySelectorAll('tr')).filter(function (tr) { if (tr.querySelector('td[colspan]')) { tr.classList.add('hl-face-hide'); tr.style.display = 'none'; return false; } return true; });
   function co(tr) { var s = (cell(tr, 'Company') || tr.children[1] || {}).querySelector ? (cell(tr, 'Company') || tr.children[1]).querySelector('strong') : null; return txt(s); }
   function ground(tr) { var c = cell(tr, 'Company'); return txt(c && c.querySelector('.sub')); }
@@ -593,7 +597,7 @@ try{
     host.appendChild(el('div', {}, [ce, cm, sel]));
     if (!addr) { ce.disabled = true; cm.disabled = true; ce.title = cm.title = 'No address on this row'; }
   }
-  rows.forEach(function (tr) { try { noteCell(tr); practiceCell(tr); freshTag(tr); copyCtl(tr); } catch (e) { try { console.error('HOT Leads face, row', e); } catch (_) {} } });
+  rows.forEach(function (tr) { try { tagCols(tr); noteCell(tr); practiceCell(tr); freshTag(tr); copyCtl(tr); } catch (e) { try { console.error('HOT Leads face, row', e); } catch (_) {} } });
 
   /* ---------- 6. the header: name, three numbers, Refresh, tabs ---------- */
   var h1 = header.querySelector('h1'); var bar = header.querySelector('.bar');
