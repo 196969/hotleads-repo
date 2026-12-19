@@ -89,6 +89,39 @@
    "tier": "A",
    "status": "Verified"
   },
+  "8": {
+   "source": "BD Tracker V3 line read 2026-12-19",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": null,
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": null,
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-17",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "The Knapheide Manufacturing Company",
+   "ground": "Truck bodies / work-truck equipment · manufacturing",
+   "dm": "",
+   "city": "Quincy",
+   "phone": "217-222-7131",
+   "checked": "",
+   "tier": "A",
+   "status": "Verified"
+  },
   "10": {
    "source": "BD Tracker V3 line read 2026-12-16",
    "touches": [
@@ -300,21 +333,27 @@
    "status": "Verified"
   },
   "35": {
-   "source": "BD Tracker V3 line read 2026-12-09",
+   "source": "BD Tracker V3 line read 2026-12-19",
    "touches": [
     {
      "n": 1,
      "date": "2026-11-25",
      "address": "nickh@pjhoerr.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-03",
+     "address": "nickh@pjhoerr.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-02",
+   "next": "2026-12-09",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "P.J. Hoerr, Inc.",

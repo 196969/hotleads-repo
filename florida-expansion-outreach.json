@@ -665,11 +665,17 @@
    "status": "Verified"
   },
   "22": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-19",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "gianni@primelinedist.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
      "address": "gianni@primelinedist.com",
      "by": "tracker"
     }
@@ -677,10 +683,10 @@
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-10",
+   "next": "2026-12-17",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Prime Line Distributors",

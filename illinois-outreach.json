@@ -516,21 +516,27 @@
    "status": "Verified"
   },
   "32": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-19",
    "touches": [
     {
      "n": 1,
      "date": "2026-11-25",
      "address": "sales@heinkelspacking.com",
      "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-03",
+     "address": "sales@heinkelspacking.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-02",
+   "next": "2026-12-09",
    "nextTouch": {
-    "n": 2,
-    "label": "A second angle",
+    "n": 3,
+    "label": "The one-page proof",
     "channel": "email"
    },
    "company": "Heinkel's Packing Co.",
@@ -2427,6 +2433,39 @@
    "phone": "",
    "checked": "",
    "tier": "B",
+   "status": "Verified"
+  },
+  "120": {
+   "source": "BD Tracker V3 line read 2026-12-19",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": null,
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": null,
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-17",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Incredibly Delicious",
+   "ground": "Bakery/patisserie · Springfield",
+   "dm": "",
+   "city": "Springfield",
+   "phone": "",
+   "checked": "",
+   "tier": "A",
    "status": "Verified"
   },
   "123": {
@@ -5817,6 +5856,39 @@
    "tier": "A",
    "status": "Verified"
   },
+  "300": {
+   "source": "BD Tracker V3 line read 2026-12-19",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": null,
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": null,
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-17",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "Winzeler Gear",
+   "ground": "Manufacturing & Industrial",
+   "dm": "Gary Rheude",
+   "city": "Harwood Heights",
+   "phone": "(708) 867-7971",
+   "checked": "",
+   "tier": "A",
+   "status": "Verified"
+  },
   "301": {
    "source": "BD Tracker V3 line read 2026-11-25",
    "touches": [
@@ -6831,6 +6903,39 @@
    "checked": "",
    "tier": "B",
    "status": "Unverified"
+  },
+  "352": {
+   "source": "BD Tracker V3 line read 2026-12-19",
+   "touches": [
+    {
+     "n": 1,
+     "date": "2026-12-03",
+     "address": null,
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
+     "address": null,
+     "by": "tracker"
+    }
+   ],
+   "dispositions": [],
+   "terminal": null,
+   "next": "2026-12-17",
+   "nextTouch": {
+    "n": 3,
+    "label": "The one-page proof",
+    "channel": "email"
+   },
+   "company": "RMK Management",
+   "ground": "Professional Services",
+   "dm": "Anthony R. Rossi Jr.",
+   "city": "Chicago",
+   "phone": "(312) 407-6767",
+   "checked": "",
+   "tier": "A",
+   "status": "Verified"
   },
   "353": {
    "source": "BD Tracker V3 line read 2026-12-17",

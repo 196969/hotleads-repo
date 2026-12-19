@@ -2088,11 +2088,11 @@
    "status": "Unverified"
   },
   "63": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-19",
    "touches": [
     {
      "n": 1,
-     "date": "2026-11-23",
+     "date": "2026-11-25",
      "address": "marketing@regalboats.com",
      "by": "tracker"
     },
@@ -2115,7 +2115,7 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-09",
    "nextTouch": {
     "n": 3,
     "label": "The one-page proof",
@@ -2635,11 +2635,17 @@
    "status": "Verified"
   },
   "81": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-19",
    "touches": [
     {
      "n": 1,
      "date": "2026-12-03",
+     "address": "ben.chancey@evergladesboats.com",
+     "by": "tracker"
+    },
+    {
+     "n": 2,
+     "date": "2026-12-10",
      "address": "ben.chancey@evergladesboats.com",
      "by": "tracker"
     }
@@ -11009,7 +11015,7 @@
    "status": "Unverified"
   },
   "359": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-19",
    "touches": [
     {
      "n": 1,
