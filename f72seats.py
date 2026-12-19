@@ -106,7 +106,7 @@ def check_part11(repo):
     lp=open(os.path.join(repo,'ledger.py'),encoding='utf-8').read() if ex('ledger.py') else ''
     out['Day 1 customer']=('Pass' if (cp and 'def capture(' in lp) else ('Hold' if cp else 'Blind'),'capture.html and ledger.py capture: every reply, stop and bounce lands on its row','capture page %s · ledger capture %s'%(bool(cp),'def capture(' in lp))
     ho=open(os.path.join(repo,'hl-ops.js'),encoding='utf-8').read() if ex('hl-ops.js') else ''
-    out['Distribution']=('Pass' if ('dashAccounts' in ho and 'Handed to Dash CRM' in ho) else ('Hold' if ho else 'Blind'),'hl-ops.js: the Dash Growth hand-off (Target accounts, Prospects) in Dash\u2019s own field labels','hand-off present %s'%('dashAccounts' in ho))
+    out['Distribution']=('Pass' if ('dashAccounts' in ho and 'Handed to Dash Raptor' in ho) else ('Hold' if ho else 'Blind'),'hl-ops.js: the Dash Growth hand-off (Target accounts, Prospects) in Dash\u2019s own field labels','hand-off present %s'%('dashAccounts' in ho))
     pil=0
     for f in glob.glob(os.path.join(repo,'*-outreach.json')):
         try: pil+=sum(1 for r in json.load(open(f,encoding='utf-8'))['rows'].values() if r.get('pilot'))
@@ -116,8 +116,8 @@ def check_part11(repo):
     out['Cash scoreboard']=('Blind','return per hour of prospecting','hours read Blind, so return per hour is not computed')
     return out
 def check_part12(repo):
-    """Part 12 (15 Dec 2026, Items 613-615): the firm record. Shared stages, open tracking, the hand-off to Dash CRM, the report screen,
-    and progress flowing back from Dash CRM, the Client Portal and Dash Legal. Each seat reads one field of the files named, on this run."""
+    """Part 12 (15 Dec 2026, Items 613-615): the firm record. Shared stages, open tracking, the hand-off to Dash Raptor, the report screen,
+    and progress flowing back from Dash Raptor, the Client Portal and Dash Legal. Each seat reads one field of the files named, on this run."""
     out={}; rd=lambda f:open(os.path.join(repo,f),encoding='utf-8').read() if os.path.exists(os.path.join(repo,f)) else ''
     sy=rd('hl-sync.js'); sb=rd('scoreboard.html'); eng=rd('hl-engine.js')
     api=os.path.join(os.path.dirname(os.path.abspath(repo)),'dash-api','supabase'); a24=os.path.join(api,'024_hotleads.sql'); a25=os.path.join(api,'025_hotleads_back.sql')
@@ -127,7 +127,7 @@ def check_part12(repo):
     ok=('HLTrack' in sy and 'hl_touch_log' in sy and 'only an md5' in t24.lower()+sy.lower()) or ('HLTrack' in sy and 'md5' in t24)
     out['Count the calls']=('Pass' if ok else ('Hold' if sy else 'Blind'),'hl-sync.js HLTrack + 024 hl_touch_log/hl_open: every outgoing email carries one token; the address kept only as a hash','HLTrack %s · md5 address %s'%('HLTrack' in sy,'md5' in t24))
     ok="rpc('hl_handoff'" in sy and 'Confirm: send' in sy
-    out['Distribution']=('Pass' if ok else ('Hold' if sy else 'Blind'),'hl-sync.js: Hand to Dash CRM on rows at Proposal or Won, two presses, through hl_handoff','hand-off button %s'%ok)
+    out['Distribution']=('Pass' if ok else ('Hold' if sy else 'Blind'),'hl-sync.js: Hand to Dash Raptor on rows at Proposal or Won, two presses, through hl_handoff','hand-off button %s'%ok)
     ok='hltouch' in sb and 'Opens by market' in sb and 'Shared stages by market' in sb
     out['Day 1 customer']=('Pass' if ok else ('Hold' if sb else 'Blind'),'scoreboard.html: opens by market and week, shared stages by market','report sections %s'%ok)
     ok=bool(t25) and "when 'Won' then 'Won'" in t25 and "'legal' and new.kind = 'signature'" in t25 and "'portal' and new.kind = 'meeting'" in t25

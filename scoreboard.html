@@ -28,7 +28,7 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:18px}footer .ta
 <p><button id="bcsv">Download the by-market table (CSV)</button></p>
 </main>
 <footer><div class="tag">The Dash Starts Now!</div><div><b>R</b>espect · <b>I</b>ntegrity · <b>T</b>eamwork · <b>E</b>xcellence</div></footer>
-<script src="hl-ops.js?v=20261215j"></script>
+<script src="hl-ops.js?v=20261219r"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -88,14 +88,14 @@ fetch(API+'/api/public-config').then(function(r){return r.json()}).then(function
      var T0=(res[0].data||[]).map(function(x){return x.data}).filter(function(d){return d&&String(d.key).indexOf('TEST-')!==0}),T=T0.filter(function(d){return !!d.armed_at}),waiting=T0.length-T.length,R=(res[1].data||[]).map(function(x){return x.data});
      var byM={},byW={},tot={sent:0,opened:0,opens:0};
      T.forEach(function(d){var m=mk(d.page),w=wk(d.sent),o=+d.opens||0;[byM[m]=byM[m]||{sent:0,opened:0,opens:0},byW[w]=byW[w]||{sent:0,opened:0,opens:0},tot].forEach(function(a){a.sent++;a.opens+=o;if(o)a.opened++})});
-     var ST=['Reached','Replied','Meeting','Proposal','Won','Client','Handed to Dash CRM','Lost','Not now','Stopped'],sm={},st={};
+     var ST=['Reached','Replied','Meeting','Proposal','Won','Client','Handed to Dash Raptor','Lost','Not now','Stopped'],sm={},st={};
      R.forEach(function(d){var m=mk(d.page);sm[m]=sm[m]||{};sm[m][d.stage]=(sm[m][d.stage]||0)+1;st[d.stage]=(st[d.stage]||0)+1});
      var h='<b>Tracked emails sent:</b> '+tot.sent+' · <b>drafted, not yet sent:</b> '+waiting+' · <b>opened:</b> '+tot.opened+' ('+pct(tot.opened,tot.sent)+') · <b>image loads:</b> '+tot.opens+' · <b>rows with a shared stage:</b> '+R.length+'<br>';
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Opens by market</h3>'+table(['Market','Tracked','Opened','Open rate','Image loads'],Object.keys(byM).sort().map(function(m){var a=byM[m];return{c:[m,a.sent,a.opened,pct(a.opened,a.sent),a.opens]}}).concat([{tot:1,c:['All',tot.sent,tot.opened,pct(tot.opened,tot.sent),tot.opens]}]));
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Opens by week sent (weeks start Monday)</h3>'+table(['Week of','Tracked','Opened','Open rate'],Object.keys(byW).sort().map(function(w){var a=byW[w];return{c:[w,a.sent,a.opened,pct(a.opened,a.sent)]}}));
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Shared stages by market</h3>'+table(['Market'].concat(ST),Object.keys(sm).sort().map(function(m){return{c:[m].concat(ST.map(function(x){return sm[m][x]||0}))}}).concat([{tot:1,c:['All'].concat(ST.map(function(x){return st[x]||0}))}]));
      /* Item 617 · Velocity and return per hour: minutes recorded on each touch (composer open to send, a call from dial to return; dash-api 027) */
-     var TM=T0.filter(function(d){return +d.secs>0}),secs=TM.reduce(function(a,d){return a+(+d.secs)},0),hrs=secs/3600,won=(st['Won']||0)+(st['Client']||0),talk=(st['Reached']||0)+(st['Replied']||0)+(st['Meeting']||0)+(st['Proposal']||0)+won+(st['Handed to Dash CRM']||0);
+     var TM=T0.filter(function(d){return +d.secs>0}),secs=TM.reduce(function(a,d){return a+(+d.secs)},0),hrs=secs/3600,won=(st['Won']||0)+(st['Client']||0),talk=(st['Reached']||0)+(st['Replied']||0)+(st['Meeting']||0)+(st['Proposal']||0)+won+(st['Handed to Dash Raptor']||0);
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Velocity and return per hour</h3>';
      h+=TM.length?table(['Touches timed','Hours','Minutes per touch','Calls timed','Conversations per hour','Won or client per hour','Clients (paid)'],[{c:[TM.length,hrs.toFixed(2),(secs/60/TM.length).toFixed(1),TM.filter(function(d){return d.channel==='call'}).length,hrs?(talk/hrs).toFixed(2):'—',hrs?(won/hrs).toFixed(2):'—',st['Client']||0]}]):'<div class="mut">Blind: no touch has been timed yet. Times are recorded from the composer and from calls dialled on a market page while signed in.</div>';
      /* Item 618 · clicks (a person's click, after the send; link-scanner clicks in the first two minutes kept apart) and subject variants */
@@ -103,7 +103,7 @@ fetch(API+'/api/public-config').then(function(r){return r.json()}).then(function
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Clicks</h3>'+(T.length?table(['Tracked sent','Clicked by a person','Click rate','Clicks','Scanner clicks set apart'],[{c:[tot.sent,ck.clicked,pct(ck.clicked,tot.sent),ck.clicks,ck.scans]}]):'<div class="mut">No tracked email yet.</div>');
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Subject lines compared</h3>'+(Object.keys(byV).length?table(['Variant','Sent','Opened','Open rate','Clicked','Click rate'],Object.keys(byV).sort().map(function(v){var a=byV[v];return{c:[v,a.sent,a.opened,pct(a.opened,a.sent),a.clicked,pct(a.clicked,a.sent)]}})):'<div class="mut">No round has gone out with two subject lines yet.</div>');
      /* Item 618 · work by person: rows by owner and stage */
-     var byO={};R.forEach(function(d){var o=d.owner||'No owner set';var a=byO[o]=byO[o]||{rows:0,talking:0,won:0};a.rows++;if(['Reached','Replied','Meeting','Proposal','Handed to Dash CRM'].indexOf(d.stage)>-1)a.talking++;if(d.stage==='Won'||d.stage==='Client')a.won++});
+     var byO={};R.forEach(function(d){var o=d.owner||'No owner set';var a=byO[o]=byO[o]||{rows:0,talking:0,won:0};a.rows++;if(['Reached','Replied','Meeting','Proposal','Handed to Dash Raptor'].indexOf(d.stage)>-1)a.talking++;if(d.stage==='Won'||d.stage==='Client')a.won++});
      h+='<h3 style="font-size:14px;margin:12px 0 4px">Work by person</h3>'+(R.length?table(['Owner','Rows with a shared stage','In conversation','Won or client'],Object.keys(byO).sort().map(function(o){var a=byO[o];return{c:[o,a.rows,a.talking,a.won]}})):'<div class="mut">No row has a shared stage yet.</div>');
      if(!T.length)h+='<div class="mut">No tracked email yet: the first round carrying the open image starts the count.</div>';
      el.innerHTML=h;

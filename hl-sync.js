@@ -3,9 +3,9 @@
    this browser exactly as before. Once signed in, the stages set on this page are written to Dash Growth (kind hlrow, migration
    024_hotleads.sql) and the stages set on any other device are read back; row-level security decides who may read or write, and a
    stale write is refused by the database. Stage sharing carries only the company, its stage and the page it sits on. The one exception
-   is the hand-off: on a row at Proposal or Won, a signed-in member can press "Hand to Dash CRM" twice (press, then confirm), and only
+   is the hand-off: on a row at Proposal or Won, a signed-in member can press "Hand to Dash Raptor" twice (press, then confirm), and only
    then does that row's company, city, state, decision maker, phone and email go to the firm's own Dash Growth record (hl_handoff), which
-   the growth_to_crm link turns into a Dash CRM company and contact. Nothing is sent to anyone.
+   the growth_to_crm link turns into a Dash Raptor company and contact. Nothing is sent to anyone.
    Item 617: while signed in, the minutes a touch took are recorded (composer open to send; a call from dial to return). */
 (function () {
   var API = 'https://dash-api-steel.vercel.app', SB = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.js';
@@ -58,7 +58,7 @@
     var c = i >= 0 ? row.children[i] : null; return c ? c.textContent.replace(/\s+/g, ' ').trim() : '';
   }
   function clean(v) { return v && !/^(—|-|not published|none)$/i.test(v) ? v : null; }
-  function handoffs() {   // "Hand to Dash CRM" on rows at Proposal or Won: two presses, then hl_handoff
+  function handoffs() {   // "Hand to Dash Raptor" on rows at Proposal or Won: two presses, then hl_handoff
     var css = document.createElement('style');
     css.textContent = '.hl-ho{display:block;margin-top:4px;background:transparent;border:1px solid #5ec97a;color:#5ec97a;border-radius:6px;padding:2px 6px;font:11px system-ui;cursor:pointer}.hl-ho[disabled]{opacity:.6;cursor:default}';
     document.head.appendChild(css);
@@ -66,17 +66,17 @@
     Array.prototype.forEach.call(document.querySelectorAll('#tb tr'), function (r) {
       var strong = r.querySelector('td:nth-child(2) strong'), sel = r.querySelector('select.dr-st'); if (!strong || !sel) return;
       var co = strong.textContent.trim(), b = document.createElement('button'), armed = false; b.type = 'button'; b.className = 'hl-ho';
-      function show() { var s = store()[co] || {}, done = s.stage === 'Handed to Dash CRM' || sel.value === 'Handed to Dash CRM';
+      function show() { var s = store()[co] || {}, done = /^Handed to Dash (Raptor|CRM)$/.test(s.stage || '') || /^Handed to Dash (Raptor|CRM)$/.test(sel.value || '');   // a row handed before the rename (19 Dec 2026) still reads as handed
         b.style.display = (done || sel.value === 'Proposal' || sel.value === 'Won') ? 'block' : 'none';
-        b.textContent = done ? 'In Dash CRM' : 'Hand to Dash CRM'; b.disabled = done; armed = false; }
+        b.textContent = done ? 'In Dash Raptor' : 'Hand to Dash Raptor'; b.disabled = done; armed = false; }
       b.onclick = function () {
-        if (!armed) { armed = true; b.textContent = 'Confirm: send ' + co + ' to Dash CRM'; setTimeout(function () { if (armed) show(); }, 6000); return; }
+        if (!armed) { armed = true; b.textContent = 'Confirm: send ' + co + ' to Dash Raptor'; setTimeout(function () { if (armed) show(); }, 6000); return; }
         armed = false; b.disabled = true; b.textContent = 'Handing off…';
         var dm = clean(cell(r, 'Decision maker')), em = clean(cell(r, 'Email')), ph = clean(cell(r, 'Phone'));
         client.rpc('hl_handoff', { c: firm, pg: PAGE, k: co, d: { company: co, city: clean(cell(r, 'City')), state: stName,
           dm: dm, email: em && /@/.test(em) ? em : null, phone: ph, consent: 'business contact, HOT Leads' } }).then(function (res) {
           if (res.error) { b.disabled = false; b.textContent = 'Hand-off refused'; b.title = res.error.message; return; }
-          var s = store(); s[co] = Object.assign(s[co] || {}, { stage: 'Handed to Dash CRM', cloudAt: new Date().toISOString() });
+          var s = store(); s[co] = Object.assign(s[co] || {}, { stage: 'Handed to Dash Raptor', cloudAt: new Date().toISOString() });
           busy = true; ls(KEY, JSON.stringify(s)); busy = false; show();
         });
       };

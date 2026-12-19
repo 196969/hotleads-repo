@@ -83,7 +83,7 @@
   var STATE = { 'florida': 'FL', 'georgia': 'GA', 'south-carolina': 'SC', 'north-carolina': 'NC', 'tennessee': 'TN', 'virginia': 'VA', 'wisconsin': 'WI', 'iowa': 'IA', 'illinois': 'IL', 'new-jersey': 'NJ', 'indiana': 'IN',
     'kentucky': 'KY', 'utah': 'UT', 'missouri': 'MO', 'minnesota': 'MN', 'oregon': 'OR', 'new-york': 'NY', 'michigan': 'MI', 'california': 'CA', 'ohio': 'OH', 'washington': 'WA', 'las-vegas': 'NV', 'colorado': 'CO', 'arizona': 'AZ', 'pennsylvania': 'PA', 'texas': 'TX' };
   function dashStatus(r) {
-    var s = r.m.stage; if (s === 'Proposal' || s === 'Won' || s === 'Client') return 'Handed to Dash CRM'; if (s === 'Meeting') return 'Meeting'; if (s === 'Lost' || s === 'Parked') return 'Not now';
+    var s = r.m.stage; if (s === 'Proposal' || s === 'Won' || s === 'Client') return 'Handed to Dash Raptor'; if (s === 'Meeting') return 'Meeting'; if (s === 'Lost' || s === 'Parked') return 'Not now';
     if (r.m.seq) return 'Contacted'; return 'Target';
   }
   function dashIntent(r) { var s = r.m.stage; if (s === 'Meeting' || s === 'Proposal' || s === 'Won') return 'Asked for a call'; if (s === 'Reached') return 'Replied'; return 'None'; }
