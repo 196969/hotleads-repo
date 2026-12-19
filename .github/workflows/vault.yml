@@ -1,0 +1,31 @@
+# Item 639 (19 Dec 2026): the private HOT Leads repository publishes its pages and data files into the firm's store (Supabase
+# hl_vault) through dash-api. GitHub's own OIDC token proves the upload comes from this repository's main branch; no key is stored
+# anywhere. The gate's integrity stops must clear first. Runs only in the private repository.
+name: Vault
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: vault-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.repository == '196969/hotleads-private'
+    name: Gate, then publish to the firm's store
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gate — the integrity stops (a stop fails the run and nothing is published)
+        run: python3 gate.py check
+      - name: Publish changed files to the firm's store
+        run: python3 vault_publish.py
