@@ -363,7 +363,7 @@
    "status": "Unverified"
   },
   "22": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -376,14 +376,20 @@
      "date": "2026-12-03",
      "address": "rrudolph@rudolphfoods.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "rrudolph@rudolphfoods.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Rudolph Foods",
@@ -513,7 +519,7 @@
    "status": "Verified"
   },
   "32": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -534,13 +540,24 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-17",
+     "by": "tracker",
+     "note": "non-delivery"
+    },
+    {
+     "code": "suppressed",
+     "date": "2026-12-23",
+     "by": "tracker",
+     "note": "address on the hashed suppression list: Bounced (undeliverable notices held in quarantine, 3 to 17 Dec)"
+    }
+   ],
+   "terminal": {
+    "state": "suppressed",
+    "reason": "Bounced (undeliverable notices held in quarantine, 3 to 17 Dec)",
+    "date": "2026-12-23"
    },
    "company": "Austin Industries",
    "ground": "Construction & Specialty Trades",

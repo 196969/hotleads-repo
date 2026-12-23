@@ -90,7 +90,7 @@
    "status": "Verified"
   },
   "8": {
-   "source": "BD Tracker V3 line read 2026-12-19",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -105,13 +105,18 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
-   "terminal": null,
-   "next": "2026-12-17",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-10",
+     "by": "tracker",
+     "note": "non-delivery; address removed and held on the hashed suppression list"
+    }
+   ],
+   "terminal": {
+    "state": "bounced",
+    "reason": "address bounced and was removed",
+    "date": "2026-12-10"
    },
    "company": "The Knapheide Manufacturing Company",
    "ground": "Truck bodies / work-truck equipment · manufacturing",
@@ -267,7 +272,7 @@
    "status": "Verified"
   },
   "26": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -280,14 +285,20 @@
      "date": "2026-12-03",
      "address": "delene.bane@meoi.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "delene.bane@meoi.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Martin Equipment of Illinois, Inc.",
@@ -503,7 +514,7 @@
    "status": "Verified"
   },
   "40": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -516,14 +527,20 @@
      "date": "2026-12-03",
      "address": "mkoenig@koenigbody.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "mkoenig@koenigbody.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Koenig Body & Equipment, Inc.",
@@ -536,7 +553,7 @@
    "status": "Verified"
   },
   "41": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -549,14 +566,20 @@
      "date": "2026-12-03",
      "address": "mwilliams@alucasiron.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "mwilliams@alucasiron.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "A. Lucas & Sons Steel",
@@ -569,7 +592,7 @@
    "status": "Verified"
   },
   "42": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -582,14 +605,20 @@
      "date": "2026-12-03",
      "address": "jknepp@jtecindustries.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "jknepp@jtecindustries.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "JTEC Industries, Inc.",
@@ -602,7 +631,7 @@
    "status": "Verified"
   },
   "43": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -615,14 +644,20 @@
      "date": "2026-12-03",
      "address": "lhampton@hamptonsshowrooms.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "lhampton@hamptonsshowrooms.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Hampton Distributing Co.",
@@ -635,7 +670,7 @@
    "status": "Verified"
   },
   "53": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -648,14 +683,20 @@
      "date": "2026-12-03",
      "address": "dave.marcucci@gonnella.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "dave.marcucci@gonnella.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Gonnella Baking Company",
@@ -779,7 +820,7 @@
    "status": "Verified"
   },
   "61": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -792,14 +833,20 @@
      "date": "2026-12-03",
      "address": "art.velasquez@aztecafoods.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "art.velasquez@aztecafoods.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-08",
+   "next": "2026-12-15",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Azteca Foods, Inc.",
@@ -812,7 +859,7 @@
    "status": "Verified"
   },
   "62": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -825,14 +872,20 @@
      "date": "2026-12-03",
      "address": "rsierra@el-milagro.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "rsierra@el-milagro.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "El Milagro, Inc.",
@@ -1259,7 +1312,7 @@
    "status": "Unverified"
   },
   "80": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -1272,14 +1325,20 @@
      "date": "2026-12-03",
      "address": "cdamm@rsd-construction.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "cdamm@rsd-construction.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "RSD Construction",

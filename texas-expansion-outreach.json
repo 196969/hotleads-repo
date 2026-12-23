@@ -24,7 +24,7 @@
  "built": "ledger.py build from the rows of texas-expansion.html; zero web reads",
  "rows": {
   "1": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -37,14 +37,20 @@
      "date": "2026-12-03",
      "address": "mkiolbassa@kiolbassa.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "mkiolbassa@kiolbassa.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Kiolbassa Smoked Meats (Kiolbassa Provision Co.)",
@@ -609,7 +615,7 @@
    "status": "Unverified"
   },
   "63": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -622,14 +628,20 @@
      "date": "2026-12-03",
      "address": "rrivers@freightflex.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "rrivers@freightflex.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Freight Flex",
@@ -675,7 +687,7 @@
    "status": "Unverified"
   },
   "65": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -688,14 +700,20 @@
      "date": "2026-12-03",
      "address": "dru@innovativegummies.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "dru@innovativegummies.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Innovative Life Sciences",
@@ -774,7 +792,7 @@
    "status": "Verified"
   },
   "68": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -787,14 +805,20 @@
      "date": "2026-12-03",
      "address": "tcurrier@maverickpwr.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "tcurrier@maverickpwr.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Maverick Power",
@@ -807,7 +831,7 @@
    "status": "Verified"
   },
   "70": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -820,14 +844,20 @@
      "date": "2026-12-03",
      "address": "markus@nutraboundlabs.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "markus@nutraboundlabs.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Nutrabound Labs",
@@ -939,7 +969,7 @@
    "status": "Unverified"
   },
   "74": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-23",
    "touches": [
     {
      "n": 1,
@@ -952,14 +982,20 @@
      "date": "2026-12-03",
      "address": "kreynolds@tomballcontrols.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-21",
+     "address": "kreynolds@tomballcontrols.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Tomball Controls",
