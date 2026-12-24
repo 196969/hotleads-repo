@@ -140,7 +140,7 @@
    "status": "Verified"
   },
   "10": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -153,14 +153,20 @@
      "date": "2026-12-16",
      "address": "info@nudo.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "info@nudo.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Nudo Products, Inc.",
@@ -329,7 +335,7 @@
    "status": "Verified"
   },
   "29": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -342,14 +348,20 @@
      "date": "2026-12-03",
      "address": "bfoster@birkeys.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "bfoster@birkeys.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Birkey's Farm Store, Inc.",
@@ -823,7 +835,7 @@
    "status": "Verified"
   },
   "59": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -836,14 +848,20 @@
      "date": "2026-12-14",
      "address": "johnfellowes@fellowes.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "johnfellowes@fellowes.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fellowes Brands",
@@ -973,7 +991,7 @@
    "status": "Verified"
   },
   "64": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -986,14 +1004,20 @@
      "date": "2026-12-14",
      "address": "soscannlain@fortunefishco.net",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "soscannlain@fortunefishco.net",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fortune Fish & Gourmet",

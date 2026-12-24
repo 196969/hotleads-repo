@@ -637,7 +637,7 @@
    "status": "Verified"
   },
   "21": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -650,15 +650,21 @@
      "date": "2026-12-14",
      "address": "mvenson@fmxtruck.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "mvenson@fmxtruck.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "FMX, Inc.",

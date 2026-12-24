@@ -312,7 +312,7 @@
    "status": "Verified"
   },
   "53": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -325,14 +325,20 @@
      "date": "2026-12-03",
      "address": "jason@blacklabelingredients.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "jason@blacklabelingredients.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Black Label Ingredients",

@@ -1900,7 +1900,7 @@
    "status": "Verified"
   },
   "55": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1911,6 +1911,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "customercare@tervis.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
      "address": "customercare@tervis.com",
      "by": "tracker"
     }
@@ -1927,10 +1933,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Tervis",
@@ -2246,7 +2252,7 @@
    "status": "Verified"
   },
   "65": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -2259,15 +2265,21 @@
      "date": "2026-12-16",
      "address": "Guestservices@abcfws.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "Guestservices@abcfws.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "ABC Fine Wine & Spirits",
@@ -3994,7 +4006,7 @@
    "status": "Unverified"
   },
   "115": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -4005,6 +4017,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "info@wishfarms.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
      "address": "info@wishfarms.com",
      "by": "tracker"
     }
@@ -4021,10 +4039,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Wish Farms",
