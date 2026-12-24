@@ -251,7 +251,7 @@
    "status": "Verified"
   },
   "7": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -264,15 +264,21 @@
      "date": "2026-12-14",
      "address": "jeff@schwendinc.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "jeff@schwendinc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Schwend, Inc.",
@@ -665,7 +671,7 @@
    "status": "Verified"
   },
   "22": {
-   "source": "BD Tracker V3 line read 2026-12-19",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -678,15 +684,28 @@
      "date": "2026-12-10",
      "address": "gianni@primelinedist.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "gianni@primelinedist.com",
+     "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "bounced",
+     "date": "2026-12-23",
+     "by": "tracker",
+     "note": "non-delivery"
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-17",
+   "next": "2026-12-24",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Prime Line Distributors",

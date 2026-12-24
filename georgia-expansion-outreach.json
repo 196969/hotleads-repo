@@ -57,7 +57,7 @@
    "status": "Unverified"
   },
   "2": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -70,14 +70,20 @@
      "date": "2026-12-15",
      "address": "sedens@foutsbrosinc.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "sedens@foutsbrosinc.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fouts Bros",
@@ -90,7 +96,7 @@
    "status": "Verified"
   },
   "3": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -103,14 +109,20 @@
      "date": "2026-12-15",
      "address": "davidkd@kasonind.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "davidkd@kasonind.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Kason Industries",
@@ -123,7 +135,7 @@
    "status": "Verified"
   },
   "4": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -136,14 +148,20 @@
      "date": "2026-12-15",
      "address": "scott.rasplicka@deltametals.net",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "scott.rasplicka@deltametals.net",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Delta Metals",
@@ -273,7 +291,7 @@
    "status": "Verified"
   },
   "11": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -286,14 +304,20 @@
      "date": "2026-12-15",
      "address": "brad@werenuts.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "brad@werenuts.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Ellis Bros. Pecans",
@@ -339,7 +363,7 @@
    "status": "Unverified"
   },
   "13": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -352,14 +376,20 @@
      "date": "2026-12-15",
      "address": "customerservice@braswells.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "customerservice@braswells.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Braswell's Food Company",
@@ -438,7 +468,7 @@
    "status": "Unverified"
   },
   "18": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -451,14 +481,20 @@
      "date": "2026-12-15",
      "address": "tyc18@custombeverageconcepts.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "tyc18@custombeverageconcepts.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Custom Beverage Concepts",
@@ -471,7 +507,7 @@
    "status": "Verified"
   },
   "19": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -484,14 +520,20 @@
      "date": "2026-12-15",
      "address": "info@savannahcandy.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "info@savannahcandy.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Savannah Candy Kitchen",
@@ -504,7 +546,7 @@
    "status": "Verified"
   },
   "20": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -517,14 +559,20 @@
      "date": "2026-12-16",
      "address": "CustomerService@riverstreetsweets.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "CustomerService@riverstreetsweets.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "River Street Sweets",
@@ -767,7 +815,7 @@
    "status": "Unverified"
   },
   "37": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -780,14 +828,20 @@
      "date": "2026-12-15",
      "address": "blakedasher@grfarms.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "blakedasher@grfarms.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "G&R Farms",
@@ -1097,7 +1151,7 @@
    "status": "Unverified"
   },
   "51": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1110,14 +1164,20 @@
      "date": "2026-12-15",
      "address": "michael.malakhov@carpoollogistics.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "michael.malakhov@carpoollogistics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Carpool Logistics",
@@ -1295,7 +1355,7 @@
    "status": "Unverified"
   },
   "60": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1308,14 +1368,20 @@
      "date": "2026-12-15",
      "address": "ewilliams@unifieddefense.us",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "ewilliams@unifieddefense.us",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Unified Defense",

@@ -57,7 +57,7 @@
    "status": "Verified"
   },
   "15": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -70,14 +70,20 @@
      "date": "2026-12-15",
      "address": "ssimon@fifthgroup.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "ssimon@fifthgroup.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fifth Group Restaurants",
@@ -90,7 +96,7 @@
    "status": "Verified"
   },
   "16": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -103,14 +109,20 @@
      "date": "2026-12-15",
      "address": "ramick@ctrxhs.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "ramick@ctrxhs.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Concentrics Restaurants",
@@ -222,7 +234,7 @@
    "status": "Verified"
   },
   "23": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -235,14 +247,20 @@
      "date": "2026-12-15",
      "address": "meconomos@eaglerocks.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "meconomos@eaglerocks.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Eagle Rock Distributing",
@@ -255,7 +273,7 @@
    "status": "Verified"
   },
   "24": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -268,14 +286,20 @@
      "date": "2026-12-15",
      "address": "dhertz@udiga.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "dhertz@udiga.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "United Distributors",
@@ -387,7 +411,7 @@
    "status": "Unverified"
   },
   "30": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -400,14 +424,20 @@
      "date": "2026-12-15",
      "address": "johnwright@fieldale.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "johnwright@fieldale.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fieldale Farms",
@@ -420,7 +450,7 @@
    "status": "Verified"
   },
   "36": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -433,14 +463,20 @@
      "date": "2026-12-15",
      "address": "INFO@CRIDERFOODS.COM",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "INFO@CRIDERFOODS.COM",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Crider Foods",
@@ -519,7 +555,7 @@
    "status": "Unverified"
   },
   "44": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -532,14 +568,20 @@
      "date": "2026-12-15",
      "address": "adam@ccbeerco.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "adam@ccbeerco.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Creature Comforts Brewing",
@@ -585,7 +627,7 @@
    "status": "Verified"
   },
   "46": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -598,14 +640,20 @@
      "date": "2026-12-15",
      "address": "nick@wildheavenbeer.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "nick@wildheavenbeer.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Wild Heaven Beer",
@@ -684,7 +732,7 @@
    "status": "Verified"
   },
   "70": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -697,14 +745,20 @@
      "date": "2026-12-15",
      "address": "cookies@byrdsfamous.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "cookies@byrdsfamous.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Byrd Cookie Company",
@@ -717,7 +771,7 @@
    "status": "Verified"
   },
   "71": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -730,14 +784,20 @@
      "date": "2026-12-15",
      "address": "ted@savannahbee.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "ted@savannahbee.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Savannah Bee Company",
@@ -849,7 +909,7 @@
    "status": "Verified"
   },
   "80": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -862,14 +922,20 @@
      "date": "2026-12-15",
      "address": "hgordon@newsouthconstruction.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "hgordon@newsouthconstruction.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "New South Construction",
@@ -915,7 +981,7 @@
    "status": "Downgraded"
   },
   "82": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -928,14 +994,20 @@
      "date": "2026-12-15",
      "address": "experiencebuilder@winter-construction.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "experiencebuilder@winter-construction.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Winter Construction",
@@ -1047,7 +1119,7 @@
    "status": "Verified"
   },
   "90": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1060,14 +1132,20 @@
      "date": "2026-12-15",
      "address": "sean@garbuttconstruction.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "sean@garbuttconstruction.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Garbutt Construction",
@@ -1178,7 +1256,7 @@
    "status": "Verified"
   },
   "101": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1191,14 +1269,20 @@
      "date": "2026-12-15",
      "address": "contact@clevelandgroup.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "contact@clevelandgroup.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Cleveland Electric",
@@ -1277,7 +1361,7 @@
    "status": "Verified"
   },
   "104": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1290,14 +1374,20 @@
      "date": "2026-12-15",
      "address": "Contactus@bkimechanical.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "Contactus@bkimechanical.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Batchelor & Kimball",
@@ -1310,7 +1400,7 @@
    "status": "Verified"
   },
   "108": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1323,14 +1413,20 @@
      "date": "2026-12-15",
      "address": "dgarcia@cwmatthews.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "dgarcia@cwmatthews.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "CW Matthews Contracting",
@@ -1343,7 +1439,7 @@
    "status": "Verified"
   },
   "109": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1356,14 +1452,20 @@
      "date": "2026-12-15",
      "address": "sbriscoe@ersnell.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "sbriscoe@ersnell.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "E.R. Snell Contractor",
@@ -1409,7 +1511,7 @@
    "status": "Verified"
   },
   "111": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1422,14 +1524,20 @@
      "date": "2026-12-15",
      "address": "matt.wardlaw@baldwin-paving.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "matt.wardlaw@baldwin-paving.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Baldwin Paving",
@@ -1475,7 +1583,7 @@
    "status": "Unverified"
   },
   "127": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1488,14 +1596,20 @@
      "date": "2026-12-15",
      "address": "wesleye@jimellis.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "wesleye@jimellis.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Jim Ellis Automotive",
@@ -1541,7 +1655,7 @@
    "status": "Verified"
   },
   "135": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1554,14 +1668,20 @@
      "date": "2026-12-15",
      "address": "vvoyles@edvoyles.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "vvoyles@edvoyles.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Ed Voyles Automotive",
@@ -1607,7 +1727,7 @@
    "status": "Verified"
   },
   "140": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1620,14 +1740,20 @@
      "date": "2026-12-15",
      "address": "tommy.martin@miltonmartintoyota.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "tommy.martin@miltonmartintoyota.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Milton Martin Toyota",
@@ -1673,7 +1799,7 @@
    "status": "Verified"
   },
   "143": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1686,14 +1812,20 @@
      "date": "2026-12-16",
      "address": "sales@beasleygroup.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "sales@beasleygroup.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Beasley Forest Products",
@@ -1837,7 +1969,7 @@
    "status": "Verified"
   },
   "156": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1850,14 +1982,20 @@
      "date": "2026-12-15",
      "address": "lawton@pearsonfarm.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "lawton@pearsonfarm.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Pearson Farm",

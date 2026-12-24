@@ -24,7 +24,7 @@
  "built": "ledger.py build from the rows of florida.html; zero web reads",
  "rows": {
   "1": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -35,6 +35,12 @@
     {
      "n": 2,
      "date": "2026-12-06",
+     "address": "sales@invictawatch.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
      "address": "sales@invictawatch.com",
      "by": "tracker"
     }
@@ -51,10 +57,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Invicta Watch Group",
@@ -1363,7 +1369,7 @@
    "status": "Verified"
   },
   "37": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1374,6 +1380,12 @@
     {
      "n": 2,
      "date": "2026-12-03",
+     "address": "info@fulfillmenthubusa.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
      "address": "info@fulfillmenthubusa.com",
      "by": "tracker"
     }
@@ -1390,10 +1402,10 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
+   "next": "2026-12-14",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Fulfillment Hub USA",
@@ -1436,7 +1448,7 @@
    "status": "Unverified"
   },
   "40": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1449,15 +1461,21 @@
      "date": "2026-12-14",
      "address": "pfanjul@floridacrystals.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "pfanjul@floridacrystals.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Florida Crystals",
@@ -1470,7 +1488,7 @@
    "status": "Verified"
   },
   "41": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1483,15 +1501,21 @@
      "date": "2026-12-14",
      "address": "anthony@vigo-alessi.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-24",
+     "address": "anthony@vigo-alessi.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Vigo Importing",
@@ -1553,7 +1577,7 @@
    "status": "Verified"
   },
   "43": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -1566,15 +1590,21 @@
      "date": "2026-12-14",
      "address": "ronpetrini@greatbaybud.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "ronpetrini@greatbaybud.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Great Bay Distributors",
@@ -2409,7 +2439,7 @@
    "status": "Verified"
   },
   "73": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -2420,6 +2450,12 @@
     {
      "n": 2,
      "date": "2026-12-16",
+     "address": "info@bsfseafood.com",
+     "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
      "address": "info@bsfseafood.com",
      "by": "tracker"
     }
@@ -2433,17 +2469,17 @@
     },
     {
      "code": "bounced",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "by": "tracker",
      "note": "non-delivery"
     }
    ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Beaver Street Fisheries",
@@ -3311,7 +3347,7 @@
    "status": "Unverified"
   },
   "97": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-24",
    "touches": [
     {
      "n": 1,
@@ -3324,15 +3360,21 @@
      "date": "2026-12-14",
      "address": "laurieb@browndistributing.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-23",
+     "address": "laurieb@browndistributing.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Brown Distributing",
