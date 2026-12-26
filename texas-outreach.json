@@ -336,7 +336,7 @@
    "status": "Verified"
   },
   "20": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -349,14 +349,20 @@
      "date": "2026-12-14",
      "address": "donnydemarie@cameronashleybp.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "donnydemarie@cameronashleybp.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Cameron Ashley Building Products",
@@ -1043,7 +1049,7 @@
    "status": "Verified"
   },
   "52": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1056,14 +1062,20 @@
      "date": "2026-12-14",
      "address": "whodges@cadencemcshane.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "whodges@cadencemcshane.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Cadence McShane Construction",
@@ -1076,7 +1088,7 @@
    "status": "Unverified"
   },
   "53": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1089,14 +1101,20 @@
      "date": "2026-12-14",
      "address": "moswald@hill-wilkinson.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "moswald@hill-wilkinson.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-20",
+   "next": "2026-12-27",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Hill & Wilkinson",
@@ -1376,7 +1394,7 @@
    "status": "Verified"
   },
   "70": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1389,14 +1407,20 @@
      "date": "2026-12-03",
      "address": "parmerlee@goldenchick.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "parmerlee@goldenchick.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Golden Chick",
@@ -1448,7 +1472,7 @@
    "status": "Verified"
   },
   "80": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1461,14 +1485,20 @@
      "date": "2026-12-14",
      "address": "ctrowbridge@bellnunnally.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "ctrowbridge@bellnunnally.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Bell Nunnally & Martin",
@@ -1514,7 +1544,7 @@
    "status": "Reclassified"
   },
   "83": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1527,14 +1557,20 @@
      "date": "2026-12-14",
      "address": "larry.carbo@chamberlainlaw.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "larry.carbo@chamberlainlaw.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Chamberlain Hrdlicka",
@@ -1547,7 +1583,7 @@
    "status": "Reclassified"
   },
   "84": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1560,14 +1596,20 @@
      "date": "2026-12-14",
      "address": "gcokinos@cokinoslaw.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "gcokinos@cokinoslaw.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Cokinos Young",
@@ -1835,7 +1877,7 @@
    "status": "Unverified"
   },
   "98": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1848,14 +1890,20 @@
      "date": "2026-12-14",
      "address": "jrichards@ffex.net",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "jrichards@ffex.net",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "FFE Transportation",
@@ -2090,7 +2138,7 @@
    "status": "Verified"
   },
   "112": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -2103,14 +2151,20 @@
      "date": "2026-12-16",
      "address": "stacivoll@texasaromatics.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "stacivoll@texasaromatics.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Texas Aromatics",

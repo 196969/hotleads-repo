@@ -297,7 +297,7 @@
    "status": "Verified"
   },
   "13": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -310,14 +310,20 @@
      "date": "2026-12-14",
      "address": "kwichelt@searsseating.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "kwichelt@searsseating.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-20",
+   "next": "2026-12-27",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sears Manufacturing",
@@ -1795,7 +1801,7 @@
    "status": "Verified"
   },
   "90": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1808,14 +1814,20 @@
      "date": "2026-12-14",
      "address": "bleman@samleman.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "bleman@samleman.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sam Leman Automotive",
@@ -2817,7 +2829,7 @@
    "status": "Verified"
   },
   "126": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -2830,14 +2842,20 @@
      "date": "2026-12-16",
      "address": "support@planooutdoors.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "support@planooutdoors.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Plano Molding",
@@ -2928,7 +2946,7 @@
    "status": "Verified"
   },
   "132": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -2941,14 +2959,20 @@
      "date": "2026-12-14",
      "address": "tim.oconnor@teasdalefoods.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "tim.oconnor@teasdalefoods.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Teasdale Latin Foods",
@@ -3312,7 +3336,7 @@
    "status": "Verified"
   },
   "156": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -3325,14 +3349,20 @@
      "date": "2026-12-14",
      "address": "mikeb@rspepsi.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "mikeb@rspepsi.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Refreshment Services Pepsi",
@@ -5166,7 +5196,7 @@
    "status": "Verified"
   },
   "258": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -5179,14 +5209,20 @@
      "date": "2026-12-14",
      "address": "katrina@vosgeschocolate.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "katrina@vosgeschocolate.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Vosges Haut-Chocolat",
@@ -6117,7 +6153,7 @@
    "status": "Reclassified"
   },
   "291": {
-   "source": "BD Tracker V3 line read 2026-11-25",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -6130,14 +6166,20 @@
      "date": "2026-12-03",
      "address": "mgallegos@portebrown.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "mgallegos@portebrown.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-09",
+   "next": "2026-12-16",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Porte Brown",
@@ -8000,7 +8042,7 @@
    "status": "Unverified"
   },
   "378": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -8013,14 +8055,20 @@
      "date": "2026-12-14",
      "address": "graham.allen@sloan.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "graham.allen@sloan.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-21",
+   "next": "2026-12-28",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Sloan Valve Company",
@@ -8333,7 +8381,7 @@
    "status": "Verified"
   },
   "396": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -8346,14 +8394,20 @@
      "date": "2026-12-16",
      "address": "jlang@garylangauto.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "jlang@garylangauto.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Gary Lang Auto Group",

@@ -24,7 +24,7 @@
  "built": "ledger.py build from the rows of georgia-expansion.html; zero web reads",
  "rows": {
   "1": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -37,14 +37,20 @@
      "date": "2026-12-15",
      "address": "cball@wcbradley.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "cball@wcbradley.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "W.C. Bradley Co.",
@@ -330,7 +336,7 @@
    "status": "Verified"
   },
   "12": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -343,14 +349,20 @@
      "date": "2026-12-15",
      "address": "nutty@sowega.net",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "nutty@sowega.net",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Merritt Pecan Company",
@@ -435,7 +447,7 @@
    "status": "Unverified"
   },
   "16": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -448,14 +460,20 @@
      "date": "2026-12-15",
      "address": "hugh@carrollssausage.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "hugh@carrollssausage.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Carroll's Sausage & Country Store",
@@ -585,7 +603,7 @@
    "status": "Verified"
   },
   "21": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -598,14 +616,20 @@
      "date": "2026-12-15",
      "address": "roland.neel@mrsgriffins.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "roland.neel@mrsgriffins.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Mrs. Griffin's",
@@ -920,7 +944,7 @@
    "status": "Verified"
   },
   "41": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -933,14 +957,20 @@
      "date": "2026-12-15",
      "address": "patsy@hillsideorchard.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "patsy@hillsideorchard.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Hillside Orchard Farms",
@@ -986,7 +1016,7 @@
    "status": "Unverified"
   },
   "43": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -999,14 +1029,20 @@
      "date": "2026-12-15",
      "address": "orders@georgiaolivefarms.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "orders@georgiaolivefarms.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Georgia Olive Farms",
@@ -1019,7 +1055,7 @@
    "status": "Unverified"
   },
   "44": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1032,14 +1068,20 @@
      "date": "2026-12-15",
      "address": "jfoster@georgiagrinders.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "jfoster@georgiagrinders.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Georgia Grinders",
@@ -1085,7 +1127,7 @@
    "status": "Unverified"
   },
   "48": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1098,14 +1140,20 @@
      "date": "2026-12-15",
      "address": "info@beautifulbrinysea.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "info@beautifulbrinysea.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Beautiful Briny Sea",

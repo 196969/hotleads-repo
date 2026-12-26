@@ -1030,7 +1030,7 @@
    "status": "Verified"
   },
   "65": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1043,14 +1043,20 @@
      "date": "2026-12-14",
      "address": "stevet@testaproduce.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "stevet@testaproduce.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-20",
+   "next": "2026-12-27",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "Testa Produce, Inc.",
@@ -1456,7 +1462,7 @@
    "status": "Unverified"
   },
   "82": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-26",
    "touches": [
     {
      "n": 1,
@@ -1469,14 +1475,20 @@
      "date": "2026-12-16",
      "address": "info@bitco.com",
      "by": "tracker"
+    },
+    {
+     "n": 3,
+     "date": "2026-12-25",
+     "address": "info@bitco.com",
+     "by": "tracker"
     }
    ],
    "dispositions": [],
    "terminal": null,
-   "next": "2026-12-23",
+   "next": "2026-12-30",
    "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
+    "n": 4,
+    "label": "A short, direct ask",
     "channel": "email"
    },
    "company": "BITCO Insurance Companies (Old Republic Bitco)",
