@@ -165,6 +165,8 @@ def plan(rec):
     if any(d.get('code') == 'reply' for d in rec.get('dispositions', [])):
         rec['stage'] = 'Reached'   # a person answered: the sequence stops and the row is worked by hand (and handed to Dash Growth)
         return
+    if any(d.get('code') == 'hold' and d.get('by') == 'human' for d in rec.get('dispositions', [])):
+        return   # Item 646: a row held by ruling asks for no next touch until the hold is taken off
     if rec.get('terminal') or not rec['touches']:
         return
     first = next((t['date'] for t in rec['touches'] if t['n'] == 1), None)

@@ -73,7 +73,7 @@
    "status": "Verified"
   },
   "2": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -88,7 +88,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Call first, no email yet: company stays a prospect; email held because the address on file is a purchase-order inbox (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "earlier": [
     {
@@ -100,12 +107,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Badia Spices",
    "ground": "Food import/mfg · Southeast FL",
    "dm": "Joseph “Pepe” Badia",
@@ -1448,7 +1449,7 @@
    "status": "Unverified"
   },
   "40": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1469,15 +1470,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Florida Crystals",
    "ground": "Sugar mfg/dist · Southeast FL",
    "dm": "J. Pepe Fanjul",
@@ -3505,7 +3507,7 @@
    "status": "Verified"
   },
   "100": {
-   "source": "BD Tracker V3 line read 2026-12-07",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -3520,7 +3522,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run well above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "earlier": [
     {
@@ -3532,12 +3541,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-07",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Arthrex",
    "ground": "Medical device mfg · founder-owned",
    "dm": "Reinhold D. Schmieding",
@@ -8050,7 +8053,7 @@
    "status": "Unverified"
   },
   "260": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -8071,15 +8074,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: part of Groundworks since December 2021 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Alpha Foundations",
    "ground": "",
    "dm": "Nick Blasco, General Manager (Src: page · 2026-10-31)",
@@ -8090,7 +8094,7 @@
    "status": "Unverified"
   },
   "261": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -8111,15 +8115,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: acquired by Distribution Solutions Group in September 2026 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-27",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "American Fasteners",
    "ground": "",
    "dm": "Manuel Benitez, Founder (Src: page · read 2026-10-31)",

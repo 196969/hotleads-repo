@@ -24,7 +24,7 @@
  "built": "ledger.py build from the rows of georgia-expansion.html; zero web reads",
  "rows": {
   "1": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -45,14 +45,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run well above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-30",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "W.C. Bradley Co.",
    "ground": "Manufacturing & Industrial",
    "dm": "Christopher M. Ball, CEO (non-family)",

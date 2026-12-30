@@ -1768,7 +1768,7 @@
    "status": "Verified"
   },
   "89": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1783,14 +1783,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: the address belongs to EP!C, a nonprofit, not the dealer this row describes (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-21",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Peoria: EP!C",
    "ground": "Office interiors/dealer · Peoria",
    "dm": "Widmer family",
@@ -4491,7 +4492,7 @@
    "status": "Verified"
   },
   "205": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -4506,14 +4507,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: farmer cooperative (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Topflight Grain",
    "ground": "Grain · co-op · Bement",
    "dm": "",
@@ -4557,7 +4559,7 @@
    "status": "Unverified"
   },
   "214": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -4572,14 +4574,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: owned by CC Industries since 2015 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "J.L. Clark",
    "ground": "Packaging · corporate · Rockford",
    "dm": "",
@@ -4668,7 +4671,7 @@
    "status": "Verified"
   },
   "227": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -4683,14 +4686,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: subsidiary of Ryerson, a public company (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Central Steel & Wire",
    "ground": "Distribution & Wholesale",
    "dm": "",
@@ -4773,7 +4777,7 @@
    "status": "Unverified"
   },
   "235": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -4794,14 +4798,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-30",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Uline",
    "ground": "Distribution & Wholesale",
    "dm": "",
@@ -6087,7 +6092,7 @@
    "status": "Verified"
   },
   "286": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -6102,14 +6107,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: CPA firm; a referral partner, not a client (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Miller Cooper & Co.",
    "ground": "Professional Services",
    "dm": "",
@@ -6120,7 +6126,7 @@
    "status": "Reclassified"
   },
   "290": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -6135,14 +6141,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: CPA firm; a referral partner, not a client (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Weiss & Company",
    "ground": "Professional Services",
    "dm": "",
@@ -6225,7 +6232,7 @@
    "status": "Reclassified"
   },
   "293": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -6246,14 +6253,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: CPA firm; a referral partner, not a client (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "CJBS",
    "ground": "Professional Services",
    "dm": "",
@@ -7228,7 +7236,7 @@
    "status": "Verified"
   },
   "341": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -7249,14 +7257,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Hill Mechanical Group",
    "ground": "Construction & Specialty Trades",
    "dm": "Jim (James B.) Hill II",
@@ -8576,7 +8585,7 @@
    "status": "Verified"
   },
   "410": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -8591,14 +8600,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: acquired by Lippert (LCI Industries) in April 2025 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Freedman Seating",
    "ground": "Manufacturing & Industrial",
    "dm": "Craig Freedman",

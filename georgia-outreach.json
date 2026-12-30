@@ -174,7 +174,7 @@
    "status": "Verified"
   },
   "20": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -195,14 +195,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Call first, no email yet: email held until a call to the restaurant confirms the current owner (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-30",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Community Q BBQ",
    "ground": "Multi-Site Retail",
    "dm": "— (Dave Roberts, Founder/Co-Owner, passed away unexpectedly in December 2024 — current ownership/successor not confirmed; restaurant continued normal operations per local news coverage)",
@@ -330,7 +331,7 @@
    "status": "Verified"
   },
   "25": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -345,14 +346,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: owned by McLane, a Berkshire Hathaway company (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Empire Distributors",
    "ground": "Distribution & Wholesale",
    "dm": "— (parent \"Kahn Ventures, Inc.\" acquired by McLane Company, a Berkshire Hathaway subsidiary, in 2010 — David Kahn & Michael Kahn, 3rd gen, remain President/CEO and active in operations, but ownership sits with Berkshire Hathaway)",
@@ -2457,7 +2459,7 @@
    "status": "Reclassified"
   },
   "194": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2472,14 +2474,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Kilpatrick Townsend",
    "ground": "Professional Services",
    "dm": "",
@@ -2529,7 +2532,7 @@
    "status": "Reclassified"
   },
   "204": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2544,14 +2547,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: division of Textron, a public company (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Textron Specialized Vehicles (E-Z-GO)",
    "ground": "Vehicles · public · Augusta",
    "dm": "",
@@ -2595,7 +2599,7 @@
    "status": "Unverified"
   },
   "213": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2610,14 +2614,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: owned by an investor group since 2024 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "GreenSky",
    "ground": "Fintech · acquired · Atlanta",
    "dm": "",

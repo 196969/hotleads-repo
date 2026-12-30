@@ -581,7 +581,7 @@
    "status": "Verified"
   },
   "33": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -602,14 +602,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: its 2026 ENR rank puts revenue above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-27",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Rogers-O’Brien Construction",
    "ground": "Construction & Specialty Trades",
    "dm": "Justin McAfee",
@@ -1277,7 +1278,7 @@
    "status": "Verified"
   },
   "67": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1298,14 +1299,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run well above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Cavender’s Boot City",
    "ground": "Multi-Site Retail",
    "dm": "Cavender family — sons Joe, Mike & Clay in day-to-day ops; CEO Steve Breen (professional, non-family)",
@@ -1811,7 +1813,7 @@
    "status": "Reclassified"
   },
   "92": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1826,14 +1828,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-21",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Hunt Consolidated",
    "ground": "Professional Services",
    "dm": "Hunter L. Hunt / Ray L. Hunt family",
@@ -1988,7 +1991,7 @@
    "status": "Verified"
   },
   "103": {
-   "source": "BD Tracker V3 line read 2026-12-24",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2009,14 +2012,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: division of a parent whose published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Ben E. Keith Beverages",
    "ground": "Distribution & Wholesale",
    "dm": "— (same enterprise as #1)",
@@ -2533,7 +2537,7 @@
    "status": "Verified"
   },
   "144": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2548,14 +2552,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: branch of a national company; decisions sit with the parent (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Southern Glazer’s Texas",
    "ground": "Distribution & Wholesale",
    "dm": "",
@@ -2566,7 +2571,7 @@
    "status": "Unverified"
   },
   "153": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2581,14 +2586,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: acquired by Prysmian in 2024 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Encore Wire",
    "ground": "Construction & Specialty Trades",
    "dm": "",
@@ -2599,7 +2605,7 @@
    "status": "Unverified"
   },
   "160": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2614,14 +2620,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: owned by The Sterling Group since December 2022 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Gulf Winds International",
    "ground": "Distribution & Wholesale",
    "dm": "— (acquired by The Sterling Group, Dec 2022; board-appointed CEO Sam Freni, Dec 2025)",
@@ -2632,7 +2639,7 @@
    "status": "Unverified"
   },
   "174": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2647,14 +2654,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: owned by Asbury Automotive, a public company, since 2020 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Park Place Dealerships",
    "ground": "Multi-Site Retail",
    "dm": "",
