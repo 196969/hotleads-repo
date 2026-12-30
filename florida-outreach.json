@@ -117,7 +117,7 @@
    "status": "Verified"
   },
   "3": {
-   "source": "BD Tracker V3 line read 2026-12-23",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -138,14 +138,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: one of the 25 largest private companies in Florida (Florida Trend, 2025) (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Quirch Foods",
    "ground": "Food distribution · Southeast FL",
    "dm": "Frank Grande",
@@ -479,7 +480,7 @@
    "status": "Verified"
   },
   "12": {
-   "source": "BD Tracker V3 line read 2026-12-23",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -500,7 +501,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: publicly traded (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "earlier": [
     {
@@ -512,12 +520,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Fresh Del Monte Produce",
    "ground": "Produce import · Southeast FL",
    "dm": "Danny Dumas",
@@ -607,7 +609,7 @@
    "status": "Verified"
   },
   "16": {
-   "source": "BD Tracker V3 line read 2026-12-18",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -628,7 +630,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: publicly traded (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "earlier": [
     {
@@ -640,12 +649,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "National Beverage (LaCroix)",
    "ground": "Beverage mfg · Southeast FL",
    "dm": "Nick A. Caporella",
@@ -671,7 +674,7 @@
    "status": "Unverified"
   },
   "18": {
-   "source": "BD Tracker V3 line read 2026-12-18",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -692,7 +695,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: publicly traded (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "callSheet": {
     "reason": "unsourced address — call the published number to confirm or replace it; address kept and flagged",
@@ -709,12 +719,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Watsco",
    "ground": "HVAC distribution · Southeast FL",
    "dm": "Albert H. Nahmad",
@@ -983,7 +987,7 @@
    "status": "Verified"
   },
   "26": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1004,15 +1008,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "JM Family Enterprises",
    "ground": "Auto distribution · Southeast FL",
    "dm": "Dan Chait",
@@ -1038,7 +1043,7 @@
    "status": "Verified"
   },
   "28": {
-   "source": "BD Tracker V3 line read 2026-12-18",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1059,7 +1064,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: publicly traded (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "callSheet": {
     "reason": "unsourced address — call the published number to confirm or replace it; address kept and flagged",
@@ -1076,12 +1088,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "HEICO",
    "ground": "Aerospace parts mfg · Southeast FL",
    "dm": "Eric A. & Victor H. Mendelson",
@@ -1704,7 +1710,7 @@
    "status": "Unverified"
   },
   "48": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1725,15 +1731,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: one of the 25 largest private companies in Florida (Florida Trend, 2025) (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Rooms To Go",
    "ground": "Furniture retail/dist · Tampa Bay",
    "dm": "Jeffrey Seaman",
@@ -1774,7 +1781,7 @@
    "status": "Unverified"
   },
   "51": {
-   "source": "BD Tracker V3 line read 2026-12-18",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1795,7 +1802,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: publicly traded, with revenue above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "earlier": [
     {
@@ -1807,12 +1821,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Helios Technologies (Sun Hydraulics)",
    "ground": "Industrial mfg · Tampa Bay",
    "dm": "Sean Bagan",
@@ -2119,7 +2127,7 @@
    "status": "Unverified"
   },
   "62": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2140,7 +2148,14 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: owned by Ambassador Enterprises since 2008 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "earlier": [
     {
@@ -2152,12 +2167,6 @@
      "note": "superseded by the BD Tracker V3 line for touch 1"
     }
    ],
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Correct Craft (Nautique)",
    "ground": "Marine mfg · Orlando/Central",
    "dm": "Zach Hutcheson",
@@ -2300,7 +2309,7 @@
    "status": "Verified"
   },
   "67": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2321,15 +2330,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: wholly owned by A. Duda & Sons (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Duda Farm Fresh Foods",
    "ground": "Produce grower/dist · Orlando/Central",
    "dm": "Mark Bassetti",
@@ -6010,7 +6020,7 @@
    "status": "Unverified"
   },
   "170": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -6031,15 +6041,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: subsidiary of Ring Power (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-30",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Phoenix Products",
    "ground": "Manufacturing & Industrial · Duval County",
    "dm": "Cliff Mills",
@@ -7255,7 +7266,7 @@
    "status": "Unverified"
   },
   "235": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -7270,15 +7281,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: EW Healthcare Partners, private equity, since October 2022 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-20",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Germfree Laboratories LLC",
    "ground": "Manufacturing & Industrial · Volusia County",
    "dm": "",
@@ -7839,7 +7851,7 @@
    "status": "Unverified"
   },
   "252": {
-   "source": "BD Tracker V3 line read 2026-12-16",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -7854,15 +7866,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: investor-backed, with private equity in past rounds (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "National Molding, LLC",
    "ground": "Manufacturing & Industrial · Miami-Dade County",
    "dm": "",
@@ -8150,7 +8163,7 @@
    "status": "Unverified"
   },
   "263": {
-   "source": "BD Tracker V3 line read 2026-12-23",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -8171,14 +8184,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: bought by BlueGrace in January 2025 (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "FreightCenter",
    "ground": "",
    "dm": "Matthew Brosious, President (Src: page · read 2026-10-31)",
@@ -8189,7 +8203,7 @@
    "status": "Unverified"
   },
   "264": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -8210,15 +8224,16 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: H.I.G. Capital portfolio company (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
    "contact": "phone only",
-   "next": "2026-12-30",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "STS Aviation Group",
    "ground": "",
    "dm": "Mark Smith, President (Src: article · read 2026-10-31)",
@@ -23562,7 +23577,7 @@
    "status": "Unverified"
   },
   "691": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -23583,14 +23598,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: a cooperative (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-14",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "United Sugar Producers & Refiners Cooperative",
    "ground": "Food & Beverage Processing",
    "dm": "Celestino Ruiz",

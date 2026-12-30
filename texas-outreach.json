@@ -102,7 +102,7 @@
    "status": "Verified"
   },
   "5": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -123,14 +123,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Glazer’s Beer & Beverage",
    "ground": "Distribution & Wholesale",
    "dm": "Bennett Glazer",
@@ -258,7 +259,7 @@
    "status": "Verified"
   },
   "16": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -279,14 +280,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Texas Pipe & Supply",
    "ground": "Distribution & Wholesale",
    "dm": "Keith Rubenstein",
@@ -777,7 +779,7 @@
    "status": "Verified"
   },
   "41": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -798,14 +800,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Linbeck Group",
    "ground": "Construction & Specialty Trades",
    "dm": "Leo Linbeck III",
@@ -1474,7 +1477,7 @@
    "status": "Verified"
   },
   "80": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1495,14 +1498,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: law firm owned by many partners, with no single owner (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Bell Nunnally & Martin",
    "ground": "Professional Services",
    "dm": "— (partnership; managing partner / firm CFO is the door)",
@@ -1513,7 +1517,7 @@
    "status": "Reclassified"
   },
   "82": {
-   "source": "BD Tracker V3 line read 2026-12-14",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1528,14 +1532,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: law firm owned by many partners, with no single owner (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-21",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "Winstead PC",
    "ground": "Professional Services",
    "dm": "— (partnership; managing partner / firm CFO is the door)",
@@ -1546,7 +1551,7 @@
    "status": "Reclassified"
   },
   "83": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1567,14 +1572,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: law firm owned by many partners, with no single owner (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Chamberlain Hrdlicka",
    "ground": "Professional Services",
    "dm": "— (partnership; managing partner / firm CFO is the door)",
@@ -1585,7 +1591,7 @@
    "status": "Reclassified"
   },
   "84": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -1606,14 +1612,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: law firm owned by many partners, with no single owner (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-28",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Cokinos Young",
    "ground": "Professional Services",
    "dm": "— (partnership; managing partner / firm CFO is the door)",
@@ -2420,7 +2427,7 @@
    "status": "Unverified"
   },
   "136": {
-   "source": "BD Tracker V3 line read 2026-12-17",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2441,14 +2448,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: revenue estimates run above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-24",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "David Weekley Homes",
    "ground": "Construction & Specialty Trades",
    "dm": "Chris Weekley",

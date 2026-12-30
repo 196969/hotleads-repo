@@ -1,21 +1,18 @@
 {
- "item": "Item 646 — rulings of 30 Dec 2026 recorded (30 Dec 2026)",
+ "item": "Item 647 — 38 more rulings of 30 Dec 2026 recorded (30 Dec 2026)",
  "target_repository": "196969/hotleads-repo",
  "branch": "main",
- "base": "8bd15c9",
+ "base": "b6d8fb2",
  "date": "2026-12-30",
- "purpose": "The Chair's word of 30 Dec 2026: 29 companies ruled on size, ownership or address are marked on their rows, 27 held with no further outreach and 2 kept for a call first; tiers and statuses are unchanged; a held row no longer asks for a next touch; the ledgers are rebuilt.",
+ "purpose": "The Chair's word of 30 Dec 2026: 38 more companies that break the size or ownership rule, or whose address belongs to another company, are held on their rows with no further outreach; tiers and statuses are unchanged; the ledgers are rebuilt.",
  "files": [
   "delivery-manifest.json",
   "florida-outreach.json",
   "florida.html",
-  "georgia-expansion-outreach.json",
-  "georgia-expansion.html",
   "georgia-outreach.json",
   "georgia.html",
   "illinois-outreach.json",
   "illinois.html",
-  "ledger.py",
   "texas-outreach.json",
   "texas.html"
  ]

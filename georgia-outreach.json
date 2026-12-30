@@ -2426,7 +2426,7 @@
    "status": "Verified"
   },
   "192": {
-   "source": "BD Tracker V3 line read 2026-12-15",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2441,14 +2441,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: published revenue is above the $150 million limit (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-23",
-   "nextTouch": {
-    "n": 3,
-    "label": "The one-page proof",
-    "channel": "email"
-   },
    "company": "King & Spalding",
    "ground": "Professional Services",
    "dm": "",
@@ -2493,7 +2494,7 @@
    "status": "Reclassified"
   },
   "195": {
-   "source": "BD Tracker V3 line read 2026-12-26",
+   "source": "BD Tracker V3 line read 2026-12-30",
    "touches": [
     {
      "n": 1,
@@ -2514,14 +2515,15 @@
      "by": "tracker"
     }
    ],
-   "dispositions": [],
+   "dispositions": [
+    {
+     "code": "hold",
+     "date": "2026-12-30",
+     "by": "human",
+     "note": "Held, no further outreach: law firm owned by many partners, with no single owner (ruling 2026-12-30)."
+    }
+   ],
    "terminal": null,
-   "next": "2026-12-30",
-   "nextTouch": {
-    "n": 4,
-    "label": "A short, direct ask",
-    "channel": "email"
-   },
    "company": "Arnall Golden Gregory",
    "ground": "Professional Services",
    "dm": "",
