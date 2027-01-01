@@ -14,7 +14,7 @@ Usage:
 
 Rules:
   - The newest tracker line on a row is the row's outreach state; a line marked "superseded" is skipped.
-  - Week N is touch N of the one six-step cadence (days 0, 7, 14, 21, 28, 35 from touch 1: one touch a week, Founders 72 cadence ruling of 15 Dec 2026).
+  - Week N is touch N of the one six-step cadence (days 0, 7, 14, 21, 28, 35 from touch 1: one touch a week, cadence ruling of 15 Dec 2026).
   - Fields the rows do not carry are not written. No date is inferred; a touch with no date on its line is not recorded.
   - A record the console wrote (retired, callSheet, any disposition with by="human") is kept as written.
 """

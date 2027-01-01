@@ -1,6 +1,6 @@
-# HOT Leads sweep. Chair ruling 8 Dec 2026: the Founders 72 lenses run on every push.
+# HOT Leads sweep. Chair ruling 8 Dec 2026: the council lenses run on every push.
 # The gate's integrity stops (gate.py check) must clear, or the sweep fails and nothing ships.
-# The Founders 72 seat readings run on every part on every push and print in the log. They report, they do not
+# The council seat readings run on every part on every push and print in the log. They report, they do not
 # block: no blocking threshold has been declared, so by the three-state rule the threshold reads Not run.
 name: Sweep
 on:
@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   gate:
-    name: Gate and Founders 72 lenses
+    name: Gate and Council lenses
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -26,7 +26,7 @@ jobs:
         run: python3 gate.py check
       - name: Source controls — every discovery source's known-answer probe (a failed probe fails the sweep)
         run: python3 controls.py > controls-out.json; tail -1 controls-out.json
-      - name: Founders 72 lenses — seat readings on every part (reported, not blocking)
+      - name: Council lenses — seat readings on every part (reported, not blocking)
         if: always()
         run: |
           for part in 4 6 7 8 9 10 11 12 13; do
